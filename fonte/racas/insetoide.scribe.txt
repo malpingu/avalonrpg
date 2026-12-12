@@ -1,0 +1,50 @@
+title ( 
+    RAÇAS DE AVALON
+)
+head (
+## INSETÓIDE - HP Base Variável
+###Variável
+"Bzzzzzzzzzz *procede a voar em direção a luz*"
+|
+![Insetóide](https://i.imgur.com/NbOKJXR.png)
+)
+info (
+#Positivos
+Pode escolher um tipo de inseto para o personagem ser baseado na hora de sua criação; cada um concede bônus diferentes além de mudar sua aparência e funcionamento corporal:
+* **Libélula +20% Des e Sor / -20% For e Con / 75 HP** — Asas e Olhos Compostos que permitem visão 360° com detecção perfeita, deixando o personagem completamente imune a ser surpreendido (até mesmo por invisibilidade e ilusões), além de conceder uma precisão gigantesca.
+* **Besouro +20% For e Con / -20% Des e Sor/ 100 HP** — Asas, +10% de Resistência a Dano Fisico.
+* **Louva-Deus +20% For e Des / -20% Mag e Ego — Seus antebraços possuem garras que permitem rolar a ação "Agarrar" com DUPLA vantagem: fincando-as em um indivíduo, ele fica preso ao seu corpo, tendo que vencer um teste de força contra você para se soltar.
+* **Abelha +10% Des e Ego / -10% For e Mag / 50 HP** — Absorver néctar de uma flor permite a produção de um mel especial que cura **20% do HP máximo** de quem consumir, podendo manter até **3 méis** no estoque corporal por vez (o mel estraga caso fique fora do corpo). Asas.
+* **Mariposa +10% Mag e Ego / -10% For e Con / 50 HP** —  Suas asas possuem um padrão hipnótico bizarro: seres que a olharem por mais de uma cena devem fazer um teste de EGOvsEGO, caso falhem entram em transe e perdem a razão, obedecendo ordens simples que não coloquem a própria vida em jogo; usar isso custa uma ação por turno de exibição. Um ser que superou o teste fica imune a esta habilidade pelo próximo dia.
+)
+|
+info (
+* **Formiga +10% Con e Ego / -10% Des e Mag / 75 HP** — Tem acesso à ação "Ajudar", utilizável em qualquer aliado em distância Corpo-a-Corpo, dando apoio moral e aumentando o dano dele em **20% até o final da próxima cena**.
+* **Vespa +10% For e Con / -10% Mag e Sor / 75 HP** — Asas. Ao entrar em combate, defina um inimigo como alvo, você só pode atacar aquele indivíduo e precisa exaurir toda sua movimentação para se aproximar dele em todos os turnos, mas em troca o dano final de ações de ataque contra o alvo é aumentado em **1.5x**. Possui um ferrão reutilizável que aplica dano com escala 3 em FORÇA, além de um veneno que dura 3 turnos, causando **5% da vida máxima** do alvo como [DANO BIOLÓGICO] no começo de cada turno dele. Inimigos envenenados ficam imunes ao veneno por 3 turnos após o fim dele.
+* Todos os Insetóides possuem um **exoesqueleto** que concede redução de **10% de todos os tipos de dano**; pode ejetar o exoesqueleto como defesa contra um golpe. Se regenera após cinco turnos caso seja quebrado ou ejetado.
+* Todo Insetóide tem a capacidade de sofrer **metamorfose** e ultrapassar para uma forma superior, adquirindo características cada vez mais evoluídas baseadas em outra raça, conseguindo adquirir um traço positivo dessa raça. Para isso, precisa obter experiência suficiente vencendo um combate letal contra um indivíduo daquela raça **3 vezes**, comendo o corpo do derrotado em cada uma dessas vezes. Ao atingir os requisitos, precisará pausar por algumas horas de RPG para se prender em um casulo e sofrer a metamorfose após consumir os três corpos.
+)
+
+=
+
+info (
+#Negativos
+* Outras raças costumam ter certo receio de interagir com Insetóides devido à sua aparência e estilo de vida; por isso, toda troca ou compra com um indivíduo que não seja Insetóide custa **50% a mais**, ou itens vendidos por **50% a menos**.
+* O corpo de todo Insetóide é extremamente ineficiente em gasto energético, devem comer após todo combate ou situação física intensa para se manterem íntegros. Caso não consigam comer, ficam letárgicos, perdendo **50% dos atributos totais** até comerem.
+* Por padrão, ainda possuem certos instintos bestiais primitivos, sendo o principal a necessidade de seguir luzes fortes (não ocorre com o sol) independente do que aconteça, sendo atraídos por tochas à noite, magias de fogo e similares, andando de forma descontrolada até essas fontes de luz. Caso sofra dano de uma fonte de luz (como literalmente andar até uma bola de fogo), pode ignorar aquela fonte por um dia.
+)
+|
+info (
+#Neutros
+* Conseguem falar com todos os insetos, normais ou místicos, que obedecerão seus comandos, mas exigem recompensa após terminarem suas ações, sendo comida a mais apropriada.
+* Conseguem comer coisas baseadas em celulose e plantas, como grama e afins, mas são extremamente propícios a cair em contramedidas das próprias plantas contra insetos (veneno de eucalipto, ardência de pimenta e afins), recebendo desvantagem em testes para resistir a esses efeitos.
+)
+
+=
+
+#EXEMPLOS DE INSETÓIDES:
+![Insetóide](https://i.imgur.com/LNe6PIC.png)
+![Insetóide](https://i.imgur.com/A1A1dbn.png)
+|
+![Insetóide](https://i.imgur.com/CdsvoLZ.png)
+![Insetóide](https://i.imgur.com/AS3CT7W.png)

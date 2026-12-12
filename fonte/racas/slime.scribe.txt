@@ -1,0 +1,44 @@
+title ( 
+    RAÇAS DE AVALON
+)
+head (
+## SLIMES - 50 HP Base
+###+20% Sorte
+#-20% Des
+
+"Slimes nasceram após alquimistas fazerem experimentos com homunculus, falhando em vários quesitos, mas em meio a estes erros descobriram os slimes e após vários testes e experimentos a espécie evoluiu, sendo atrelada a alquimia em sua essência. Após saírem dos laboratórios, eles vão às florestas, começando assim sua nova sociedade, se adequando à natureza como podem."
+|
+![Slime](https://media2.giphy.com/media/v1.Y2lkPTZjMDliOTUybzJjbzFqcXdrc2ZvNTFvMnBtN3ZnZHBxcjE0dmVmYzdpbnN5ODNhdiZlcD12MV9zdGlja2Vyc19zZWFyY2gmY3Q9cw/p8lfcul2ofm9UasKts/giphy.gif)
+)
+INFO (
+#Positivos
+* Pela sua origem, o Slime possui um **limo especial** em seu corpo, servindo como um líquido alquímico de potência maior, fazendo qualquer poção que se misture ao seu limo **subir um tier de qualidade**, tendo a receita base de: **[Esfera de Limo] + Poção**.
+* O Slime é capaz de **comer matéria prima de poções**, como ervas, cristais ou materiais específicos. Ao fazê-lo em combate, o Slime pode inserir o efeito base daquele material em seu limo, fazendo sua habilidade ganhar **novos efeitos temporários** naquele combate, adicionando maior versatilidade.
+)
+item (
+# Limo Shot
+## HABILIDADE 1
+-
+;SLIME,ALQUÍMICO,BIOLÓGICO
+-
+**Custo** 10 de mana, *UMA AÇÃO [A]*
+**Alcance** DISTÂNCIA MÉDIA
+O Slime gera um disparo de **[Esfera de Limo]** que voa até **[DISTÂNCIA MÉDIA]**. Ao acertar o alvo causa **30 de dano biológico**, saltando para um próximo alvo caso esteja em **[DISTÂNCIA PADRÃO]**, podendo saltar até **5 vezes**, causando **10 de dano biológico** por salto. O ataque mantém as características de **[Esfera de Limo]**, aplicando também seus efeitos ao contato.
+-
+)
+|
+info (
+#Negativo
+* Slimes não conseguem manter sua estrutura caso estejam **[Atordoados]**, perdendo todo o seu **[Escudo de Limo]** enquanto se mantiverem neste estado.
+)
+INFO (
+#NEUTRO
+* Slimes possuem um **núcleo**, sendo ele seu HP base. Todo bônus de HP recebido não vai para esta parte, mas sim para o **[Escudo de Limo]**. O cálculo base é: **[Escudo de Limo] = (3x seu HP base) + bônus de HP**. O Slime pode gerar limo em combate, gastando **uma ação** e **10 de [Escudo de Limo]** para gerar uma **[Esfera de Limo]**.
+)
+=
+#EXEMPLOS DE SLIMES:
+![Slime1](https://images.steamusercontent.com/ugc/544175270241892588/6C8547B59C847BDB0392EA9656B5924D2D94E602/?imw=5000&imh=5000&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=false)
+![Slime2](https://giffiles.alphacoders.com/208/208817.gif)
+|
+![Slime3](https://i.pinimg.com/1200x/f2/b0/28/f2b028d6a0be943997fe2ab6e2767f86.jpg)
+![Slime4](https://i.pinimg.com/736x/c5/f8/9b/c5f89be470824617a79730af05dfb256.jpg)

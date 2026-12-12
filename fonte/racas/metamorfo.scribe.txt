@@ -1,0 +1,44 @@
+title ( 
+    RAÇAS DE AVALON
+)
+head (
+# METAMORFO - Hp Base 50
+
+###+10% DES e CON
+#-10% EGO
+"Metamorfos são entidades criadas por uma grandiosa concentração de alquimia em um lugar, concentração extra configurada como lixo alquímico onde acabou por gerar uma forma de vida abstrata em busca de uma identidade própria"
+|
+![Noble](https://i.pinimg.com/originals/4b/ad/34/4bad34e1dd1df3ca2ec1b981800319e9.gif)
+)
+INFO (
+#Positivos
+* Capazes de mimetizar a forma física e voz de algo baseado no que viu/ouviu de alguma entidade com tamanho próximo humano, copiando por completo sua aparência sem falhas notáveis por meios físicos ou mágicos
+- Capazes de absorver material genético de alvos eliminados, sendo um alvo por missão concedendo ao Metamorfo uma entre as seguintes recompensas: bônus de experiência final na missão, habilidade ligada à capacidade da raça do alvo (1 habilidade por raça) ou 1 fragmento de conhecimento, requerendo 5 para poder fabricar uma habilidade nova para a sua raça.
+
+)
+
+|
+info (
+
+#Negativos
+
+* É a raça mais requisitada por caçadores de recompensa, visando tomar estes seres diretamente para vender para a escravidão, no momento de criação do personagem terá uma recompensa por sua captura ao ser detectado como metamorfo, tome cuidado com interações
+* Incapaz do uso de magias e do direito a mana, habilidades atrelados a metamorfos são diretamente ligadas à sua existência física e assimilação, utilizando de sua **ESTAMINA** para o gasto de suas Habilidades.
+
+)
+INFO (
+#NEUTROS
+* Por serem incapazes de se conectar com a **MAGIA** do universo, todo metamorfo possui um valor 0 neste atributo e não é capaz de melhorar este atributo por nenhum meio não divino. A incapacidade de notar magia entrega para o metamorfo a falta de capacidade de sentir, notar e ser afetado por qualquer coisa que possa ser categorizada como espíritos, assim como é incapaz de interagir com os mesmos.
+* A inexistência mágica presente no corpo do metamorfo o tornou completamente indetectável para o Nexus, desta maneira, é incapaz de produzir sons de passos ou interação física com objetos, assim como é incapaz de fabricar sons no ambiente sem ser por sua voz ou algo proposital (como estalar os dedos).
+
+)
+=
+#EXEMPLOS DE METAMORFOS:
+
+![Noble](https://i.imgur.com/kUwxpCL.png)
+![Noble](https://i.imgur.com/YyCQC4d.png)
+
+|
+
+![Noble](https://i.imgur.com/bDDqdzu.png)
+![Noble](https://i.imgur.com/grFvO7w.png)

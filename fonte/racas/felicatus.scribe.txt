@@ -1,0 +1,53 @@
+title ( 
+    RAÇAS DE AVALON
+)
+head (
+## Felicatus - 50 HP Base
+###+15% Sor e Des
+#-15% For e Mag
+
+"Felicatus são uma raça humanoide nômade, sua origem no Nexus é desconhecida, mas sua cultura e principalmente religião parece atribuir a criação da raça a nomes como Deus Gato ou Ose, deidades desconhecidas ao estudiosos."
+
+|
+![Noble](https://i.pinimg.com/1200x/0b/7f/35/0b7f35488e0ccaa5d66cc5d778800897.jpg)
+)
+INFO (
+#Positivos
+
+* Felicatus são curiosos e sempre estão buscando novos assuntos para se especializar. A cada 1 nível, **aprenda uma nova perícia** e a cada 5, **aprimore o nível de uma perícia treinada até EXPERT**;
+* Felicatus tem reflexos muito superiores aos de outra raças, portanto **todas as suas ações tem o traço de [PRIORIDADE]**;
+* Acostumados a vida de viajantes, Felicatus cobrem o máximo de terreno no menor tempo possível. Eles possuem **VISÃO NOTURNA, DESLOCAMENTO MÉDIO e são capazes de guiar grupos em viagens noturnas, evitando os perigos da noite completamente;**
+* Felicatus são **automaticamente bem sucedidos em ações para manter o equilibrio e escalar**, além de não sofrerem dano em quedas de até **(2xDestreza em metros)**.
+
+)
+
+|
+info (
+
+#Negativos
+
+* Felicatus são MUITO supersticiosos, enxergando o **[SOBRENATURAL]** como uma força a ser temida, sofrendo **+15% de dano total** de ataques com esse traço e tendo **DESVANTAGEM em testes com esse mesmo traço**;
+* Talvez você sustente sua família em uma terra distante ou faça oferendas aos seus ancestrais. Seja qual for o motivo, você SEMPRE transfere **20% de todas as suas recompensas em créditos** para eles;
+* Ainda há muitos preconceitos com o estilo de vida dos Felicatus. Eles iniciam com **AFINIDADE -5 com toda figura de autoridade oficial (Policiais, guardas, seguranças, etc)**;
+
+)
+INFO (
+#NEUTROS
+
+* Felicatus enxergam mais do que deveriam, eles podem enxergar, interagir e causar dano diretamente em **espirítos, EGO! e similares (mesmo que estejam tentando se esconder)** sem a necessidade de fatores externos, mas isso também os torna muito mais vulneráveis a efeitos de possessão ou maldição vinda desses seres, **FALHANDO AUTOMATICAMENTE em testes do tipo**, então as vezes é melhor se fazer de doido;
+* Todo Felicatu desenvolve um vicio passional por **APOSTAS**, um Felicatu **NUNCA NEGA UMA APOSTA QUE TENHA A MINIMA CHANCE DE VENCER**, mas de algum modo eles conseguem virar as apostas ganhas ao seu favor, recebendo o **DOBRO do prêmio apostado**.
+
+)
+
+=
+#EXEMPLOS DE FELICATUS:
+
+![Noble](https://i.pinimg.com/1200x/44/c2/b6/44c2b67849bf64e1ec41a07fb341ab63.jpg)
+
+![Noble](https://i.pinimg.com/736x/48/55/7f/48557f61c12cbeb52beb7f878cb3b41f.jpg)
+
+|
+
+![Noble](https://i.pinimg.com/736x/10/9f/ba/109fba4d1f59b79bb25afb7252a4e568.jpg)
+
+![Noble](https://i.pinimg.com/1200x/bf/73/1b/bf731bee2768fcce5e7c3a1971d47658.jpg)

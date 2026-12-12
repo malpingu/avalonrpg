@@ -1,0 +1,54 @@
+title (
+    RAÇAS DE AVALON
+)
+head (
+## DEMI-HUMANOS
+
+"Demi-humanos são uma raça bem antiga no mundo, sendo uma evolução conjunta híbrida de seres humanos e bestiais. Sua má fama os persegue constantemente, por muitos anos foram escravos, considerados inferiores. Mas graças a uma guerra conquistaram seus direitos, e agora sua fama é dividida entre seres inferiores ou uma raça resiliente e inspiradora."
+|
+![Demi-Humano](https://i.imgur.com/05onT43.png)
+)
+
+rules (
+# Escolha do Porte
+Ao criar um Demi-humano, escolha primeiro o **porte da besta** e em seguida o **animal**, que determinará sua habilidade de [Energia Natural] e seus bônus adicionais.
+
+## Besta Grande — 80 HP
++10% Con | +10% For | -10% Sor | -10% Ego
+
+## Besta Média — 60 HP
++10% Des | +10% For | -10% Mag | -10% Ego
+
+## Besta Pequena — 50 HP
++20% Des | -5% For | -5% Con | -10% Ego
+)
+
+INFO (
+#Positivos
+* Seu lado bestial é uma fonte de **[Energia Natural]**, advinda de uma pureza impossível para outras criaturas. Enquanto outros seres que aprendem este tipo de energia a desgastam e perdem potência, para os Demi-humanos isto não acontece.
+* Possuem nível **[Treinado]** em qualquer perícia que envolva **[Energia Natural]** e acesso único a ela desde o início de sua jornada.
+* Sua habilidade de **[Energia Natural]** varia de acordo com o tipo de animal e fonte de poder escolhidos — após definir o porte e o animal, uma habilidade será criada com base na espécie.
+)
+|
+info (
+#Negativos
+* **[Heat]:** Uma vez a cada duas semanas, o Demi-humano entra em estado de Cio da espécie — não necessariamente sexual, podendo ser qualquer vontade profunda como caçar brigas ou encontrar um parceiro.
+* Estar em **[Heat]** causa **-15% em todos os status**, desvantagem em todos os testes, perda de resistência mental e dobra a chance de entrar em **[Frenesi]**.
+* *Estudos recentes criaram uma barra similar a uma de cereal — o gosto é horrível, mas anula o efeito de [Heat] naquele dia.*
+)
+
+INFO (
+#NEUTRO
+* **A Fenda das Bestas — [Ruptura]:** Todo dano **[NATURAL]** causado por um Demi-humano aplica **2 de potência** e **1 contador** de [Ruptura] no alvo. Receber golpes ativa a Ruptura, causando **(Potência × 2) de Dano Verdadeiro** e removendo 1 contador por golpe. O dano ignora defesa. Apenas ataques com a TAG **[Energia Natural]** podem aplicar Ruptura.
+
+**[Carga de Frenesi]:** O Demi-humano pode acumular Ruptura em si mesmo gastando **1 ação** para aplicar [Energia Natural] no próprio corpo, ganhando **até +5 de Ruptura** em troca de receber **1 [Carga de Frenesi]**, com limite de **5 cargas**. Também ganha cargas ao: falhar testes mentais, ver sua espécie sofrer ou receber dano acima de **25% do HP**. Ao entrar em **10% de vida**, ganha automaticamente **3 Cargas de Frenesi**.
+
+**[Frenesi]:** Ao atingir 5 cargas, entra em Frenesi recebendo **+1 ação por alvo presente**, **+20% no maior atributo** e **+20% no dano final e base**, perdendo todas as defesas e o controle do personagem. Atacará todos os seres em campo de forma letal até que todos estejam fora de combate — inclusive ele mesmo. Caso o Frenesi seja removido externamente, os bônus somem e o personagem recebe **[Exaustão] → [Fadiga] → Desmaio**, subindo um tier a cada 3 cenas no estado.
+)
+=
+#EXEMPLOS DE DEMI-HUMANOS:
+![Demi1](https://i.imgur.com/IVAsOLI.png)
+![Demi2](https://i.imgur.com/CZsPHKM.png)
+|
+![Demi3](https://i.imgur.com/BUWlR0q.png)
+![Demi4](https://i.imgur.com/KzOUXOY.png)

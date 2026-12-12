@@ -1,0 +1,42 @@
+title ( 
+    RAÇAS DE AVALON
+)
+head (
+## GOBLIN - 80 HP Base
+###+10% DES e CON
+#-10% EGO
+
+"Criaturas baixinhas caóticas para um cacete. Quando os goblins vieram pelas fendas temporais seu genoma foi misturado ao DNA de uma variedade mutante ainda mais irritante vinda de um universo onde eles são literais pragas demoníacas."
+
+|
+![Noble](https://media1.tenor.com/m/9rBWJqfjmbcAAAAC/goblin-phoebe-bane.gif)
+)
+INFO (
+#Positivos
+•	A estrutura molecular de um goblin é extremamente resiliente, Goblins não são destruídos até que a ultima molécula de seu ser seja destruída, portanto apenas soluções atômicas ou conceituais matam um personagem goblin por definitivo. Um goblin reduzido a uma molécula demora 1 mês real para retornar a ativa, um goblin sem metade de um corpo demora 1 semana, e um sem uma de suas extremidades demora 3 dias para regenerar a parte perdida. Goblins podem colar partes perdidas de volta com UMA AÇÃO [A].
+
+)
+INFO (
+#NEUTROS
+•	Mesmo que um goblin cheire e se vista bem, no fundo ele mantém sua natureza infecciosa, humanos ficam ainda mais suscetíveis a doenças perto de goblins e a maioria dos monstros se recusará a comer um goblin, feras irracionais se afastarão de Goblins por instinto a menos que sejam obrigadas a lutar. Goblins são proibidos de frequentar qualquer território da Guilda sem proteção de corpo inteiro.
+
+)
+|
+info (
+
+#Negativos
+•	Goblins estão infectados com Gripe Goblin, uma doença que se alastra no contato direto com fluidos e partículas de um goblin, apesar de ser uma doença de grau menor facilmente tratada com antídotos comuns (ou amputação), se uma vítima de Gripe Goblin não for tratada em até 24 horas ela se tornará um goblin. Goblins são proibidos de entrar em centros urbanos comuns, sendo obrigados a se isolar entre seres que não podem ser infectados, como autômatos e mortos-vivos. Todos os personagens e npcs tem conhecimento comum sobre a gripe goblin, sendo assim um contratante comum pode simplesmente negar sua presença em uma missão se desejar.
+•	Apesar de sua natureza estranha e persistente, goblins são MUITO frágeis a elementos, **sofrendo 10% a mais de dano** de todas as fontes elementais. 
+
+)
+
+=
+#EXEMPLOS DE GOBLINS:
+
+![Noble](https://i.pinimg.com/736x/2b/72/c9/2b72c948f90915b2d64633c5eca0bd3b.jpg)
+![Noble](https://i.pinimg.com/736x/69/d0/01/69d0011f853ab98dc5b39f9140ba949d.jpg)
+
+|
+
+![Noble](https://i.imgur.com/gTm1RBx.png)
+![Noble](https://i.imgur.com/sRyQlwB.png)

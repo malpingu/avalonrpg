@@ -1,0 +1,36 @@
+title (
+    RAÇAS DE AVALON
+)
+head (
+## ANJO - 80 HP Base
+###+10% Sorte e Ego
+#-10% Con e Des
+"Anjos são a manifestação física do desejo capital dado pelos Triagons, sendo assim, filhos da Tríplice: Vida, Morte e Capital. Deste modo, Anjos possuem como objetivo de vida servir a uma entidade e crescer em seu próprio capital divino em troca de finalmente adquirir espaço para a ampla concorrência do mercado divino, adotando seu conceito futuramente e podendo ascender como um possível Deusinho."
+|
+![Anjo](https://www.fightersgeneration.com/nx/chars/tsubaki-float.gif)
+)
+info (
+#Positivos
+* Anjos sendo mini deuses, se tornam capazes de definir **1 domínio divino** para si, podendo adquirir um conceito com base em outro Deus ou um conceito autoral (ex: Anjo da Batalha, Anjo da Forja, etc). Defina o seu domínio e crie **1 habilidade básica** que represente esse conceito manifestado por energia divina.
+* Anjos se tornam mais poderosos com base em sua quantidade de seguidores: capital se torna poder, recebendo **+1% permanente em Crédito e Exp** para cada seguidor nomeado (relevante, player ou NPC com impacto no mundo).
+* `???` — habilidade adquirida ao atingir **level 15** e possuir **ao menos 25 seguidores**.
+)
+|
+info (
+#Neutros
+* Sendo massas vivas de energia Divina, Anjos adquirem **resistência base de 30% a dano sagrado**, em troca de uma **fraqueza base de 30% a dano profano**.
+* Obrigados a seguir uma divindade enquanto não atingirem determinados requisitos, porém burlam os requisitos mínimos para a adoração.
+* Anjos podem converter seus créditos em **moedas divinas** para o Deus que seguirem, numa conversão de **100 créditos para 1 moeda divina**, utilizável para seu Deus de adoração.
+)
+info (
+#Negativos
+* Anjos são incapazes de utilizar as seguintes origens de poder: **Reencarnado, Receptáculo, Implante e Simbiose**.
+* São obrigados a seguir contratos e acordos completamente à risca, resultando em uma **multa de 25% do seu capital total** caso haja quebra contratual.
+)
+=
+#EXEMPLOS DE ANJOS:
+![Anjo](https://i.imgur.com/zTBtIwb.jpeg)
+![Anjo](https://i.imgur.com/v87JwmP.jpeg)
+|
+![Anjo](https://i.imgur.com/6kDmjjO.jpeg)
+![Anjo](https://i.pinimg.com/736x/0a/7c/c9/0a7cc9385f572075fb47314608a63393.jpg)

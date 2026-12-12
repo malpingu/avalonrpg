@@ -1,0 +1,43 @@
+title ( 
+    RAÇAS DE AVALON
+)
+head (
+## Makaiano - 100 HP Base
+###+10% EGO e CON
+#-20% SOR
+
+"Quando o Nexus foi restaurado pela primeira vez, um subplano demoníaco foi tomado pela Deusa do Sangue e do Medo, recebendo o nome de Makai, seus habitantes se tornaram o que hoje são os Makaianos."
+
+|
+![Noble](https://media1.tenor.com/m/pSUorgn5aAEAAAAC/monster-nun.gif)
+)
+INFO (
+#Positivos
+* O corpo de um Makaiano possui uma anatomia estranha, mas ainda biológica. Um makaiano se recuperará totalmente após 1 turno de descanso no qual o Makaiano deve dedicar **TRÊS AÇÕES**, não importando a intensidade do ferimento ou doença que está o afetando, desde que a mesma não seja puramente mágica. Neste tempo de descanso o corpo do Makaiano se livra de todos os efeitos negativos e se cura totalmente.
+* Para sobreviverem ao ambiente cada vez mais voraz do Nexus, Makaianos aprenderam a utilizar seu **EGO** em favor, seja para intimidar, enganar ou simplesmente tentar negociar uma solução mais pacifica. Makaianos possuem **VANTAGEM** em rolagens de **EGO** e seus alvos tem **DESVANTAGEM** contra testes baseado nesse mesmo atributo.
+
+)
+INFO (
+#NEUTROS
+* Monstros, aberrações, yokais, não importa a terminologia, Makaianos nascem da influência corrupta da Rainha do Makai no Nexus. Embora nem todo Monstro seja maligno, dificilmente essa natureza será esquecida, Makaianos muitas vezes são temidos ou odiados por raças comuns como **humanos**, mas tem certa identificação de raças oprimidas como os **Cog Heads**.
+* Qualquer cura convencional que não seja de origem **PROFANA** ou **DIVINA** é como veneno para um Makaiano, por outro lado, todo dano **[BIOLÓGICO]** (venenos, etc.) é como cura para eles.
+
+)
+|
+info (
+
+#Negativos
+* Os exércitos Makaianos da Rainha atacaram as regiões atrasadas do Nexus por decádas, ao ponto de toda a matéria prima convencional atualmente presente entre as regiões atrasadas ser naturalmente fortalecida para lutar contra Makaianos, com os mesmos recebendo +10% de dano de armas **[CONVENCIONAIS]**
+* Mesmo autorizados a atuar em nome da Guilda, Makaianos recebem **-20% de CRÉDITOS** de missões oficiais.
+)
+
+=
+#EXEMPLOS DE MAKAIANOS:
+![Noble](https://i.imgur.com/4eIfEIz.png)
+
+![Noble](https://i.pinimg.com/736x/f1/41/d7/f141d7474e95680f734bbc854a5fa8b4.jpg)
+
+|
+
+![Noble](https://i.pinimg.com/1200x/d9/c0/aa/d9c0aab869c8e3b03480528aff0a886e.jpg)
+![Noble](https://i.pinimg.com/736x/b6/2f/bf/b62fbf1ba2c445aeb1166e9c8eb81319.jpg)

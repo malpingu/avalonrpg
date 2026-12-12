@@ -1,0 +1,109 @@
+title ( 
+    RAÇAS DE AVALON
+)
+
+head (
+# RAKSHASA- Hp Base 80
+###Nenhum buff
+#nenhum debuff
+
+-
+Sangue amaldiçoado por uma Deusa Ancestral, Rakshasas são uma linhagem que manifestam seus poderes através do uso da energia primordial da Mãe.
+Nem todo Rakshasa usa seus dons para fins egoistas, mas duvido explicar isso para os outros.
+
+|
+![floresta](https://i.pinimg.com/736x/6b/2b/4f/6b2b4f2ac382fee5e954879f015ddc31.jpg)
+)
+INFO (
+#Positivos
+* Embora nem todo Rakshasa seja um velho eremita, sua linhagem primordial permite acesso a uma técnica básica dos Rakshasa a cada 5 LVLs. Escolha uma da lista de Técnicas ao fim da página;
+* Sua linhagem  também permitiu o acesso a técnica assinatura dos Rakshasa:
+
+)
+item (
+#  METAMORFOSE RAKSHASA
+## Técnica
+-
+;RAKSHASA, PRIMAL, PROFANO
+-
+**Requisitos** Rakshasa
+**Custo** *UMA AÇÃO LIVRE [f]*, 15 de Mana
+**Alcance** PESSOAL
+O Rakshasa assume a forma de um ser a qual esteja vendo, copiando o aumento de seus atributos de raça, forma fisica padrão, bem como quaisquer buffs ao qual o ser esteja sobre efeito no momento seguindo as mesmas regras da fonte original do buff. Isto não altera seus atributos base mas para todos os efeitos a sua raça se torna a mesma do alvo.
+Rakshasas só podem assumir uma forma por vez, mas ela não possui limite de duração, em contrapartida, um rakshasa já sabe algumas formas por padrão caso não se interesse em assumir a de um inimigo, considere todas as formas abaixo um estágio humanoide-animal e não o animal por completo:
+* **Tigre** +10 Dex e For/ -10% Ego e Mag
+* **Cachorro** +10% Dex e Ego/ -10% For e Sor
+* **Coelho** +20% Dex e Sor/ -20% For e Con
+* **Galo** +20% Mag e Dex/ -20% Ego e Sor
+* **Serpente** +10% Mag e Ego/ -10% For e Sor
+* **Cabra** +10% Mag e For/ -10% Dex e Ego
+
+)
+
+|
+info (
+
+#Negativos
+
+* Seu sangue está imerso em corrupção primordial. Você sofre **50% de dano FINAL extra** do elemento divino e de prata.
+* Quando exposto a Lua Cheia a verdadeira natureza de um Rakshasa se revela, uma criatura bestial, de presas longas e olhos vermelhos. Sua **METAMORFOSE RAKSHASA** é desativada enquanto estiver nesta forma.
+
+)
+INFO (
+#NEUTROS
+
+* Todo Rakshasa possui sangue amaldiçoado, por conta disso todas as suas habilidades que não são de origem **[ESPIRITUAL]** recebem o traço de **[PROFANO]**, independente da fonte da habilidade.
+* Apesar de pouca limitação em relação a sua transformação, todo Rakshasa possui uma forma favorita, defina uma entre as listadas na **METAMORFOSE RAKSHASA**, quando estiver nessa forma você recebe um bônus passivo de **+1 em todas as suas rolagens, e uma debilitação de -1 quando fora dela.** Ambas as condições não se aplicam ao se copiar uma forma nova.
+
+)
+
+=
+=
+#EXEMPLOS DE RAKSHASAS:
+
+![Noble](https://i.pinimg.com/736x/8c/a6/33/8ca63305817cef97087463d304ebd806.jpg)
+![Noble](https://i.pinimg.com/736x/d6/1a/ab/d61aab1c59b597d57dcf652f7a36e78a.jpg)
+
+|
+
+![Noble](https://i.pinimg.com/736x/39/13/cf/3913cfc760d732a635a59674b07f1a07.jpg)
+
+![Noble](https://i.pinimg.com/736x/73/4c/81/734c81a2d935ce66e743eaf6441041ed.jpg)
+=
+## TÉCNICAS RAKSHASA ((+TÉCNICAS RAKSHASA))
+*Essa seção é exclusiva de Rakshasas! Escolha inicialmente uma técnica, podendo obter mais conforme avança de LVL*
+/
+item (
+# Palma de Rakshasa :a:
+## TÉCNICA
+-
+;RAKSHASA, PRIMAL, PROFANO, MARCIAL
+-
+**Custo** 15 de MANA, *UMA AÇÃO [A]*
+**Alcance** Corpo-a-Corpo
+Golpeie com sua palma e torça um meridiano no corpo do seu alvo, causando **50 DE PODER** como dano Primal ou Profano e **IMPEDINDO QUE SEU INIMIGO RECUPERE VIDA até o fim do próximo turno**. A parte do corpo atingida demonstra uma torção, atingir um golpe nessa mesma parte novamente causa **[PARALISIA]**, mas focar essa parte do corpo adiciona um bônus de +3 a CA do inimigo.
+)
+|
+item (
+# Qinggong :a:
+## TÉCNICA
+-
+;ESPIRITUAL, PRIMAL
+-
+**Custo** 15 de MANA, *UMA AÇÃO [A]*
+**Alcance** Pessoal
+**Duração** 3 turnos
+Qinggong não é uma técnica exclusiva dos Rakshasa, mas é repassada entre suas gerações, consistindo na capacidade de tornar seu corpo mais leve sem prejudicar sua potência. Quando Qinggong está ativo, você adquire **[DESLOCAMENTO EXTREMO]** que pode usar para se mover livremente desde que possua o minímo de base (Pode caminhar em cima da água mas não pode voar livremente sem pegar impulso). Aumente o alcance de suas habilidades não marciais em um passo quando Qinggong está ativo (Padrão>Média>Grande>Extrema)
+)
+/
+item (
+# Consumir Essência :a:
+## TÉCNICA
+-
+;RAKSHASA, PRIMAL, PROFANO
+-
+**Requisitos** METAMORFOSE RAKSHASA ativa por pelo menos um turno na forma alvo.
+**Custo** 35 de mana, *UMA AÇÃO [A]*
+Absorva o conhecimento da sua forma atual e adicione ela ao seu repertório de maneira permanente assim como suas formas animais, também absorva UMA HABILIDADE ALEATÓRIA do alvo desde que essa habilidade não dependa de fatores externos (Artefatos, tecnologia, contratos etc), essa habilidade só pode ser usada nesta forma.
+Quando consumir uma essência, você pode especifica-la como sua nova forma favorita.
+)

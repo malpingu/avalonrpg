@@ -1,0 +1,65 @@
+title ( 
+    RAÇAS DE AVALON
+)
+head (
+## ELFOS - 50 HP Base
+###+10% Mag e Des
+#-10% For e Con
+
+"Os elfos se isolaram nos territórios próximos ao centro de toda a magia de Avalon, na árvore do mundo conhecida como Yggdrasil. Quando o Nexus se repartiu novamente, a magia se espalhou sem controle no contínuo espaço-tempo, assim como os elfos."
+
+|
+![Noble](https://media1.tenor.com/m/3vEjeDM_-LQAAAAC/frieren-sousou-no-frieren.gif)
+)
+INFO (
+#Positivos
+
+* A capacidade mental dos elfos é acima do normal, recebendo **1 slot de Habilidade Inicial** extra
+* Elfos possuem aptidão mágica e elemental natural recebendo **+15 de regeneração de MANA** e sendo compatíveis com todos os elementos, **ignorando desvantagens elementais** focadas as suas habilidades, equipamentos ou a si mesmos.
+* O ambiente perigoso do Nexus torna cada vez mais necessário o uso da mais básica (e efetiva) magia élfica:
+
+)
+item (
+# Elfenpfeil
+## HABILIDADE 1
+-
+;ELFO,SOBRENATURAL,ELEMENTO VARIÁVEL
+
+-
+
+**Requisitos** Elfo, aptidão mágica natural, aptidão com todos os elementos.
+**Custo** 15 de mana, *UMA AÇÃO [A]* (Variável)
+**Alcance** DISTÂNCIA GRANDE
+O elfo manifesta e dispara uma flecha de pura mana elemental a partir do seu foco arcano ou corpo com **50 de poder** em **[DISTÂNCIA GRANDE]**, causando um tipo de dano **ELEMENTAL** a sua escolha. Dedicar **UMA AÇÃO [A]** adicional a Elfenpfeil fornece **25 de poder** adicional por ação.
+-
+
+)
+
+|
+info (
+
+#Negativos
+
+* A ligação entre um elfo e sua **MANA** não é apenas intíma, mas também vital. Elfos sofrem o dobro dos efeitos de **[QUEIMAÇÃO ARCANA]**.
+* Para um elfo, seu corpo é extensão da sua mana, corrompe-lo é como machucar um amigo próximo. Elfos sofrem **+50% de dano [BIOLÓGICO]** e possuem desvantagem em testes contra **[VENENO]**, doenças e similares.
+
+)
+INFO (
+#NEUTROS
+
+* Embora um elfo possua facilidade absurda para aprender novas coisas, ele constantemente será conservador ou enviesado na maioria dos tópicos ao qual tem interesse. Toda vez que um elfo aprende uma nova **HABILIDADE DE CLASSE OU RAÇA** ele pode desenvolver uma nova variação ou modificação dessa mesma habilidade, porém elfos são mentalmente **INCAPAZES DE OBTER UMA NOVA CLASSE OU SUBCLASSE**, melhorando a sua única classe até o seu ápice.
+
+)
+
+=
+#EXEMPLOS DE ELFOS:
+
+![Noble](https://i.pinimg.com/736x/bd/b1/2c/bdb12c0778abea66e62777907727c01d.jpg)
+
+![Noble](https://i.pinimg.com/1200x/9f/78/c7/9f78c7814abab34942dae47b48eaefbb.jpg)
+
+|
+
+![Noble](https://i.imgur.com/qMxuEJE.png)
+
+![Noble](https://i.pinimg.com/736x/e2/c5/a2/e2c5a2a525157943f00c65319a6937d5.jpg)

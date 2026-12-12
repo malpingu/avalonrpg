@@ -1,0 +1,105 @@
+title ( 
+    RAÇAS DE AVALON
+)
+head (
+# CONSTRUTOS 
+"É dificil dizer se podemos chama-los de Seres, mas aqui estamos não é mesmo?"
+
+)
+INFO (
+#Construtos tem 2 variações, especifique qual a sua entre:
+# * Boneco
+# * Robô
+# 
+)
+=
+
+head (
+# Bonecos - Hp Base 80 
+###+10% em Des, +5% em For
+#-10% em EGO, -5% em Sor
+"Criações bizarras de titereiros ou talvez apenas um espírito entediado possuindo um corpo de fácil acesso. Bonecos são produzidos com materiais convencionais e animados por magia."
+|
+![floresta](https://media.tenor.com/WKJDlYe0u1QAAAAi/ppp.gif)
+)
+INFO (
+#Positivos
+* Construtos em sua maioria são criados para exercer funções manuais ou que exigem dominío motor. Todo boneco possui **UM ITEM PERMANENTE [CONVENCIONAL]** acoplado ou escondido em si, que não conta para o limite máximo de itens carregados. Escolha entre ARMA, SUB-ARMA, ARMADURA ou ACESSÓRIO. A cada **10 NÍVEIS** um boneco pode acoplar um novo item permanente ao qual tem acesso.
+* Bonecos não possuem **MANA** ou **ESTAMINA** próprias, com esse poder sendo fornecido por seu **NÚCLEO ARCANO**. Some seus valores de Estamina e Mana como uma nova energia denominada **ARCANA**. 
+
+)
+
+|
+info (
+
+#Negativos
+
+* Bonecos são totalmente dependentes de seu **NÚCLEO ARCANO**, quando criar um boneco determine uma parte do seu corpo para o abrigar. Seu núcleo é exposto após você perder **50% do seu HP total**, ataques contra ele tem **+50% de amplificação de dano** de todas as fontes. 
+
+)
+INFO (
+#NEUTROS
+
+* Bonecos não são criaturas de verdade, não tendo necessidades orgânicas como alimentação, respiração ou mesmo descanso, sendo imunes a efeitos de **[SONO]**, dano **[BIOLÓGICO]** e a condição de [**SANGRAMENTO**]. Por outro lado, o custo mágico para mover um boneco em longas distâncias é insano, mesmo com um núcleo autosustentável, sendo assim, todo gasto de **MANA** e **ESTAMINA** de um boneco é **DOBRADO**
+* Bonecos não são afetados por magias de ressurreição, porém podem ser reparados por um **TITEREIRO**.
+
+)
+
+=
+=
+#EXEMPLOS DE BONECOS:
+
+![Noble](https://i.pinimg.com/1200x/9a/56/8e/9a568ef0ddae62d1b5375e7d2a707902.jpg)
+![Noble](https://i.pinimg.com/736x/1e/74/ef/1e74ef55f3e88056af801d1f839cae21.jpg)
+
+|
+
+![Noble](https://i.pinimg.com/736x/3a/c2/24/3ac224513038fe0873a2878f9bd9338a.jpg)
+
+![Noble](https://i.pinimg.com/1200x/a1/e2/26/a1e226d609f7a469127bf267f25290cb.jpg)
+=
+
+head (
+# ROBÔS - Hp Base 80
+###+10% em For, +5% em Des
+#-10% em Sor, -5% em EGO
+"Criações metálicas amplamente adotadas como força de trabalho barato, alguns ativistas defendem que a IA usada em Robôs é sensciente demais para trabalho sem recompensa."
+|
+![floresta](https://i.pinimg.com/originals/a4/2c/ec/a42cecde339bba353bcffce28d464e90.gif)
+)
+INFO (
+#Positivos
+* Construtos em sua maioria são criados para exercer funções manuais ou que exigem dominío motor. Todo robô possui **UM ITEM PERMANENTE [TECNOLÓGICO]** acoplado ou escondido em si, que não conta para o limite máximo de itens carregados. Escolha entre ARMA, SUB-ARMA, ARMADURA ou ACESSÓRIO. A cada **10 NÍVEIS** um robô pode acoplar um novo item permanente ao qual tem acesso.
+* Robôs não possuem **MANA** ou **ESTAMINA** próprias, com esse poder sendo fornecido por seu **NÚCLEO ALPHA**. Some seus valores de Estamina e Mana como uma nova energia denominada **GAMA**. 
+
+)
+
+|
+info (
+
+#Negativos
+
+* Robôs são totalmente dependentes de seu **CHIP DE IA** localizado em sua cabeça. Seu chip é exposto após você perder **50% do seu HP total**, ataques contra ele tem **+40% de amplificação de dano** de todas as fontes. 
+
+)
+INFO (
+#NEUTROS
+
+* Robôs possuem um corpo artificial, não tendo necessidades orgânicas como alimentação, respiração ou mesmo descanso, sendo imunes a efeitos de **[SONO]**, dano **[BIOLÓGICO]** e a condição de [**SANGRAMENTO**]. Por outro lado, o custo energético para manter um robô funcionando é insano, mesmo com um núcleo autosustentável, sendo assim, todo gasto de **MANA** e **ESTAMINA** de um robô é **DOBRADO**
+* Robôs não são afetados por magias de ressurreição, porém podem ser reparados por um **ENGENHEIRO**.
+
+)
+
+=
+=
+#EXEMPLOS DE ROBÔS:
+
+![Noble](https://i.pinimg.com/1200x/54/72/22/547222b470dd36e72d7e0fb772547c10.jpg)
+
+![Noble](https://i.pinimg.com/1200x/07/18/b7/0718b77311cda1f1dfb5f66b727ca92e.jpg)
+
+|
+
+![Noble](https://i.pinimg.com/736x/2d/07/2b/2d072bbea5ec88a3bafa599c1a3b9e62.jpg)
+
+![Noble](https://i.pinimg.com/736x/4a/79/44/4a7944aafe7eb0f7140a990ed96f9b29.jpg)

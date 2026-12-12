@@ -1,0 +1,74 @@
+title ( 
+    RAÇAS DE AVALON
+)
+
+head (
+# LOBISOMEM- Hp Base 100
+###+10% em FOR, DEX e CON
+#-15% SOR e EGO
+"Uma maldição acorda a fera dentro de você, te fazendo se sentir COMO UM MONSTRO (Você é isso mesmo)"
+"Ah, o animal que me tornei!"
+
+|
+![floresta](https://i.pinimg.com/originals/20/05/3a/20053a354bbd3105305c42cab963f04e.gif)
+)
+INFO (
+#Positivos
+* Talvez não sejam a mesma coisa, mas você se sente confortável entre os minimamente similares. Quando está a pelo menos 15m de um Demi-Humano ou Lobisomem, todas as suas rolagens possuírão **VANTAGEM**, isso também se aplica se você está atacando um vampiro.
+* Você aprendeu a controlar uma parte da fera:
+
+)
+item (
+#  i feel like a monster!
+## HABILIDADE 1
+-
+;LOBISOMEM, PRIORIDADE, SOBRENATURAL
+
+-
+
+**Requisitos** Lobisomem
+**Custo** *UMA AÇÃO [A]*, uma vez por combate
+**Alcance** PESSOAL
+**Duração** 3 turnos
+O monstro toma conta, você obtém **ESCALA 15 EM HP, MANA E STAMINA e ESCALA 5 EM SEUS ATAQUES DESARMADOS**. 
+Nesta forma você tem 3 metros de altura, **[DESLOCAMENTO EXTREMO]**, **FORÇA DE LEVANTAMENTO 100 (100kg*FOR)** e está constantemente sobre efeito das CONDIÇÕES de **[Fúria] e [Veloz]**
+Após sua transformação acabar, receba as condições de **[Fadigado], [Queimação Arcana] e [Exausto]**. Você fica sobre efeito delas até ter uma boa noite de sono.
+* **[Fúria]** — Atributos de Força e Destreza aumentam em 50%. Incapaz de defender. Pode ser removido por habilidades que causem [Molhado].
+*  **[Veloz]** — Permite uma ação extra.
+*   **[Fadigado]** — Toda amplificação física e elemental é reduzida em 100% e todo gasto de Stamina é duplicado enquanto neste estado. 
+*    **[Queimação Arcana]** — Fadigado mas para efeitos de MANA
+*   **[Exausto]** — Reduz efeitos de Destreza e Força em 25%.
+-
+
+)
+
+|
+info (
+
+#Negativos
+
+* SUA BESTA MALDITA, PROFANA E IMUNDA! Você leva **50% de dano FINAL extra** do elemento divino e de prata.
+* Quando exposto a Lua Cheia você recebe a condição de **[DESCONTROLADO]**, atacando a tudo e todos sem pudor, sua transformação nessa condição não possui limite de tempo ou custos.
+* Quando for alvo de efeitos **mentais** role um teste de EGO contra si mesmo. Se perder neste teste você fica **[DESCONTROLADO]** e ativa sua Transformação.
+
+)
+INFO (
+#NEUTROS
+
+* Você não tem dificuldades para se passar por um ser de outra raça, porque anteriormente você era de outra raça mesmo. Lobisomens só podem ser de raças orgânicas.
+* Na primeira vez que cair a 0 de HP em um combate, recupere 25% de sua vida, adquira **[DESCONTROLADO]**  e ative sua transformação por 1 turno.
+
+)
+
+=
+=
+#EXEMPLOS DE LOBISOMENS:
+
+![Noble](https://i.pinimg.com/1200x/02/45/9f/02459f5d3a568421dcceabb015eab20d.jpg)
+![Noble](https://i.pinimg.com/1200x/a1/23/45/a12345b1095ec3bba64ce76534b24ec7.jpg)
+
+|
+
+![Noble](https://i.pinimg.com/736x/81/de/56/81de56be86f6196ebe7a72e3e12cb5f4.jpg)
+![Noble](https://i.pinimg.com/736x/47/5d/90/475d900ec36b06bec7082de77889f0d7.jpg)
+=

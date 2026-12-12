@@ -1,0 +1,69 @@
+title ( 
+    RAÇAS DE AVALON
+)
+head (
+# GIGANTES - Hp Base 100
+###+50% For e Con
+#-50% Sor e Des
+"São seres enormes que se vangloriam se sua força e de seu tamanho, sendo as suas maiores qualidades, podendo chegar a até 30 metros de altura. Dizem que os gigantes guardavam a antiga Yggdrasil ao lado dos elfos, dever esse que foi extinto com a ruptura do Nexus, assim como a Yggdrasil."
+
+|
+![Noble](https://i.imgur.com/7g0EZ9o.png)
+)
+INFO (
+#Positivos
+* Gigantes ainda possuem uma ligação intima com as raizes do mundo. Eles são incapazes de se perder em uma floresta.
+* Para viverem com mais facilidade entre as outras raças do Nexus, os gigantes desenvolveram uma técnica para suprimir sua altura a meros 1.9m. Porém isso é apenas um disfarce:
+)
+item (
+# FORMA VERDADEIRA
+## TÉCNICA 1
+-
+;GIGANTE, prioridade
+
+-
+
+**Requisitos** Gigante, você usou **UMA AÇÃO[a]** para sair do seu disfarce
+O Gigante entrou em sua forma verdadeira adquirindo sua **ALTURA** original. Ele obtém acesso as seguintes coisas apenas enquanto estiver em sua forma verdadeira:
+* Sua **FORÇA DE LEVANTAMENTO** tem **ESCALA 100**. Ou seja, você pode levantar uma quantidade de KG igual a 100x sua FORÇA.
+* Distância Corpo-a-Corpo para você é igual a 2/3 de sua **ALTURA**
+* Você tem **ESCALA 20** em HP e ESTAMINA
+* Todo **dano final** que seja **Fisico e Corpo-a-Corpo** inflingido por você é multiplicado por 1.2x.
+* Quando usar a ação **DEFENDER**, aumente sua CA em +2 ao invés dos +1 padrão.
+* Como sabemos que isso ta destinado a acontecer: Sair do seu disfarce para sua forma verdadeira dentro de um lugar apertado tem um dano igual a sua escala de HP, se a estrutura ou criatura que está impedindo seu crescimento sobreviver, VOCÊ também sofre esse dano.
+-
+
+)
+|
+info (
+
+#Negativos
+
+* A natureza metamorfa do disfarce dos gigantes cobra um preço alto em relação a logistica dos equipamentos. Todo **EQUIPAMENTO** forjado no tamanho comum deve conter uma runa especial para conseguir acompanhar seu tamanho, com essa runa custando 25% do preço atual do equipamento para ser anexada a uma peça.
+* Gigantes são seres desajeitados por natureza, em sua forma verdadeira seu deslocamento total é reduzido pela metade, porém nunca será menor que a sua altura.
+
+)
+INFO (
+#NEUTROS
+* Podem mudar o seu tamanho corporal sem afetar seus status, possuindo uma forma "normal" de 1.9m de altura e sua forma VERDADEIRA com sua **ALTURA** máxima.
+A **ALTURA** dos gigantes em sua forma verdadeira é diretamente baseada em sua CONSTITUIÇÃO:
+CON ➔ Altura Final
+100 ➔ 30,00 m
+80  ➔ 24,60 m
+50  ➔ 16,50 m
+25  ➔ 9,75 m
+10  ➔ 5,70 m
+1   ➔ 3,27 m
+Formula básica: CON × 0,27 + 3 = ALTURA FINAL
+
+)
+=
+#EXEMPLOS DE GIGANTES:
+
+![Noble](https://i.pinimg.com/736x/1b/b6/3b/1bb63bd83b3e3906bdaa125f94bdd5c0.jpg)
+![Noble](https://i.imgur.com/oOeqkP9.png)
+
+|
+
+![Noble](https://i.imgur.com/RsofZ5U.png)
+![Noble](https://i.imgur.com/vd85YDO.png)

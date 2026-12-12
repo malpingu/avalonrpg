@@ -1,0 +1,43 @@
+title ( 
+    RAÇAS DE AVALON
+)
+head (
+## Cog Heads - 80 HP Base
+###+10% CON e MAG
+#-10% EGO
+
+"Androides senscientes criados a partir de seres orgânicos, Cog Head é o nome pejorativo dado a estes experimentos da Corporação Alpha, produzidos na intenção de serem heróis para o marketing deste novo mundo, os Cog acabaram virando mão de obra barata. "
+
+|
+![Noble](https://media.tenor.com/t1n1t6CNI2IAAAAi/mega-man-x-mega-man-x-ultimate-armour.gif)
+)
+INFO (
+#Positivos
+* Cogs possuem um núcleo de conversão elemental embutido, na maioria das vezes especializado em conversão elétrica, mas você pode selecionar qualquer elemento. Você recebe **amplificação de +10%** nesse elemento e quando receber dano do mesmo, converta esse dano em MANA até o total da sua mana máxima, o excedente se torna um escudo de HP que dura até o final do turno.
+* Cogs possuem uma armadura natural, não necessitando de itens de armadura para se aproveitar da pericia [ARMADURA], bem como outros efeitos similares.
+
+)
+INFO (
+#NEUTROS
+* Cog possuem uma única parte orgânica escondida, não tendo necessidades orgânicas como alimentação, respiração ou mesmo descanso, sendo imunes a efeitos de **[SONO]**. Por outro lado, Cogs possuem uma dependência enorme de energia, tendo que reservar um pouco para emergências, caso a **MANA** de um Cog se esgote por completo, além dos efeitos de queima de mana padrão, o Cog imediatamente entra em um estado de falta de energia, e ao passar 3 turnos nesse estado, sua última parte orgânica morre, assim como o Cog. 
+
+)
+|
+info (
+
+#Negativos
+* A Guerra entre Cogs Revoltos e a Corporação Alpha perdura até hoje, sendo assim existem diversas contramedidas contra um Cog. Todo Cog possui um elemento a qual é ligado pelo seu Núcleo de Conversão, recebendo **+20% de dano** do elemento opositor ao elemento do seu Núcleo.
+* Cogs recebem **+10% de dano** de armas com o traço **[TECNOLÓGICA]**
+
+)
+
+=
+#EXEMPLOS DE COG HEADS:
+
+![Noble](https://i.pinimg.com/1200x/47/68/dd/4768ddb26686a1e1e30acf226d9acfa6.jpg)
+![Noble](https://i.pinimg.com/736x/f2/ae/47/f2ae4759ca4daef848b7926e2cf235e9.jpg)
+
+|
+
+![Noble](https://i.pinimg.com/1200x/c3/e4/68/c3e468a1f9678a786ac995a95cb300bb.jpg)
+![Noble](https://i.pinimg.com/1200x/56/5b/f7/565bf71c09402bacaaffc88432ccefbd.jpg)

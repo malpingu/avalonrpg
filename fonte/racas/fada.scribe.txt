@@ -1,0 +1,178 @@
+title ( 
+    RAÇAS DE AVALON
+)
+head (
+# Fadas - Hp Base ??
+"Seres feéricos de outro mundo, as fadas criaram raízes no Nexus pela alta concentração mágica, embora muitos as enxerguem como produtos ou material."
+
+)
+INFO (
+#Fadas tem 3 variações, especifique qual a sua entre:
+# * PIXIE
+# * NINFA
+# * WIP
+)
+=
+
+head (
+# Pixie - Hp Base 50 
+###+10% MAG, +5% DES E EGO
+#-10% FOR, -10% CON
+"Pixies foram as primeiras visitantes feéricas a explorarem o Nexus, elas são dotadas de um senso de aventura sem limites, ou talvez só estejam confiantes que podem te jogar de um lado pro outro com a telecinese."
+
+|
+![floresta](https://i.pinimg.com/1200x/4b/3f/f3/4b3ff329eae60967aed5edf9807cc08e.jpg)
+)
+INFO (
+#Positivos
+* Pixies possuem aptidão mágica natural recebendo **+15% de amplificação mágica**, também obtendo acesso a seguinte Habilidade:
+
+)
+item (
+# TELECINESE FÉERICA
+## TÉCNICA 1
+-
+;FADA,SOBRENATURAL
+
+-
+
+**Requisitos** Fada, aptidão mágica natural, uma mente funcional
+**Custo** 0 de mana, *UMA AÇÃO [A]*
+**Alcance** DISTÂNCIA PADRÃO
+Você pode **[MOVER]** e **[ARREMESSAR]** objetos ou seres com a mente. O limite do peso que você pode mover com sua telecinese é igual ao seu atributo de **MAGIA** X 25 em KG, enquanto a distância a qual pode arremessar é igual a sua **MAGIA**.
+Ex: 10 de magia = 250kg a 10 metros 
+Um ser pode tentar resistir a ser arremessado fazendo um teste de FOR vs MAG, em um sucesso ele é empurrado apenas metade da distância a qual a pixie pretendia arremessar, em um sucesso critico ele não se move.
+-
+
+)
+
+|
+info (
+
+#Negativos
+
+* Para uma pixie, esforço fisico é INFERNAL. Pixies tem **um slot de arma a menos** e seus corpos franzinos sofrem **+15% de dano fisico total**. 
+* Fadas de um modo geral possuem aversão ao metal processado. Fadas recebem **[QUEIMADURA]** por tempo indeterminado enquanto estão em contato com metais processados, sendo necessária **UMA AÇÃO** para cessar seus efeitos ao terminar o contato.
+* Pixies são MUITO leves, recebendo desvantagem em qualquer teste que envolva mover uma pixie do lugar com um efeito fisico, percorrendo o triplo da distância quando isso ocorre... Talvez isso explique a alta mortalidade.
+
+)
+INFO (
+#NEUTROS
+
+* Pixies tem deslocamento **[MÉDIO]** de voo determinado pela sua **MAGIA** (Mag*3), porém só podem voar livremente até atingirem 50% de sua mana, sendo necessário gastar **10 de mana** para se manter no ar após isso.
+* Ao custo de **UMA AÇÃO[A] e 25 de mana**, uma pixie pode balançar suas asas para espalhar um pó chamado de Pirlinpimpim em cima de alguém, permitindo que essa criatura voe com o mesmo deslocamento da Pixie por 3 turnos, mas a criatura recebe a condição de **[ALVO]** enquanto o efeito durar.... BRILHA DEMAIS!
+
+)
+
+=
+=
+#EXEMPLOS DE PIXIES:
+
+![Noble](https://i.pinimg.com/736x/54/5f/45/545f45a6938effd8209261f9ff3d2e00.jpg)
+![Noble](https://i.pinimg.com/1200x/57/18/be/5718be767350b0a0ac82ba22d7407ec2.jpg)
+
+|
+
+![Noble](https://i.pinimg.com/1200x/ba/77/f9/ba77f9e7bcbabc2a4fa59bbbfcb7d2d3.jpg)
+![Noble](https://i.pinimg.com/736x/4b/21/15/4b2115e2c3cb48f208612a21642a3f38.jpg)
+=
+
+head (
+# Ninfa - Hp Base 80
+###+10% MAG, +5% EGO
+#-10% DEX, -5% FOR
+"Guardiãs das florestas e santuários, Ninfas vieram ao Nexus prestar seus serviços aos espíritos da natureza deste mundo, eventualmente criando comunidades nos territórios que protegem."
+|
+![Noble](https://i.pinimg.com/736x/45/9a/0f/459a0ff618be5de5f55371a942b7d9dc.jpg)
+)
+INFO (
+#Positivos
+* Toda Ninfa pertence a uma comunidade abençoada por um deus ou espíritos natural, receba um **PET** ou **INVOCAÇÃO** de raridade **[INCOMUM]** daquele que abençoa sua comunidade;
+* Quando estiver em sua região de origem, ignore custos por serviços mundanos como hospedagem, transporte ou comida, você é da casa mesmo!;
+* Como guardiãs serenas, Ninfas tem acesso a seguinte habilidade para imobilizar invasores:
+
+)
+item (
+# Pólen Dourado
+## HABILIDADE 1
+-
+;NINFA,BIOLÓGICO
+-
+**Requisitos** Ninfa
+**Custo** *UMA AÇÃO [A]*, 25 de mana por aplicação
+**Alcance**  PADRÃO, EMANAÇÃO
+A Ninfa libera um pólen dourado de suas asas e o aplica em todos dentro da área, causando o efeito de **[SONO]** de maneira imediata. A indução contínua por **5 turnos** do pólen faz com que os afetados tenham seus sentidos bagunçados, perdendo um dos 5 sentidos aleatoriamente e adquirindo a condição de **[PARALISIA]** e **[AMNÉSIA]** por 1 turno. Alguém que sofreu o efeito de **[SONO]** fica **imune** após a primeira aplicação.
+-
+)
+|
+info (
+
+#Negativos
+
+* Fadas de um modo geral possuem aversão ao metal processado. Fadas recebem **[QUEIMADURA]** por tempo indeterminado enquanto estão em contato com metais processados, sendo necessária **UMA AÇÃO** para cessar seus efeitos ao terminar o contato.
+* Suas asas pesadas atrapalham parcialmente sua agilidade, com ninfas recebendo **DESVANTAGEM** em ações de esquiva;
+* Apesar de sua posição como Guardiãs, Ninfas muitas vezes não são levadas a sério por sua atitude serenal, recebendo **DESVANTAGEM** em qualquer teste de intimidação ou similar,
+
+)
+INFO (
+#NEUTROS
+
+* Ninfas podem usar suas asas pra voar pelo campo de batalha ou em situações livres, porém o peso do pólem afeta seu desempenho, enquanto estiverem voando, o peso que a mesma consegue carregar é cortado pela metade, assim como seu deslocamento enquanto estiver no ar, já que não são especializadas em voos longos
+
+)
+
+=
+#EXEMPLOS DE NINFAS:
+
+![Noble](https://i.pinimg.com/1200x/fb/d7/7f/fbd77f992315711dd881985210d0377e.jpg)
+![Noble](https://i.pinimg.com/736x/e0/3f/ef/e03fefbc54e446894983d030cd2faa9d.jpg)
+
+|
+
+![Noble](https://i.pinimg.com/736x/51/50/b8/5150b8c0b2896f5279daaa5ef62ba238.jpg)
+![Noble](https://i.pinimg.com/736x/96/f4/c1/96f4c1c4c73f56a612ab93b0e1734b69.jpg)
+=
+%
+head (
+# Elfo Noturno - Hp Base 50 
+
+|
+![florenoturrnosta](https://i.imgur.com/4mrY5j4.png)
+)
+INFO (
+#Positivos
+* Elfos noturnos são ligados a lua, tirando dela sua fonte de poder, durante a noite seus atributos aumentam em 25%
+* Durante as noites de lua, os elfos negros ganham uma camuflagem ótica passiva. 
+* Elfos negros podem pedir benção a lua, recebendo dela as direções a seguir, alvos a abater e etc 
+ 
+
+)
+
+|
+info (
+
+#Negativos
+
+* Por serem seres noturnos, durante o dia perdem 20% dos seus atributos 
+* Elfos noturnos tem inaptidão a magia arcana.
+
+)
+INFO (
+#NEUTROS
+
+* Elfos noturnos podem fazer um pacto com a lua oferecendo algo em troca de algo, quanto maior o valor oferecido, maior a recompensa recebida.
+
+)
+
+=
+=
+#EXEMPLOS DE ELFOS NOTURNOS:
+
+![Noble](https://i.imgur.com/neGAko0.png)
+![Noble](https://i.imgur.com/e0kfpWL.png)
+
+|
+
+![Noble](https://i.imgur.com/SyYN15C.png)
+![Noble](https://i.imgur.com/KOVbucD.png)
+=

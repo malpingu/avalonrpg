@@ -1,0 +1,70 @@
+title ( 
+    RAÇAS DE AVALON
+)
+head (
+## ANÁLOGO - 1 HP Base
+###+100% Mag, Ego e Sor*
+#-100% For, Con e Des*
+
+"Projeções eletrônicas vagamente humanas, sua sensciência é meramente especulativa, alguns teorizam que um Analogo é gerado após a exposição direta de um código a uma linha de Ley."
+
+|
+![Noble](https://i.pinimg.com/736x/7b/85/15/7b85154893b1ee9c85b4fbd51cbf213d.jpg)
+)
+INFO (
+#Positivos
+
+* Por ser eletrônico, enquanto está no Mundo Virtual um Análogo **não pode ser danificado por dano fisico, mágico ou elemental comum, sendo vulnerável apenas a Dano Espiritual, Elétrico ou Mental**;
+* Ainda no tópico acima, um Análogo obviamente é **imune a doenças, venenos e condições fisicas.**
+* Um Análogo não possui MANA ou ESTAMINA, no lugar ele possui **ESTÁTICA**, uma energia com Escala 20 por ATRIBUTO de MAGIA (20*Mag). Ele usa essa energia ao invés da mana do corpo que está possuindo;
+* Um Análogo tem deslocamento grande baseado em MAG (MAG*4), mas só poderá usar esse deslocamento para se infiltrar em objetos eletrônicos/arcanos ou seres artificiais com esses mesmos traços (Golens, construtos e similares), enquanto está infiltrado o Análogo é completamente indetectável **A MENOS** que esteja se infiltrando em algo que já possua um ser sensciente dentro (Receptáculos, artefatos etc.) ou caso o alvo da infiltração seja capaz de rodar um programa/magia de detecção;
+* Além de se infiltrar, um Análogo também pode INFECTAR:
+)
+item (
+# INFECTAR
+## HABILIDADE 1
+-
+;Analogo,SOBRENATURAL, ATEMPORAL
+
+-
+
+**Requisitos** Análogo, ???
+**Custo** 30 de ESTÁTICA por tentativa, *UMA AÇÃO [A]* (Variável)
+**Alcance** Pessoal
+O Análogo deve primeiro se infiltrar em seu alvo, e então tentar INFECTA-LO. Quando uma infecção começa, uma batalha de EgoxEgo se inicia, com o vencedor adquirindo o controle do corpo após essa ação, após isso o infectado pode escolher resistir ou apenas ceder o controle brevemente, cada batalha consome uma ação por tentativa de ambos os lados, não ter uma dessas ações por qualquer motivo resulta na vitória do lado oposto. Se o Análogo receber algum dano durante a tentativa ele também perde. Após 3 derrotas consecutivas um Análogo é expulso do corpo e o alvo se torna imune a INFECTAR por uma semana, caso o Análogo não tenha outro lugar para se infiltrar quando isso acontece.... Ele morre!
+Após 3 vitórias consecutivas, o Análogo possui o corpo e exila a consciência do antigo dono para o Mundo Digital, copiando os Atributos fisicos do mesmo enquanto infecta aquele corpo. Um corpo infectado dura 3 Narrações antes de estragar.
+-
+
+)
+
+|
+info (
+
+#Negativos
+
+* A ligação entre um Análogo e sua **ESTÁTICA** não é apenas intíma, mas também vital. Eles sofrem o dobro dos efeitos de **[QUEIMAÇÃO ARCANA]** e **[FADIGA]** com a diferença que sofrem isso quando sua ESTÁTICA atinge o valor especificado.
+* Para um Análogo qualquer dano que consiga acerta-los é como uma experiência nova, uma experiência dolorida. Eles sofrem **+100% de dano [ELÉTRICO] e [ESPIRITUAL]** e possuem desvantagem em testes contra **[EFEITOS MENTAIS]** e corrupções arcanas/eletronicas.
+
+)
+INFO (
+#NEUTROS
+
+* A existência de um Análogo é totalmente eletrônica, enquanto não está infectando nenhum corpo mecânico/arcano seus **ATRIBUTOS fisicos são zerados, apenas voltando a existir depois de uma possessão de um corpo válido, porém perdendo seu bônus elevado em seus ATRIBUTOS mentais** enquanto infecta esse corpo;
+
+* Por ser eletrônico, um Análogo possui apenas 1 de HP quando está no Mundo Virtual, mas todo dano primeiro reduz sua **ESTÁTICA** ao invés do HP;
+* Para todos os efeitos, habilidades de um Análogo sempre são SOBRENATURAIS mas nunca MÁGICAS.
+
+)
+
+=
+#EXEMPLOS DE ANÁLOGOS:
+
+![Noble](https://i.pinimg.com/736x/e6/92/c9/e692c9b75a791a0d2d2e150e3d5dee87.jpg)
+
+![Noble](https://i.pinimg.com/1200x/be/8c/3e/be8c3e5802b9f196015a9ff850e7242a.jpg)
+
+|
+
+![Noble](https://i.pinimg.com/736x/78/1f/a2/781fa288f27bd9ae73328a956f8adcda.jpg)
+
+![Noble](https://i.pinimg.com/736x/70/82/bd/7082bd5d778d02e598fe74283aced242.jpg)

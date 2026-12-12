@@ -1,0 +1,68 @@
+title ( 
+    RAÇAS DE AVALON
+)
+head (
+## Kobolds - 50 HP Base
+###+15% Des e Sor
+#-15% For e Ego
+
+"Seres de no máximo 1.5m que se assemelham a salamandras ou lagartos, Kobolds no Nexus são uma raça introduzida pelo Deus Viajante Grigori, atuando como seus mensageiros e da raça draconica. Kobolds são os mais fiéis servos de um dragão."
+
+|
+![Noble](https://i.pinimg.com/736x/27/79/00/27790023fb5156c3aa832d94b0da8cd3.jpg)
+)
+INFO (
+#Positivos
+
+* Kobolds receberam a benção do deus viajante, se tornando capazes de sobreviver passivamente a qualquer ambiente. Você se torna **IMUNE A EFEITOS AMBIENTAIS NATURAIS**, desde o calor e cinzas de um vulcão até o vácuo do espaço.
+* Um Kobold só é visto ao se revelar ou se a criatura desejar ver Kobolds. Até tomar **QUALQUER AÇÃO** direcionada a um ou mais seres, você é **[INDETECTÁVEL]** para eles. Aqueles que veêm o Kobold pela primeira vez se tornam imunes a isso;
+* Toda linhagem Kobold aprendeu a seguinte técnica:
+
+)
+item (
+# Salto Dimensional
+## Técnica 1
+-
+;SOBRENATURAL, ESPACIAL, TEMPORAL
+
+-
+
+**Requisitos** Você está em uma dimensão afetada por Espaço, Tempo e Matéria.
+**Custo**  *UMA AÇÃO[A]* ou *UMA REAÇÃO*[R] ou *1 Minuto*
+**Alcance** DISTÂNCIA EXTREMA/DIMENSIONAL
+Seus ancestrais foram treinados por aquela conhecida como Salteadora Dimensional, a primeira das mensageiras de Grigori. Com uma ação [a] você pode abrir um portal entre dois pontos que você possa ver em até distância EXTREMA, em qualquer angulo que desejar, ou se concentrar por 1 minuto para abrir um portal em qualquer lugar ou dimensão que você já tenha visitado por pelo menos 12 horas, Ooooou com uma reação[r] você pode abrir um portal para uma dimensão ou tempo aleatório.
+Seu portal é incapaz de ser criado dentro de seres ou de fechar com um deles passando.
+-
+
+)
+
+|
+info (
+
+#Negativos
+
+* Kobolds são nativos do **NEXUS** e seu personagem está saindo para explorar agora, logo, NENHUM Kobold pode ser da origem de **[REENCARNADO]** ou inicialmente ter viajado para outra dimensão por 12 horas ou mais.
+* A alma de um Kobold é ligada ao dragão que a sua linhagem serve, se esse dragão morrer, todos os seus Kobolds morrem junto. Um Kobold pode renegar sua linhagem e viver sua própria filosofia, mas ele perde o acesso a todos os seus neutros e sua imunidade ambiental.
+* Kobolds são uma delícia! **Carnívoros** e qualquer um bem informado potencialmente pode estar buscando sua cauda. Predadores irracionais com fome te terão como [ALVO] primário.
+
+)
+INFO (
+#NEUTROS
+
+* Um Kobold assume os aspectos do dragão ao qual sua linhagem serve, assumindo as características fisicas do mesmo (cor de escamas, chifres e etc) e possuindo uma **VANTAGEM e uma DESVANTAGEM ELEMENTAL passivamente**, de acordo com o elemento que o dragão representa. Essa vantagem/desvantagem se acumula com as de seu equipamento, podendo fornecer um **aumento de até 1,5X total em ambas**;
+* Toda linhagem de Kobold é subordinada a um dragão, cheque com o ADM responsável quem são os inimigos e aliados desse dragão;
+* Sua forma fisíca revela seu mestre, seu corpo se adaptou para se parecer com ele (cor de escama, chifres etc).
+)
+
+=
+#EXEMPLOS DE KOBOLDS:
+
+![Noble](https://i.pinimg.com/736x/54/59/34/545934643b25570b315b4440e0ba492f.jpg)
+
+![Noble](https://i.pinimg.com/736x/61/60/2b/61602b55e88a231b9bad85ec71911560.jpg)
+
+|
+
+![Noble](https://i.pinimg.com/1200x/16/3b/eb/163beb7f283dbfd64cc3ee0aa9b6c9e0.jpg)
+
+![Noble](https://i.pinimg.com/736x/6d/1d/8f/6d1d8f76180437166c4c99d032ed50c9.jpg)

@@ -1,0 +1,166 @@
+title ( 
+    RAÇAS DE AVALON
+)
+head (
+# DEMONIOS - Hp Base ??
+"As castas mais baixas dos invasores dos Nexus, um personagem demoniaco é um agente raso ou um desertor fraco demais para se dar o esforço de se ir atrás."
+
+)
+INFO (
+#Demônios  tem 3 variações, especifique qual a sua entre:
+# * TIEFLING
+# * DIABRETE
+# * SUCCUBI
+)
+=
+
+head (
+# TIEFLING - Hp Base 80
+###+5% em três atributos
+"Herdeiro de linhagem demoníaca expulso de sua familia ou talvez uma bucha de canhão para as legiões, como um hibrido é quase impossível que um dia você tenha algum respeito de seus parentes demoníacos."
+
+|
+![floresta](https://i.pinimg.com/1200x/5d/ab/b4/5dabb40e4f7c611551c62ecf6da2447e.jpg)
+)
+INFO (
+#Positivos
+* Tieflings possuem aptidão elemental referente a seu ancestral demoníaco, recebendo **NÍVEL EXPERT EM UMA PERÍCIA DE MAGIA**, **este nível sobe para MESTRE no lvl 10**.
+* Seja pela sua criação demoníaca ou constante preconceito, todo Tiefling sabe como usar a seguinte magia:
+
+)
+item (
+# DEVIL TRIGGER
+## HABILIDADE 1
+-
+;tiefling, PRIORIDADE
+
+-
+
+**Requisitos** Tiefling
+**Custo** 100 de STAMINA, *UMA AÇÃO [A]*, uma vez por combate
+**Alcance** PESSOAL
+**Duração** 3 turnos
+Seu sangue demoníaco aflore com tudo, o buff em seus três atributos iniciais aumenta para **50%**, você ganha um aumento em todo o seu **dano FINAL de 1,5x**, recuperando metade de todo dano infligido como regeneração. Nesta forma você ganha asas e **[DESLOCAMENTO EXTREMO]** de voô, além disso **aumente o Alcance de todas as suas habilidades em um passo (Padrão>Média>Grande>Extrema)**
+-
+
+)
+
+|
+info (
+
+#Negativos
+
+* Sua herança deixou uma incomoda alergia ao sagrado. Você leva **50% de dano FINAL extra** do elemento divino e de prata.
+* Mesmo autorizados a atuar em nome da Guilda, Tieflings recebem **-50% de CRÉDITOS** de missões oficiais.
+
+)
+INFO (
+#NEUTROS
+
+* Tieflings sempre sofrerão de extrema cobrança de seus mestre demônios ou da própria guilda, mas ao provarem seu valor eles serão recompensados. Alcance LVL 10 após escolher um lado na Invasão do Nexus para clamar sua recompensa.
+
+)
+
+=
+=
+#EXEMPLOS DE TIEFLINGS:
+
+![Noble](https://i.pinimg.com/736x/bd/19/04/bd190451a44b90a4e1e6bdb9f3692699.jpg)
+![Noble](https://i.pinimg.com/736x/c3/7d/09/c37d0934812cef21b00d7df273580e0c.jpg)
+
+|
+
+![Noble](https://i.pinimg.com/1200x/dd/46/ab/dd46ab8991f0f624630da754c471b5b2.jpg)
+![Noble](https://i.pinimg.com/736x/2c/1b/2c/2c1b2c66c5ec9bc14e66d3b954b944dc.jpg)
+=
+
+head (
+# Diabrete - Hp Base 50
+###+10% MAG, +10% DEX, +10% EGO
+#-30% FOR
+"Demonios baixinhos especializados em infiltração e serventia simples, diabretes tem entre 30 e 140cm de altura, por vezes assumindo o disfarce de crianças humanas, fadas ou mesmo gnomos."
+
+|
+![Noble](https://i.pinimg.com/1200x/59/06/d7/5906d7b942da774ae5da5319f7f9edb2.jpg)
+)
+INFO (
+#Positivos
+* Nem todo diabrete serve a um Lorde Demônio, aqueles do tipo Homunculo são criados por usuários de magia especializada, portanto é impossível discernir seu verdadeiro mestre e intenções até que você deixe isso óbvio. Se torne **imune a leitura mental, efeitos para controla-lo e sedução que não venham de seu *  MESTRE*.**
+* Você é fraco e seu mestre reconhece isso, lhe concedendo uma **ORIGEM EXTRA** com mais 3 HABILIDADES (3 de uma origem, 3 de outra). Verifique a compatibilidade de origens com o ADM responsável.
+* Todo diabrete possui a capacidade de mudar a própria aparência a bel prazer desde que respeite o seu próprio tamanho, também possuindo um *PAR DE ASAS* ao qual pode usar para voar com [DESLOCAMENTO PADRÃO]
+
+)
+
+|
+info (
+
+#Negativos
+
+* Todo diabrete serve a um *MESTRE* ao qual sua alma está ligada. 25% dos seus ganhos monetários **OFICIAIS e XP** vão diretamente pra ele.
+* Seu poder é concedido pelo seu *MESTRE*, portanto diabretes são incapazes de obter Origens **[MUNDANAS] e [SOBRENATURAIS] com exceção das origens de CONTRATADO e PATROCINADO**. Origens de [ARTEFATO] e [TECNOLOGIA] podem ser escolhidas inicialmente sem limitações, mas foram concedidas a você pelo seu *MESTRE*.
+* Como um demônio você recebe **50% de dano FINAL extra** do elemento divino e de prata.
+
+)
+INFO (
+#NEUTROS
+
+* Se desvencilhar de seu *MESTRE* lhe tira todos os contras concedidos pela sua relação com ele, mas também tira todos os prós dessa relação. Nada impede dele te caçar se estiver vivo.
+
+)
+
+=
+#EXEMPLOS DE DIABRETES:
+
+![Noble](https://i.pinimg.com/736x/36/68/98/366898b9ef160acd262401be0eeeaeeb.jpg)
+![Noble](https://i.pinimg.com/736x/51/ca/3e/51ca3efe11f0b155dc427a154783b625.jpg)
+
+|
+
+![Noble](https://i.pinimg.com/736x/63/9d/8e/639d8e08a5ae452fdf54d0f54c64209c.jpg)
+![Noble](https://i.pinimg.com/736x/ab/95/e5/ab95e55cd34c3d89a11b717eba5ce69e.jpg)
+=
+
+head (
+## SUCCUBI - 100 HP Base
+###+10% Con e Ego
+#-10% Des e Sor
+"Demônios criados de energia umbral, possuem conexão com ela, forjando a escuridão para seus propósitos."
+|
+![Succubus](https://i.pinimg.com/736x/b0/31/49/b03149c0c959133d9542f8c3e74069fe.jpg)
+)
+info (
+#Positivos
+* Mesmo que seus traços fisicos não gerem atração, seu charme sobrenatural cuida disso para você. Todos os seres potencialmente podem ser atraídos por uma succubi, e toda vez que tentarem te atacar ou afetar com um efeito nocivo para as succubi, role 1d20 sem modificadores, se o resultado for 5 ou inferior, negue este efeito ou ataque.
+* SuccubI podem se alimentar da energia vital de um alvo, usando seu traço de nascimento:
+)
+item (
+# Olhar Maligno
+## HABILIDADE 1
+-
+;SUCCUBI,SOBRENATURAL
+-
+**Requisitos** SuccubI, contato visual direto com o alvo.
+**Custo** *UMA AÇÃO [A]*, contínuo enquanto o elo durar
+**Alcance** DISTÂNCIA PADRÃO
+A Succubus olha seu alvo nos olhos, criando um elo com ele. Alimentar esse elo com prazer e luxúria faz com que a SuccubI sugue energia vital do alvo, alimentando-se dele (**3% de suas energias por turno**). O elo pode ser quebrado se o alvo passar em um teste de **Constituição contra Ego**.
+-
+)
+|
+info (
+#Neutros
+* **Criação Umbra:**  Quando um elo é criado com o alvo, a Succubi tem 25% de chance de "engravidar" dele, concentrando parte da energia mágica do alvo em seu ventre, entrando num estado semelhante a gravidez. Durante esse estágio, fica enfraquecida, perdendo **50% dos seus atributos**, porém, após **UMA SEMANA**, o "parto" é concluído, gerando uma criatura das sombras que é considerada como um pet. Tendo 50% dos atributos base de sua mãe e com duas das HABILIDADES de seu "pai".
+)
+info (
+#Negativos
+* Seu grande destaque lhe dá desvantagem em cenas e rolagens de ações sorrateiras. 
+* Além disso, durante o combate, se torna o alvo primário de ataques e magias passivamente.
+)
+
+=
+
+#EXEMPLOS DE SUCCUBI:
+![Succubus](https://i.pinimg.com/736x/be/66/2f/be662f552c5f53999aa9d406d015916f.jpg)
+![Succubus](https://i.pinimg.com/1200x/4c/cd/c5/4ccdc515c1972709d0536f035bec00c4.jpg)
+|
+![Succubus](https://i.pinimg.com/736x/35/82/c1/3582c13a1905aae5bacf12c21faa7aa7.jpg)
+![Succubus](https://i.pinimg.com/736x/5c/29/fc/5c29fc3acb9555e7e5aae4cc153b3337.jpg)

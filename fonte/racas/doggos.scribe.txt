@@ -1,0 +1,62 @@
+watermark (
+Rex
+)
+title ( 
+    RAÇAS DE AVALON
+)
+head (
+# DOGGOS - Hp Base 50
+###+10% EGO e DES
+#-10% For e Mag
+"Diferentes de Demi-Humanos, Doggos nunca foram humanos, evoluindo para humanoides a partir de experimentos genéticos em cães domésticos."
+
+|
+![Noble](https://i.pinimg.com/736x/21/96/fd/2196fd4a170ff3ef7d790d88c88b2fd3.jpg)
+)
+INFO (
+#Positivos
+* Doggos são uma raça social e emanam isso, de maneira literal na verdade. Se um Doggo está no seu grupo de missão e está sendo **VISTO** por seus aliados, eles recebem **+1 passivamente em todas as suas rolagens**;
+* Sendo uma raça que evoluiu a partir dos cães domésticos, Doggos absorveram o conceito por trás disso, sendo capazes de usar ações de **COMANDAR/INVOCAR** com uma ação livre[f] (sem consumir suas ações padrões);
+* Um doggo não é só o lider de sua matilha, ele também socorre seu bando:
+)
+item (
+# AO RESGATE!
+## TÉCNICA 1
+-
+;DOGGO, prioridade
+
+-
+
+**Requisitos** Doggo, **UMA AÇÃO[a]** ou **REAÇÃO[R]**
+**Gatilho** Um aliado sofreu um dano que o levaria a 0 de HP ou caiu inconsciente por conta de outro efeito.
+O doggo percorre até **TRIPLO** do seu maior deslocamento para alcançar seu aliado, caso alcance ele então o leva até o local seguro mais próximo, livrando seu aliado e a si mesmo do efeito que ativou esta técnica.
+Sim, na teoria se multiplos aliados caírem você pode resgatar quantos suas ações permitirem
+-
+
+)
+|
+info (
+
+#Negativos
+
+* A parte dura de ser tão leal é enfrentar a perda, mesmo com breves interações, Doggos criam uma conexão que deixa toda perda mais difícil. Quando presencia a morte de um aliado (seja player, pet, invocação ou npc) que **não possui afinidade negativa**, o doggo entra em um estado de **LUTO**, sofrendo **DESVANTAGEM em todas as suas rolagens e falhando automaticamente em testes [MENTAIS] por 2 semanas (reais)**;
+* Os instintos primitivos de obediência ainda perduram. Um doggo recebe **DESVANTAGEM em rolagens contra efeitos que tentam controla-los**;
+* Se um doggo está em uma instanciada sem aliado algum, ele sofre **-1 em todas as suas rolagens**.
+
+)
+INFO (
+#NEUTROS
+* Doggos são incapazes de distinguir cores além do cinza, branco, amarelo e azul;
+* Por outro lado sua audição e faro são extremamente aguçados, sendo **bem sucedidos em todo teste que requeira um dos dois**, porém isso também os torna **vulneráveis** a efeitos que se espalhem por gases ou sons, **falhando nos testes para resistir a esses efeitos**.
+
+)
+=
+#EXEMPLOS DE DOGGOS:
+
+![Noble](https://i.pinimg.com/1200x/6e/d1/a6/6ed1a680ff7d361486ebb3a93668b746.jpg)
+![Noble](https://i.pinimg.com/736x/e9/03/a0/e903a057ed89330e8ce667602c71abe5.jpg)
+
+|
+
+![Noble](https://i.pinimg.com/736x/77/7b/23/777b2353fb9cad11bf4b16a6e1643755.jpg)
+![a](https://i.pinimg.com/1200x/46/1b/40/461b400fb9bcae95ee74cf1afe78726b.jpg)

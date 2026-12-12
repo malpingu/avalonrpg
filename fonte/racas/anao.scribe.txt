@@ -1,0 +1,51 @@
+title ( 
+    RAÇAS DE AVALON
+)
+head (
+# ANÕES - Hp Base 100
+###+10% For e Con
+#-20% Mag
+"A Terra forjou a raça enânica do interior dos vulcões, com determinação inabalável, mentes inventivas e principalmente CORPOS ROBUSTOS, os Anões escavaram seu reinado a partir da rocha-mãe neste novo mundo."
+|
+![Noble](https://media1.tenor.com/m/U_Rn7s4Vjt8AAAAd/dwarf-chad-chad-dwarf.gif)
+)
+INFO (
+#Positivos
+* Os anões foram obrigados a se adaptarem e inventarem soluções para tudo. Um Anão possui um **bonus de rolagem de +1 em todas as pericias**, podendo executar ações treinadas de pericia mesmo sem te-la treinado antes.
+* Viver no subterraneo permitiu aos anões **IMUNIDADE ao calor e pressão extrema**. (Isso inclui pressão causada por apertos e similares.)
+* Um anão possui musculos estupidamente desenvolvidos, obtendo a seguinte habilidade:
+)
+item (
+# MUSCULOS ADAMANTINOS
+## HABILIDADE 1
+-
+;ANÃO,mundano
+-
+**Requisitos** ANÃO
+**Custo** Uma vez por dia, *REAÇÃO [R]*
+**Gatilho** O Anão iria sofrer um golpe fatal
+**Alcance** PESSOAL
+Por puro instinto, os musculos do anão se comprimem a niveis absurdos, o salvando completamente de um ataque que o mataria. O Anão entra em um estado de [FADIGA] por conta do esforço absurdo de seus musculos.
+)
+|
+info (
+#Negativos
+* Anões são seres em sua maioria robustos, tanto peso condensado em uma massa pequena corta sua velocidade total pela metade, assim como os torna **INCAPAZES de flutuar** por conta própria, seja na água ou no ar;
+* A maioria dos anões são irritadiços, recebendo **DESVANTAGEM** em qualquer rolagem para resistir a um efeito que queira causar raiva, bem como em efeitos que queiram acalma-los;
+
+)
+INFO (
+#NEUTROS
+* O subterraneo fortaleceu o corpo enânico, ao mesmo tempo que enfraqueceu sua ligação com a Mana do mundo. Anões possuem **15% de resistencia a dano fisico** mas recebem **15% a mais de dano mágico**.
+
+)
+=
+#EXEMPLOS DE ANÕES:
+
+![Noble](https://i.imgur.com/jKF5BcD.png)
+![Noble](https://i.imgur.com/MOXUkWV.png)
+
+|
+
+![Noble](https://i.imgur.com/tLOno6R.png)
+![Noble](https://i.imgur.com/XPyeo4A.png)
