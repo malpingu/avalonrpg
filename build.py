@@ -83,6 +83,7 @@ def prep(lines):
     for l in lines:
         if l.strip() in ('|','-','/','='): continue
         l=re.sub(r'\s*\(\(\+*[^()]*\)\)\s*$','',l)
+        l=re.sub(r'(!?\[[^\]]*\])\s+\((https?://)',r'\1(\2',l)
         m=re.match(r'^#+\s*\*\s+(.*)$',l)        # "# * item" usado como marcador de lista
         if m: l='* '+m.group(1)
         else: l=re.sub(r'^(#{1,6})(?=[^#\s])',r'\1 ',l)
