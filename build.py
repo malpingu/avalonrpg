@@ -100,6 +100,8 @@ def md(lines):
     h=markdown.markdown(t,extensions=['tables','sane_lists'])
     h=re.sub(r'<h([12])>',r'<h3>',h); h=re.sub(r'</h([12])>','</h3>',h)
     h=re.sub(r'<h([3-6])>',lambda m:'<h4>' if m.group(1)!='3' else '<h3>',h); h=re.sub(r'</h([3-6])>',lambda m:'</h4>' if m.group(1)!='3' else '</h3>',h)
+    h=re.sub(r'<img[^>]*src="URL_AQUI"[^>]*>','',h)
+    h=re.sub(r'<p>\s*</p>','',h)
     h=re.sub(r'(<img[^>]*>)\s+(?=[^<\s])',r'\1</p><p>',h)
     h=h.replace('<img ','<img referrerpolicy="no-referrer" loading="lazy" ')
     h=re.sub(r'href="https?://scribe\.pf2\.tools/v/([A-Za-z0-9]+)[^"]*"',lambda m:('href="@@BASE@@'+LOCAL[m.group(1)]+'"') if m.group(1) in LOCAL else m.group(0),h)
@@ -135,7 +137,7 @@ def render_head(lines, first, idx):
         if m and not started: heads.append(m.group(1)); continue
         if l.strip(): started=True
         body.append(l)
-    imgs=IMG.findall('\n'.join(body))
+    imgs=[u for u in IMG.findall('\n'.join(body)) if u!='URL_AQUI']
     text=[l for l in body if not IMG.search(l)]
     name=heads[0] if heads else 'Sem título'
     nm,hp=(name.split(' - ',1)+[''])[:2] if ' - ' in name else (name,'')
