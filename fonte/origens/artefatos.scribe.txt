@@ -1,0 +1,347 @@
+head (
+# Artefatos   
+"Não é tão complexo assim, são itens espertinhos."
+_ Alguém
+-
+)
+
+# Artefatos?
+![Nix](https://i.imgur.com/U8pNjPX.png)
+-
+Um artefato é um item de uma memória poderosa, envolvido em uma história pessoal e não menos importante, imbuídos com capacidades únicas e distintas. Os primeiros artefatos são datados de um universo anterior que girava em torno deles, hoje isso já é um pouco mais raro, mas isso não os torna menos únicos. Muitos dos artefatos espalhados pelo Nexus são derivados de universos diferentes dos seus, mas não há nada impedindo o nascimento de novos artefatos em um universo.
+
+-
+
+
+
+
+
+
+|
+<!-- Column break -->
+note (
+# Meu poder? Quase
+As habilidades de um personagem com esta origem de poder vem diretamente do seu artefato inicial, que muitas vezes será totalmente fiel a você, embora seja bom não provocar.
+Todo artefato possui sua própria linha de pensamento e maneirismos de RP, seu artefato inicial pode ter seus ideais e controle narrativo determinados pelo próprio jogador, mas novos artefatos adquiridos terão suas personalidades e RP executados pelos narradores que o disponibilizaram, podendo até mesmo discordar de você se acharem necessário.
+Apenas um artefato pode ser sintonizado por vez, alternar a sintonização de um artefato em meio ao combate custa uma ação [a] e corta seu acesso as habilidades do artefato anteriormente sintonizado, adquirindo as do seu artefato atual.
+# Ele anda? Sim!
+Um artefato tem dano/defesa equivalente a sua forma de item, bem como possui o **dobro das capacidades fisicas de seu mestre** sintonizado, como por exemplo sua força de levantamento, deslocamento e etc. O que difere um artefato de um ser comum é o fato de serem completamente imortais, possuindo uma "barra de quebra" (uma espécie de HP), a quantidade desta barra é equivalente a duas vezes o HP de seu mestre sintonizado, quando a barra de quebra de um artefato cai a 0, o artefato fica incapacitado por 1 turno, retornando um turno depois com 90% de sua barra de quebra recuperada, diminuindo para 70% na sua segunda queda, e depois 50% na sua terceira, um artefato que caia uma quarta vez fica inutilizado até o fim do combate. Se o mestre sintonizado de um artefato for morto, ele retorna para sua forma de item até ser empunhado por outra pessoa para retornar a sua forma humanoide/bestial.
+Usar a forma humanoide/bestial de um artefato para um ataque básico consome uma ação [A] ou um número de ações determinado pela habilidade do artefato.
+#Humanoide, bestial ou item?
+Todo artefato possui uma forma de item, mesmo que seja humanoide ou bestial, podendo ser alternada livremente se tiver a capacidade. Alguns artefatos humanoides podem até empunhar a si mesmos.
+Artefatos bestiais e humanoides possuem a mesma capacidade que suas formas de itens, portanto um artefato que possua em sua forma de item o efeito de uma runa, também a possuirá quando transformado.
+
+)
+
+
+
+/
+=
+title (
+    ORIGENS DE ARTEFATOS
+)
+head (
+## 🗿 ANCESTRAL
+-
+"Um artefato que carrega memórias de outro tempo, ele procura segredos e conhecimento ancestral, simplesmente pelo prazer da descoberta."
+|
+![Ancestral](https://i.pinimg.com/originals/87/c9/8c/87c98c6fe8453384cb85b35ea71b3830.gif)
+)
+
+note (
+# Escolha entre uma das seguintes habilidades:
+)
+
+item (
+# Ecos do Passado :r:
+## ANCESTRAL
+-
+;SOBRENATURAL,ANCESTRAL
+-
+**Custo** *UMA REAÇÃO [R]*
+**Limite** 1 uso por combate
+O artefato pulsa e emite uma onda invisível que varre a região, mapeando tudo em **(Magia + Destreza) ÷ 5 metros quadrados** — inimigos, aliados e pontos de interesse têm suas informações expostas ao usuário. Reativando, o usuário mergulha na memória do lugar, vendo **ecos do que aconteceu ali**.
+-
+)
+
+|
+
+item (
+# Rebobinar :r:
+## ANCESTRAL
+-
+;SOBRENATURAL,ANCESTRAL
+-
+**Custo** *UMA REAÇÃO [R]*
+**Alcance** DISTÂNCIA PADRÃO
+**Limite** 1 uso por combate
+O artefato brilha em azul e envolve o alvo na mesma coloração — o tempo ao redor dele hesita, e o usuário puxa de volta qualquer ação dos últimos **3 turnos**, como se ela **nunca tivesse acontecido**.
+-
+)
+
+/
+
+=
+
+head (
+## ⚔️ GUERREIRO
+-
+"Um artefato que existe pelo prazer da batalha, ele com certeza não vai ligar muito se seu usuário for um troglodita."
+|
+![Guerreiro](https://i.pinimg.com/originals/2d/d2/9f/2dd29f02cb42eb86d6ec0105f6540b18.gif)
+)
+
+note (
+# Escolha entre uma das seguintes habilidades:
+)
+
+item (
+# Mortalha dos Justos :aaA:
+## GUERREIRO
+-
+;SOBRENATURAL,GUERREIRO
+-
+**Custo** *TRÊS AÇÕES [AaA]*
+**Alcance** DISTÂNCIA PADRÃO
+**Limite** 1 uso por combate
+A arma é fincada no solo e **cinco réplicas espectrais** irrompem da terra em pontos diferentes ao redor do alvo. Cada réplica realiza sua própria rolagem de acerto causando dano com **ESCALA 10 no seu maior status** como dano espiritual
+-
+)
+
+|
+
+item (
+# Muralha de Jacó :r:
+## GUERREIRO
+-
+;SOBRENATURAL,GUERREIRO
+-
+**Custo** *UMA REAÇÃO [R]*
+**Alcance** DISTÂNCIA PADRÃO
+**Limite** 1 uso por combate
+Um campo translúcido e pesado envolve até **2 aliados escolhidos**, absorvendo dano equivalente a **100% da vida máxima do usuário** por **2 turnos**.
+-
+)
+
+/
+
+
+
+item (
+# Efíge da Legião :r:
+## GUERREIRO
+-
+;SOBRENATURAL,GUERREIRO
+-
+**Custo** *UMA REAÇÃO [R]*
+**Alcance** DISTÂNCIA PADRÃO
+**Limite** 1 uso por combate
+Um brado que ecoa além do físico — o usuário e até **2 aliados** têm todas as estatísticas aumentadas em **15% + 1% a cada 10 de Ego** por **3 turnos**, erguendo também o efeito **[Moral]** sobre todos os afetados.
+-
+)
+
+=
+
+head (
+## 🔮 CONJURADOR
+-
+"Um artefato focado no uso de magias para os mais diversos fins, seja conjurar espiritos antigos, controlar o campo de batalha ou só fazer um show."
+|
+![Conjurador](https://i.pinimg.com/originals/07/67/6c/07676c012f4a3e185925dfddfcc4d57b.gif)
+)
+
+note (
+# Escolha entre uma das seguintes habilidades:
+)
+
+item (
+# Conjuração Explosiva :aa:
+## CONJURADOR
+-
+;SOBRENATURAL,CONJURADOR
+-
+**Custo** *DUAS AÇÕES [AA]*
+**Alcance** DISTÂNCIA PADRÃO
+**Limite** 1 uso por combate
+Um círculo mágico de **8 metros** se abre no ponto escolhido, pulsando com uma atração que dificulta a fuga dos que estão dentro. Após **1 turno de canalização**, colapsa em uma explosão de mana pura causando **65 de PODER** em dano mágico a todos na área.
+-
+)
+
+|
+
+item (
+# Conjuração de Socorro :a:
+## CONJURADOR
+-
+;SOBRENATURAL,CONJURADOR
+-
+**Custo** 25 de mana, *UMA AÇÃO [A]*
+**Alcance** DISTÂNCIA PADRÃO
+O usuário firma contrato com um **espírito elemental menor**, podendo invocá-lo em campo pelo mesmo custo quando desejar. Permanece por **3 turnos**.
+
+* 🌟 **Luz** — Cura
+* 🌑 **Trevas** — Debuff
+* 🌍 **Terra** — Buff
+* 💧 **Água** — Proteção
+* 🌀 **Vento** — Buff Físico
+* 🔥 **Fogo** — Ataque
+
+*Valores individuais definidos pelo administrador com base no nível do personagem.*
+-
+)
+
+/
+
+
+item (
+# Conjuração de Grilhões :a:
+##  CONJURADOR
+-
+;SOBRENATURAL,CONJURADOR
+-
+**Custo** 35 de mana, *UMA AÇÃO [A]*
+**Alcance** DISTÂNCIA PADRÃO
+Grilhões mágicos se prendem ao alvo, roubando **1 ação por turno** por **3 turnos** enquanto drenam **1% da vida e mana máximas do conjurador** para se manterem. Quebram imediatamente se o conjurador sofrer **dano direto**.
+-
+)
+
+=
+
+head (
+## 🃏 CANALHA
+-
+"Nunca confie em um Artefato do tipo Canalha, nem se for o seu próprio artefato"
+"CANALHAAAAAA!"
+|
+![Canalha](https://i.pinimg.com/originals/6e/c2/ab/6ec2abc2ddfb26479f76231883ff145d.gif)
+)
+
+note (
+# Escolha entre uma das seguintes habilidades:
+)
+
+item (
+# Charme Natural :a:
+## CANALHA
+-
+;SOBRENATURAL,CANALHA
+-
+**Custo** 25 de mana, *UMA AÇÃO [A]*
+**Alcance** DISTÂNCIA PADRÃO
+Dentro ou fora de combate, um olhar é suficiente — o usuário trava contato visual com o alvo iniciando uma disputa de **Ego × Constituição**, com **+1 na rolagem** para quem tiver o maior valor. Vencendo a DT, aplica **[Charme]** por **3 turnos** em combate ou **2 ações** fora dele.
+-
+)
+
+|
+
+item (
+# Mãos Leves :a:
+## CANALHA
+-
+;SOBRENATURAL,CANALHA
+-
+**Custo** 15 de mana, *UMA AÇÃO [A]*
+**Alcance** DISTÂNCIA CORPO-A-CORPO
+Com um toque discreto o Canalha tenta apanhar um item do alvo rolando **1d100 + 1 por cada 4 pontos de Sorte** — quanto maior o resultado, melhor o item obtido. Usado mais de **2 vezes contra o mesmo alvo**, é **automaticamente percebido**.
+-
+)
+
+/
+
+=
+
+head (
+## 🔆 SERVO
+-
+"Um vassalo de uma entidade do velho mundo, o Servo carrega a vontade de seu mestre e guia o seu atual usuário no caminho dele.
+|
+![Servo](https://i.pinimg.com/originals/5d/1b/ac/5d1baca62055e573ef6255fbd5d82b4f.gif)
+)
+
+note (
+# Escolha entre uma das seguintes habilidades:
+)
+
+item (
+# Deidade Antiga :aa:
+## SERVO
+-
+;SOBRENATURAL,SERVO
+-
+**Custo** *DUAS AÇÕES [AA]*
+**Alcance** DISTÂNCIA PADRÃO
+**Limite** 1 uso por combate
+Energia ancestral se acumula no campo até colapsar em uma explosão mágica massiva causando **65 de PODER + 1% de dano mágico por ponto de Ego**. O usuário pode sacrificar mana adicional para ampliar: cada **5% de Mana** extra expande o raio em **1 metro** e aumenta o dano em **+2%**.
+-
+)
+
+|
+
+item (
+# Véu Antigo :a:
+## SERVO
+-
+;SOBRENATURAL,SERVO
+-
+**Custo** *UMA AÇÃO [A]*
+**Limite** 1 uso por combate
+Uma divindade do antigo mundo se manifesta através do artefato por **3 turnos** — quanto maior o grau da entidade invocada, mais devastadora sua **presença no mundo físico**.
+-
+)
+=
+title (
+    
+)
+head (
+## 🧠 TULPA
+-
+"Diferente de outros artefatos, uma Tulpa não é criada externamente ou transformada a partir de um ser já existente, sendo uma criatura-artefato materializada pelos pensamentos de seu usuário. Nem sempre isso significa uma coisa boa."
+|
+![Ancestral](https://i.pinimg.com/736x/d2/0f/c9/d20fc9ffa0822f0921b4f908f0148fd8.jpg)
+)
+note (
+##SOBRE A TULPA
+)
+ Ao contrário de um artefato comum, uma tulpa não possui uma forma de item e nem pode ser usada em sua forma humanoide/bestial como aliado de maneira convencional, se manifestando apenas como uma visão dentro da mente do seu usuário.
+ Tulpas se manifestam pelos mais diversos motivos, mas as duas mais comuns vem de mentes perturbadas que lutam contra si mesmas e daqueles carentes de afeto. Alguns dizem que pode se forçar a criação de uma Tulpa, mas eu não recomendaria...
+/
+note (
+# Escolha entre uma das seguintes habilidades:
+)
+
+item (
+#  VOCÊ deveria se...:a:
+##Tulpa
+-
+;ARTEFATO,TULPA, prioridade, psiquico
+-
+**Custo** *UMA AÇÃO [A]*
+**Alcance** DISTÂNCIA EXTREMA
+**Limite** 1 uso por combate
+Sua tulpa foi manifestada a partir de seus pensamentos auto-destrutivos. Um pulso psiquico é emanado a partir do usuário em **[DISTANCIA EXTREMA]**, os afetados devem usar todas as suas ações neste turno para realizar o seu melhor ataque ou habilidade contra si mesmo. Isso obviamente afeta o próprio usuário.
+-
+)
+
+|
+
+item (
+# MINHA TULPA...
+## TULPA
+-
+;ARTEFATO,TULPA
+-
+
+**Requisitos** Você não demonstra afeto por outros seres e não tem NÍVEL DE AFINIDADE +5 com ninguém.
+
+Sua tulpa foi manifestada a partir de seu desejo desesperado por alguém que o amasse nessa sua vida patética.
+A sua Tulpa ganha uma manifestação fisica tangivel, possuindo acesso a mesma raça e habilidades que você, também sendo capaz de equipar itens, efetivamente fornecendo DOIS personagens. Caso você morra sua tulpa também morrerá já que é uma manifestação da sua mente. 
+Entretanto, uma tulpa criada para o afeto apresenta comportamento possessivo, demonstrar o minimo de afetos por outros seres pode resultar em uma confusão generalizada, cabe a você ser capaz de convencer sua tulpa ou sofrer as consequências de suas ações.
+* **DISCLAIMER**: Tulpas de Eliseos não acionam ajuda divina duas vezes, é nós
+-
+)
+
+/
+=
+#Patch Notes:
+##* 24/06/2026:
+* Essa página foi criada e a mecanica dos artefatos foram levemente reworkadas

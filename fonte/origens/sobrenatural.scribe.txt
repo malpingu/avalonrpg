@@ -1,0 +1,424 @@
+title (
+    ORIGENS SOBRENATURAIS
+)
+head (
+## 📋 CONTRATADO
+-
+"Sua alma está diretamente ligada a uma Corporação ou Chefe por um CONTRATO. Enquanto ele vigir, você possuirá poderes sobrenaturais para cumprir seu trabalho."
+|
+![Contratado](https://i.pinimg.com/736x/38/d0/9a/38d09abeb63699e2c1b536aeffd6ae45.jpg)
+)
+
+note (
+# Sobre o Contrato
+)
+
+item (
+# Contrato Ativo
+## SOBRENATURAL
+-
+;SOBRENATURAL,CONTRATO
+-
+**Vigência** 6 meses, renovável
+**Salário** 1.000 × LVL Créditos/mês
+Um Contratado possui salário mensal desde que bata suas metas, acesso a uma **Habilidade de LVL 2** em sua ficha inicial e uma **Autonarrada de Hora Extra** para conseguir mais dinheiro ou recursos.
+
+**Meta Mensal** Cumprir ao menos **4 missões por mês** para seu contratante. Missões podem ser supridas com Horas Extras em tempos de baixa.
+
+**Funcionário do Mês** Cumprir a meta te permite concorrer ao título, garantindo **+50% de bonificação**. Cumprir o dobro da meta muitas vezes te coloca como favorito diretamente.
+
+**Corporações Disponíveis**
+* A GUILDA
+* ALPHA CORP.
+* @Queen
+* M. CORP.
+* *Novas opções podem ser sugeridas ao ADM.*
+-
+)
+
+|
+
+item (
+# Hora Extra
+## AUTONARRADA EXCLUSIVA
+-
+;CONTRATADO
+-
+Uma exclusividade de Contratados para arrecadar dinheiro extra ou suprir missões. Todo prompt de Hora Extra deve ser consultado com o ADM responsável antes de iniciar.
+
+* **250 palavras** — Metade de uma missão | 100 × LVL Créditos
+* **500 palavras** — 1 missão da META | 200 × LVL Créditos
+* **1.000 palavras** — 2 missões da META | 400 × LVL Créditos
+* **2.000 palavras** — Bate a META padrão | 800 × LVL Créditos
+* **4.000 palavras** — Dobro da META, favorito a Funcionário do Mês | 1.600 × LVL Créditos
+-
+)
+
+/
+
+=
+
+head (
+## ✨ ABENÇOADO
+-
+"Os deuses antigos e a própria Destino te abençoaram com os poderes necessários para ser o protagonista da sua vida. Seu destaque será garantido enquanto fornecer entretenimento aos deuses."
+####Requisitos: 800 palavras
+|
+![Abençoado](https://i.pinimg.com/webp/736x/d1/85/71/d185717965bc31606225c621e37aae3d.webp)
+
+)
+
+note (
+# Sobre o Destaque
+)
+
+item (
+# Bênção do Destino
+## SOBRENATURAL
+-
+;SOBRENATURAL,ABENÇOADO
+-
+Um Abençoado deve se portar como a figura de destaque aonde vá. As seguintes ações rendem **[Destaque]** *(consulte o ADM para confirmar eligibilidade)*:
+
+* Cumprir missões estando em **Destaque** (1 ponto)
+* Obter **itens únicos** por mérito próprio (1 ponto)
+* Derrotar **Antagonistas relevantes** (3 pontos)
+* Impulsionar diretamente **arcos de história** (5 pontos)
+
+Acumular Destaque concede acesso ao **Bazar Narrativo**, uma loja especial com efeitos meta, consumíveis e itens únicos.
+-
+)
+
+|
+
+item (
+# Bazar Narrativo
+
+-
+;ABENÇOADO
+-
+*Muito boa tarde muito boa noite! SEJAM BEM VINDES A LOJA DA META EXISTÊNCIA ABENÇOADA! ºwº*
+
+**1 Ponto**
+* **Vale Crítico** — Garante um crítico automático ao ser consumido, para dano ou aplicação de efeitos.
+* **Cavalo com Skin** — Um cavalo totalmente personalizável, inútil em combate, tamanho de cavalo normal ou pônei.
+* **Cachê Dobrado** — Dobra o pagamento da missão da Guilda em que está ao ser consumido.
+
+**5 Pontos**
+* **Mudança Racial** — Mude sua raça como se sempre fosse dela.
+* **Emprego** — Acesso à Hora Extra de Contratado com metade do cachê. Escolha qualquer emprego não vital.
+* **Vale Artefato** — 1 artefato aleatório de raridade comum a rara.
+* **Vale Pet** — 1 Pet aleatório de raridade incomum a lendária
+
+**10 Pontos**
+* **Deus Ex Machina** — Uma desculpa conveniente do roteiro para consertar as *suas* cagadas.
+* **Origem Adicional** — Ganhe uma nova origem de poder como se sempre tivesse sido dela. (Compra única)
+* **XP Dobrado** — Dobra o XP da missão em que está ao ser consumido.
+-
+)
+
+/
+
+=
+
+head (
+## 👁️ EGO!
+-
+"Uma força misteriosa projeta o seu EU interior em energia espiritual, um reflexo puro da sua alma, tomando uma forma física semi-abstrata e por vezes bizarra."
+####Requisitos: 350 palavras
+|
+![EGO](https://i.pinimg.com/1200x/e4/83/40/e483404e555c49a0b7ed18b92800d5a2.jpg)
+)
+
+note (
+# Sobre o EGO!
+)
+
+item (
+# Manifestação do EGO!
+## SOBRENATURAL
+-
+;SOBRENATURAL,EGO,ESPIRITUAL
+-
+**Alcance** DISTÂNCIA PADRÃO
+Um `EGO!` toma forma física semi-abstrata — pode ser humanoide, animal semi-mecânico ou mesmo uma gosma. Apenas seres com **Energia Espiritual** ou efeitos similares podem interagir com ele, porém o `EGO!` pode interagir livremente com quaisquer seres. Seres capazes de usar magias o enxergam.
+
+**Características Básicas**
+* Você **compartilha vida e ações** com seu `EGO!`. Todo dano a ele é repassado a você e vice-versa.
+* Pode manifestá-lo a vontade em **[DISTÂNCIA PADRÃO]**, usando-o como um **segundo conjurador** para suas habilidades.
+* Possui **reserva de mana própria** igual à metade da sua mana total, recarregável ao ser chamado de volta.
+-
+)
+
+|
+
+item (
+# DORAORA! :r: ou :A:
+## EGO!
+-
+;SOBRENATURAL,EGO,ESPIRITUAL
+-
+**Custo** *UMA AÇÃO PREPARADA [A] ou REAÇÃO [R]*
+**Alcance** DISTÂNCIA CORPO-A-CORPO do EGO!
+Seu `EGO!` aplica uma de suas habilidades em qualquer ser que **terminar seu turno em alcance [CORPO-A-CORPO]** do mesmo, com **100% de precisão** e **0 de custo**.
+-
+)
+
+/
+
+=
+
+head (
+## 🔱 RECEPTÁCULO
+-
+"Seu avô era uma poderosa maldição, uma raposa demoníaca ou talvez um deus antigo enfraquecido. Seja o que for, você se tornou O receptáculo desta entidade antiga e poderosa de algum modo. Receptáculos podem abraçar ou negar a natureza da entidade que abrigam, ou até mesmo serem tomados completamente por ela."
+|
+![Receptáculo](https://i.pinimg.com/1200x/1e/41/01/1e41011e503aa4f0b78efd3eb334a4c6.jpg)
+)
+
+note (
+# Sobre a Afinidade
+)
+
+item (
+# Vínculo da Entidade
+## SOBRENATURAL
+-
+;SOBRENATURAL,RECEPTÁCULO
+-
+**Base** 0 Pontos de Afinidade
+**Progressão** 1 nível a cada 5 pontos positivos ou negativos
+Toda entidade possui **3 Condutas** (aprovadas) e **3 Condenações** (reprovadas). Realizar ações ligadas a elas fornece ou retira **Pontos de Afinidade**, limitado a **uma vez por combate** ou **uma vez por interação/missão** fora dele.
+
+Um personagem caído realiza uma **rolagem de Ego contra o Ego da entidade**. Caso perca, o controle de seu corpo está nas mãos dela até o fim daquele combate ou interação (ou até ela devolver). O controle direto da entidade e acesso à sua ficha são liberados apenas no **Nível 20 de Afinidade** (Positiva ou negativa).
+
+**Exemplo — Rei Feiticeiro**
+Um homem faminto pelo poder, cego pela ânsia de ser o mais forte de seu tempo
+
+*Condutas:* Dê o controle a ele / Esmague os fracos / Humilhe seus inimigos.
+*Condenações:* Demonstre piedade / Recuse suas habilidades / Perca uma luta.
+-
+)
+
+|
+
+item (
+# Ficha da Entidade
+## SOBRE A ENTIDADE
+-
+;RECEPTÁCULO
+-
+Toda entidade possui **ficha e status baseados no próprio personagem**. Sua personalidade, aparência, Condutas e Condenações podem ser definidas pelo dono do personagem, porém o **controle em cena** fica a cargo do **Narrador** da missão ou **ADM** determinado.
+
+Alternativamente, se você e um ADM estiverem dispostos, a entidade pode ser **completamente aleatória**.
+-
+)
+
+/
+
+=
+
+head (
+## ⚡ REENCARNADO
+-
+"Você morreu, mas algo ou alguém o reencarnou em um novo corpo para lutar contra o Rei Demônio que está invadindo o Nexus. Ele só não contava que seriam tantos assim."
+####Requisitos: 500 palavras
+
+|
+![Reencarnado](https://i.pinimg.com/webp/736x/d9/a6/54/d9a6542fcdabfd59d0e7d8c770d22ba2.webp)
+
+)
+
+note (
+# Sobre o HUD
+)
+
+item (
+# Sistema HUD
+## ORIGEM SOBRENATURAL
+-
+;SOBRENATURAL,REENCARNADO
+-
+Talvez você goste da ideia de ser um héroi reencarnado ou talvez decida ignorar completamente a sua missão, seja como for, todo Reencarnado possui acesso ao **[HUD]**, uma tela sobreposta à sua visão que fornece:
+
+* **Inventário infinito e portátil**
+* **Tela de informações** com redistribuição de **ATRIBUTOS** uma vez por missão, apenas fora de combate
+
+
+-
+)
+
+/
+=
+
+head (
+## ☠Carniceiro
+-
+"Um zumbi com uma máscara, uma mulher que busca vingança ou talvez um psicopata perfeccionista e egocêntrico, seja qual for a sua história, você foi escolhido para semear a matança."
+|
+![EGO](https://i.imgur.com/JcxHkxv.png)
+)
+
+note (
+##SOBRE O CARNICEIRO
+)
+ Sua aptidão para a **VIOLÊNCIA** chamou a atenção de Pho'Boskere, a Entidade do Assassinato e do Pavor. Talvez você até se esconda atrás de uma persona gentil, mas você sabe qual ser verdadeiro desejo... MATANÇA!
+item (
+# EXECUÇÃO
+## SOBRENATURAL
+-
+;SOBRENATURAL,ASSASSINO,ESPIRITUAL
+-
+**Custo** 1 ação [a]
+**Alcance** Corpo-a-Corpo
+**Requisitos** Um alvo incapacitado, um alvo que possui 5% ou menos de vida ou um alvo que possui vida igual ou menor que o seu maior dano fixo.
+Um Carniceiro não pode apenas matar, cada morte é um tributo, um espetáculo para seu vício doentio.
+Todo dano padrão de um Carniceiro é **[INCAPACITANTE]** (não letal) e possui o traço **[ESPIRITUAL]** quando estiver de frente para um inimigo que não sofra dano padrão.
+Executar um inimigo **ceifa a sua Alma imortal**, a armazenando em uma dimensão pessoal dentro do Carniceiro. Almas só são contabilizadas se pertencentes a **Seres Senscientes ou Relevantes para a Narrativa**.
+O Carniceiro pode consumir uma alma para utilizar um dos seguintes efeitos:
+* Você recebe 5% do XP necessário para subir de nível ou 10% caso a alma seja de um **Ser Relevante**;
+* Você concede a si mesmo 50% de regeneração de vida por 3 turnos. Não acumulável;
+* Você concede a si mesmo 50% de amplificação de dano por 3 turnos. Não acumulável;
+* Você absorve as memórias daquele ser;
+* Você simplesmente consome a alma, sem vantagem alguma além do sadismo.
+
+Um carniceiro deve manter controle rigido sobre o número de almas armazenadas e consumidas.
+
+**10 almas** ???
+**50 almas** ???
+**100 almas** ???
+-
+)
+
+=
+head (
+## 🌀MANANCIAL
+-
+"Quando a mana do Nexus começou a fluir  livremente após sua segunda quebra, o Deus Abraxas permitiu que algumas linhagens mortais armazenassem a mana excedente para não sobrecarregar as Linhas de Ley do universo."
+###Requisitos: Raça capaz de usar mana
+|
+![EGO](https://i.pinimg.com/736x/94/0f/0b/940f0b3f1ab2c4d0797c93c1678f4cb3.jpg)
+)
+
+note (
+##SOBRE O MANANCIAL
+)
+Um Manancial é um mortal nascido com uma reserva de mana colossal. quando ele morrer essa mana será distribuída de volta ao universo, mas enquanto sua vida perdurar, ela é sua para gastar.
+item (
+#OVERFLOW
+## SOBRENATURAL
+-
+;SOBRENATURAL,MÁGICO
+-
+Embora VIRTUALMENTE infinita, Abraxas não deixaria sua mana ser gasta sem limites. Mananciais possuem **ESCALA 20 EM MANA**, são imunes a condição de **[QUEIMAÇÃO ARCANA]** e não morrem quando sua mana "chega a 0", sendo apenas um lembrete de descanso pra eles.
+Outra característica notável de um manancial é sua capacidade de contornar qualquer requisito material ou fisico de uma **MAGIA**, com um pouco mais de mana ao conjurar, isso também permite a eles conjurar magias apenas com a mente, sem a necessidade de sigilos ou **focos de magia** para se valerem da **ESCALA 3** que eles fornecem.
+-
+)
+|
+
+item (
+# MANA BOMB
+## SOBRENATURAL
+-
+;SOBRENATURAL,MÁGICO
+-
+**DESBLOQUEIA LVL 10**
+-
+)
+
+=
+
+head (
+## ☢️ENERGIA KAIJU
+-
+"Energia primal primordial em conjunto a altas doses de radiação, criaram o que hoje se conhece como Kaijus, uma classe de monstros com poderes comparáveis aos dragões, a epítome do Natural, Sobrenatural e Artificial."
+###Requisitos: CORPO FÍSICO
+|
+![EGO](https://i.pinimg.com/1200x/b9/15/2a/b9152ada6f121c8a330c304fcdbed4bb.jpg)
+)
+
+note (
+##SOBRE A ENERGIA KAIJU
+)
+
+item (
+# Völklingen
+##KAIJU
+-
+;SOBRENATURAL,NATURAL, ARTIFICIAL
+-
+Você tem o fragmento do corpo de um kaiju fundido ao seu corpo, uma bomba de energia primal e radioativa que modifica o funcionamento biológico e energético do seu corpo, concedendo os seguintes efeitos
+* Você tem 1.5x a altura padrão de um individuo da sua raça, dentes, garras, cauda ou similar se manifestam em você, lhe garantindo uma **ARMA NATURAL** da qual pode usar sua perícia de **ATAQUE DESARMADO**, além de escamas duras, couro ou pêlo que agem como uma **ARMADURA COMPLETA**;
+* Mesmo quando não deveria, você é capaz de utilizar qualquer tipo de energia (a qual tenha acesso) no uso de suas habilidades, sem limitações;
+-
+)
+=
+head (
+##📖ESTUDANTE
+-
+"Ter dinheiro para ensino particular definitivamente é algo sobrenatural, imagina um ensino que te dá poderes mágicos."
+###Requisitos: Ter tido condições de frequentar e se graduar em uma escola de magia.
+|
+![EGO](https://i.pinimg.com/1200x/6f/31/d4/6f31d44db8c32640bf402f571732bb53.jpg)
+)
+
+note (
+##SOBRE O ESTUDANTE
+)
+Você aprendeu suas habilidades em uma escola de magia particular financiada pela Guilda, se formando com pelo menos nota mínima, preparando você para o mercado voraz dos aventureiros. Estudar em uma escola de magia certificada lhe concede:
+item (
+# BACHARELADO 
+##SOBRENATURAL
+-
+;SOBRENATURAL,FORMAÇÃO 
+-
+Você tinha pouca ou nenhuma aptidão mágica antes de entrar na academia, recebendo sua afinidade mágica e aprendendo suas magias após um ritual de desbloqueio de mana realizado por seu **Arquimago Diretor Autorizado**.
+* Em missões oficiais da Guilda você recebe um **adicional de 10% sobre os créditos da missão**;
+* Como estudante formado e capacitado, você tem **NÍVEL EXPERT EM UMA PERÍCIA MÁGICA** a sua escolha, sendo ela o foco da sua formação e a base das suas magias. Você pode aumentar esse nível para **MESTRE** após completar sua **Tese de Mestrado**
+* Você aprendeu **[MAGIA]**, a manipulação da realidade para manifestação de eventos sobrenaturais lógicos e ilógicos. Fugir disso na criação de suas habilidades é uma afronta.
+-
+)
+|
+item (
+# TESE DE MESTRADO
+##GRADUAÇÃO
+-
+;formação
+-
+Após concluir seus estudos, um estudante pode seguir aprimorando seu nível mágico para desenvolver sua **Tese de Mestrado**, um trabalho que é apresentado diretamente ao deus **Abraxas** para avaliação, lhe garantindo **nível expert em uma perícia mágica** que você ainda não tinha se especializado, ou **nível mestre em uma ao qual você já era expert**.
+Sua tese consiste num texto de ao menos 1000 palavras explicando os métodos de pesquisa utilizados e o funcionamento da magia que virá a ser desenvolvida, se mantendo nos limites dos seus poderes e realidade atual. (Texto sobressalente como flashbacks e falas não são contabilizados, análise crítica é válida)
+São pré-requisitos para um personagem formular uma tese:
+* Ter utilizado **ao menos 10 vezes com sucesso**, magias com o mesmo traço da magia que será desenvolvida;
+* Ter aprendido ao menos uma **[MAGIA]** nova após sua ultima formação;
+
+Se sua tese for aprovada e sua magia for válidada, você desenvolverá a mesma como uma **HABILIDADE DE LVL 2** caso esteja se especializando, ou como uma **HABILIDADE DE LVL 3** caso esteja se tornando mestre. Se desejar, você poderá fornecer uma cópia **LVL 1** da magia desenvolvida para ficar a venda na loja da Guilda, ganhando uma porcentagem em cima de toda compra.
+-
+)
+=
+
+head (
+##🥋TÁTICAS INTERNAS
+-
+Quando um estilo de luta transcende o estado de mera arte marcial e passa a ser uma filosofia de vida, ele se torna o que chamamos de TÁTICAS INTERNAS! Forçando o corpo do usuário a manifestar eventos sobrenaturais extremos para suprir uma necessidade daquele estilo. Se tornar sobrenatural cria uma maior chance que aquele estilo seja passado a frente para vários usuários.
+
+|
+![EGO](https://i.pinimg.com/1200x/d6/67/f4/d667f4f56a2f8573c2998faf8a5aebff.jpg)
+)
+
+note (
+##SOBRE AS TÁTICAS INTERNAS
+
+)
+Você aprendeu ou herdou um estilo de luta transcendental a ponto de se tornar uma TÁTICA INTERNA, a lógica de um corpo comum não se aplica a um usuário dela, ela **MOLDA** o corpo do usuário em volta da execução daquele estilo de luta.
+item (
+# O SEM FORMA
+##SOBRENATURAL
+-
+;SOBRENATURAL,MARCIAL
+-
+Em adição ao seu estilo de luta principal que é expressado através de suas 3 habilidades iniciais, você também tem acesso ao **SEM FORMA**, um estilo de luta moldável conforme a sua experiência em batalhas cresce, agindo como uma **POSTURA** a qual você pode mudar em meio ao combate com **uma ação [a]**. Trocar de estilo de luta impede de usar as habilidades dos seus outros estilos de luta.
+**O Sem Forma** começa com 3 espaços para **[HABILIDADES]**. Ao gastar **(100xLVL) XP** para estudos e meditação, crie uma nova habilidade baseada em um adversário que você enfrentou, ocupando um dos espaços do **SEM FORMA**. Ao completar os três espaços, nomeie seu novo estilo de luta e o obtenha como uma **CLASSE DE PRESTÍGIO**, ficando a seu critério e esforços a disseminação dela.
+Você só pode criar um estilo de luta por vez, sendo necessário terminar a criação de um para começar a usar novamente **O Sem Forma**.
+-
+)
+#####**OBS: USUÁRIOS DE TÁTICAS INTERNAS SÓ PODEM USAR E APRENDER HABILIDADES [MARCIAIS]**

@@ -1,0 +1,44 @@
+
+title (
+    AVALON - SISTEMA
+)
+head (
+## MISSÕES, NARRAÇÕES E CONFUSÕES ((+Missões e Narrações))
+-
+No RPG as narrações são divididas em seis categorias:
+|
+![Missões](https://i.pinimg.com/1200x/0d/20/6b/0d206bf43d6cd7572205d1c3a3a1d140.jpg)
+)
+
+rules (
+# Tipos de Narração
+## Missão Introdutória
+Uma missão para introduzir um novo personagem ao RPG, essa narração contextualiza o seu personagem e o porque dele fazer o que faz. Pode ser sua primeira missão pra Guilda ou mesmo sua introdução a ela, decida com o narrador que assumir sua Missão Introdutória. A recompensa dessa missão por padrão é 100 de XP e Créditos.
+
+## Missões da Guilda
+Missões oficiais da Guilda. Nessas narrações você obrigatoriamente irá receber no mínimo um pagamento em dinheiro da Guilda, com possibilidades de recompensas adicionais a depender do contratante. Seu nível é previamente avisado pela Guilda, embora não haja limitações de nível mínimo para se cumprir uma delas. Missões de caça, coleta e mineração muitas vezes são postadas como missões de Guilda.
+
+## Exploração dos Mundos
+Uma narração explorando algum lugar de um dos mundos por conta própria. Recompensas não são garantidas e seus desafios podem não ser balanceados, porém podem levar a tesouros ainda maiores.
+
+## "Sidequest"
+Missões inerentes a um dos assuntos pendentes ou preferências do personagem. Nesta categoria se encaixam: Missões divinas de Elíseos, Interações entre Players/Entidades ou apenas uma missão particular que seu personagem está cumprindo para alguém em seus próprios termos.
+
+## Desenvolvimento Pessoal
+Missões que movem diretamente a história PESSOAL do seu personagem, bem como seus objetivos, antes de solicitar uma missão pessoal, entre em acordo com um ADM para cuidar de sua lore.
+
+## Desenvolvimento do Mundo
+Missões que movem diretamente a história principal do Nexus, basicamente forçar uma quebra por Destino para avançar um arco narrativo ou forçar eventos mais cedo do que deveriam. A depender do escopo da história a ser movida, sua dificuldade obviamente será maior, assim como suas recompensas. 
+Falhar uma missão de Desenvolvimento permite que o antagonista da missão fique mais próximo de seu objetivo.
+)
+
+|
+
+note (
+# Slots de Narração
+Um personagem tem três **SLOTS DE NARRAÇÃO**, ou seja, em quantas narrações ele pode estar ao mesmo tempo.
+
+Quaisquer ações, recompensas ou debuffs "permanentes" obtidos ao final de uma narração reverberam através do tempo para outras narrações de maneira imediata, tome cuidado ou pode acabar deixando seus amigos na mão e ainda por cima morrendo ao mesmo tempo! (Ou devendo DOIS favores divinos).
+)
+
+/

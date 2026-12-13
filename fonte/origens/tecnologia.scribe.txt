@@ -1,0 +1,220 @@
+
+=
+title (
+    ORIGENS DE ARTEFATOS
+)
+head (
+## 🛡️ ARMADURA
+-
+"Determinação, uma armadura e um sonho, isso é o que você tem, e é o suficiente."
+|
+![Armadura](https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/5d0257a7-3486-47d1-9695-64179c3f1d58/dcynehy-e83e0655-6b56-40b3-8720-5dac5d35ff47.gif?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi81ZDAyNTdhNy0zNDg2LTQ3ZDEtOTY5NS02NDE3OWMzZjFkNTgvZGN5bmVoeS1lODNlMDY1NS02YjU2LTQwYjMtODcyMC01ZGFjNWQzNWZmNDcuZ2lmIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.pI48G-A1jNyL7ez5yIby2rOq7bp1PJM99XGtjoMAPGo)
+)
+
+note (
+# Escolha entre uma das seguintes habilidades:
+)
+
+item (
+# Reforço :r:
+## HABILIDADE ARMADURA
+-
+;SOBRENATURAL,TECNOLOGIA,ELÉTRICO
+-
+**Custo** *UMA REAÇÃO [R]*
+**Limite** 1 uso por combate
+Uma descarga elétrica percorre o corpo do usuário de cima a baixo — os sentidos aguçam, os reflexos disparam. Por **3 turnos**, o usuário recebe **+25% de Destreza**, **+25% de resistência física e mágica**,  e seus golpes passam a causar **dano elétrico adicional com 25% de chance de [Paralisia]**.
+-
+)
+
+|
+
+item (
+# Proteção :r:
+## HABILIDADE ARMADURA
+-
+;SOBRENATURAL,TECNOLOGIA
+-
+**Custo** *UMA REAÇÃO [R]*
+**Limite** 1 uso por combate
+Uma energia luminosa envolve o usuário como uma segunda pele — o **próximo dano recebido é completamente anulado** e devolvido ao atacante com **1.5× o valor original**.
+-
+)
+
+/
+
+=
+
+head (
+## 🔫 ARMA
+-
+"Em um mundo mágico, poucas coisas são tão satisfatórias quanto o bom e velho oitão."
+|
+![Arma](https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/5d0257a7-3486-47d1-9695-64179c3f1d58/de8zld9-71a2e125-38f3-483e-b1b0-5a3a82e52669.gif?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi81ZDAyNTdhNy0zNDg2LTQ3ZDEtOTY5NS02NDE3OWMzZjFkNTgvZGU4emxkOS03MWEyZTEyNS0zOGYzLTQ4M2UtYjFiMC01YTNhODJlNTI2NjkuZ2lmIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.4uslf388XBaYWQ9T7OBefXoMEieRUO0RgoCujRh8Rjo)
+)
+
+note (
+# Escolha entre uma das seguintes habilidades:
+)
+
+item (
+# Disparo em Sequência :a:
+## HABILIDADE ARMA
+-
+;SOBRENATURAL,TECNOLOGIA
+-
+**Custo** 25 de mana, *UMA AÇÃO [A]*
+**Alcance** DISTÂNCIA PADRÃO
+O usuário dispara uma rajada de **2d6 tiros** em sequência, cada um contando como um dano separado com **15% de amplificação física** por disparo.
+-
+)
+
+|
+
+item (
+# Gatilho Rápido :a:
+## HABILIDADE ARMA
+-
+;SOBRENATURAL,TECNOLOGIA,ELÉTRICO
+-
+**Custo** 25 de mana, *UMA AÇÃO [A]*
+A arma é carregada com uma onda de energia — por **3 turnos** todos os golpes ganham **+15% de dano elétrico** e cada disparo único conta como **2 tiros simultâneos**, um físico e um elétrico. Não stacka consigo mesmo.
+-
+)
+
+/
+
+=
+
+head (
+## 🔩 IMPLANTE
+-
+"Aaah sim, implantes, a arte de deformar seu corpo através de melhorias super avançadas."
+|
+![Implante](https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/5d0257a7-3486-47d1-9695-64179c3f1d58/ddz3j3o-94036a29-2bef-463d-b16a-70f610f35394.gif?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi81ZDAyNTdhNy0zNDg2LTQ3ZDEtOTY5NS02NDE3OWMzZjFkNTgvZGR6M2ozby05NDAzNmEyOS0yYmVmLTQ2M2QtYjE2YS03MGY2MTBmMzUzOTQuZ2lmIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.OulSJI5i3H7OIoOmSENpnFy26CJmSLz3lS5QsmrhMbk)
+)
+
+note (
+# Escolha entre uma das seguintes habilidades:
+)
+
+item (
+# Sobrecarga :a:
+## HABILIDADE IMPLANTE
+-
+;SOBRENATURAL,TECNOLOGIA
+-
+**Custo** *UMA AÇÃO [A]*
+**Limite** 1 uso por combate
+O usuário força seus implantes além do limite, multiplicando seu maior atributo de dano ou defesa em até **3.0×**. Quanto maior o multiplicador, maior o risco:
+
+* Abaixo de **2.0×** — 20% de chance de perder **10% da vida máxima nesse combate**, dobrando a cada turno
+* Acima de **2.0×** — chance sobe para **50%**
+* Após **3 turnos em Sobrecarga** — implantes param de funcionar por **5 turnos**
+-
+)
+
+|
+
+item (
+# Dispersão :a:
+## HABILIDADE IMPLANTE
+-
+;SOBRENATURAL,TECNOLOGIA
+-
+**Custo** 35 de mana, *UMA AÇÃO [A]*
+**Alcance** DISTÂNCIA PADRÃO
+**CD** 3 turnos
+Energia densa se acumula ao redor do implante e é disparada contra **até 5 alvos simultaneamente**. Cada alvo sofre um efeito aleatório determinado por **5d8**:
+
+* 1 — [Paralisia]
+* 2 — [Estupefato]
+* 3 — [Fadiga]
+* 4 — [Amnésia]
+* 5 — [Dissipar]
+* 6 — [Queimação Arcana]
+* 7 — [Viral]
+* 8 — [Má Sorte]
+-
+)
+
+/
+
+=
+
+head (
+## 🦠 SIMBIONTE
+-
+"Que nem aquele personagem dos quadrinhos, dois filhos da putas em um só."
+|
+![Simbionte](https://i.pinimg.com/originals/de/a6/ab/dea6aba5eccd17ce875aedaac8fd207c.gif)
+)
+
+note (
+# Escolha entre uma das seguintes habilidades:
+)
+
+item (
+# De Corpo e Mente :a:
+## HABILIDADE SIMBIONTE
+-
+;SOBRENATURAL,SIMBIONTE
+-
+**Custo** *UMA AÇÃO [A]*
+**Limite** 1 uso por combate
+O simbionte e o usuário se fundem em um só ser por **3 turnos**. Escolha um dos seguintes bônus:
+
+* ⚔️ **Ofensivo** — +30% de dano e +10% em 2 atributos escolhidos
+* 🛡️ **Defensivo** — +40% de vida e +20% da vida máxima como escudo
+* 🌀 **Híbrido** — +30% de amplificação de efeitos e +20% de chance de esquiva
+
+Independente do bônus escolhido, o usuário pode **transformar partes de seu corpo** através do simbionte durante a fusão.
+-
+)
+
+|
+
+item (
+# Amigo Leal :a:
+## HABILIDADE SIMBIONTE
+-
+;SOBRENATURAL,SIMBIONTE
+-
+**Custo** 25 de mana, *UMA AÇÃO [A]*
+O simbionte se separa do corpo do usuário e assume sua **forma de besta**, atuando como **aliado independente** em combate por **3 turnos**. Possui ficha própria com status e habilidades iguais ao do seu usuário (sem equipamentos), além de possuir suas próprias ações.
+-
+)
+
+/
+
+=
+
+head (
+## 💼 TRABALHADOR
+-
+"Você tem uma ferramenta para fazer seu trabalho, mas por algum motivo você está fazendo uma missão pra guilda ao invés do seu trabalho."
+|
+![Trabalhador](https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/5d0257a7-3486-47d1-9695-64179c3f1d58/ddzm3qx-8d71f8fa-4959-4459-a066-b5ec2076f943.gif?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi81ZDAyNTdhNy0zNDg2LTQ3ZDEtOTY5NS02NDE3OWMzZjFkNTgvZGR6bTNxeC04ZDcxZjhmYS00OTU5LTQ0NTktYTA2Ni1iNWVjMjA3NmY5NDMuZ2lmIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.mYdfcXr-6LiABM-zpdpyeU3mR_Ev35-pk-FZ9kl7ATA)
+)
+
+item (
+# Alma de Negócios
+## HABILIDADE PASSIVA
+-
+;PASSIVA,TECNOLOGIA,TRABALHADOR
+-
+Ao concluir uma missão, recebe **+25% sobre o valor total da recompensa**. Além disso, ganha **+30% de sucesso** em cenas ligadas à sua profissão:
+
+* 🩺 **Enfermeira** — cenas de cura
+* ⛏️ **Minerador** — cenas de extração
+* *E assim por diante para cada profissão.*
+
+*O bônus de dinheiro e sucesso são melhoráveis.*
+-
+)
+
+/
+=
+#Patch Notes:
+##* 24/06/2026:
+* Essa página foi criada e a mecanica de tecnologia foram levemente reworkadas

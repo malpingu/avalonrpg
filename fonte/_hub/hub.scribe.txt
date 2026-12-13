@@ -1,0 +1,73 @@
+title ( 
+    Avalon
+)
+<!-- The header text; The "(())" is for your TOC -->
+head (
+# Avalon, o Começo  
+Aqui você encontrará a maioria das coisas referentes ao Avalon. (em construção)
+-
+)
+
+note (
+
+##[RAÇAS DE AVALON]((+RAÇAS))
+0 - [ANÁLOGO](https://scribe.pf2.tools/v/QRzOWl0z-ra-as-de-avalon-analogo)
+1 - [Humano](https://scribe.pf2.tools/v/Ojct87TT-ra-as-avalon-humanp)
+2 - [Demi-Humano](https://scribe.pf2.tools/v/7Xh5Zhjt-ra-as-de-avalon-demi-humano)
+3 - [Elfo](https://scribe.pf2.tools/v/cSsHtJfB-ra-as-de-avalon-elfos-novos)
+4 - [Fada](https://scribe.pf2.tools/v/5tj7hMzp-ra-as-de-avalon-fada)
+5 - [Gigante](https://scribe.pf2.tools/v/QHORWV2d-ra-as-de-avalon-gigantes)
+6 - [Anão](https://scribe.pf2.tools/v/H7S78FzH-ra-as-de-avalon-an-es)
+7 - [Construtos](https://scribe.pf2.tools/v/DR9ZcPsP-ra-as-de-avalon-construtos)
+8 - [Cog Heads](https://scribe.pf2.tools/v/vqbh5QLM-ra-as-de-avalon-cog-reploid)
+9 - [Makaianos](https://scribe.pf2.tools/v/43jm1oXC-ra-as-de-avalon-monstros)
+10 - [Metamorfo](https://scribe.pf2.tools/v/fx4cMotD-ra-as-avalon-metamorfo)
+11 - [Goblin](https://scribe.pf2.tools/v/MTjCyj85-ra-as-de-avalon-goblins)
+12 - [Morto-Vivo](https://scribe.pf2.tools/v/Rl7x5BjO-ra-as-de-avalon-morto-vivo)
+**13** - [Hexe](https://scribe.pf2.tools/v/ZyfoHjxR-ra-as-de-avalon-bruxa)
+14 - [Kobold](https://scribe.pf2.tools/v/l2yP2xsT-ra-as-de-avalon-kobold)
+15 - [Anjo](https://scribe.pf2.tools/v/oqXj2dYp-ra-as-avalon-anjo)
+16 - [Insetoide](https://scribe.pf2.tools/v/Q5FySVLL-ra-as-avalon-inseto-teste)
+17 - [Lobisomem](https://scribe.pf2.tools/v/w3ctcHSV-ra-as-avalon-licantropo)
+18 - [Rakshasa](https://scribe.pf2.tools/v/bYwSLmob-ra-as-avalon-rakshasa)
+19 - [Demonios](https://scribe.pf2.tools/v/bVcc5lw5-ra-as-avalon-demonios)
+20 - [Doggos](https://scribe.pf2.tools/v/1xbtY4Tv-ra-as-de-avalon-doggos)
+21 - [Slime](https://scribe.pf2.tools/v/61Z46zzm-ra-as-de-avalon-slimes)
+22 - [Felicatus](https://scribe.pf2.tools/v/wyLF4mzB-ra-as-de-avalon-gatoss)
+
+
+
+
+
+)
+|
+note (
+
+##ORIGENS((+ORIGENS))
+1 - [ARTEFATOS](https://scribe.pf2.tools/v/tJxV5H4S-avalon-artefatos)
+2 - [TECNOLOGIA](https://scribe.pf2.tools/v/DTRpcc56-avalon-tecnologia)
+3 - [SOBRENATURAL](https://scribe.pf2.tools/v/dTlfqT3m-avalon-sobrenatural)
+4 - [MUNDANO](https://scribe.pf2.tools/v/ZDFCQF09-avalon-mundano)
+
+)
+note (
+
+##SISTEMAS BÁSICOS ((+SISTEMAS BÁSICOS))
+1 - [COMBATE](https://scribe.pf2.tools/v/7MBsYzq2-avalon-combate)
+2 - [ARMAS](https://scribe.pf2.tools/v/Fl10zm03-avalon-armas)
+3 - [MODIFICADORES E PERÍCIAS](https://scribe.pf2.tools/v/V8YCm5WJ-avalon-modificadores)
+4 - [CONDIÇÕES](https://scribe.pf2.tools/v/LRxMvPTq-avalon-condi-es)
+5 - [MISSÕES, NARRAÇÕES E CONFUSÕES](https://scribe.pf2.tools/v/V3w5BbVO-avalon-miss-es-narra-es-e-confus-es)
+6 - [ AFINIDADE E INTERAÇÕES SOCIAIS](https://scribe.pf2.tools/v/BBMXwSD1-afinidade-e-intera-es-sociais)
+
+)
+note (
+
+##O MUNDO! ((+O MUNDO))
+1 - [O MUNDO E SUAS REGIÕES](https://scribe.pf2.tools/v/T2B7QvBH-avalon-regi-es)
+2 - [SISTEMA DE PARTY](https://scribe.pf2.tools/v/Q4Lwlv97-avalon-party)
+
+)
+=
+## ((+XP))
+![guerreiro](https://i.imgur.com/BsYQzJF.jpeg)

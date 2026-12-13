@@ -1,0 +1,102 @@
+title (
+    AVALON - SISTEMA
+)
+head (
+## MODIFICADORES E PERÍCIAS ((+Modificadores e Perícias))
+-
+A cada 10 pontos em um status você ganha +1 de bônus em sua rolagem por padrão naquele status.
+|
+![Modificadores](https://i.pinimg.com/1200x/d0/28/81/d02881e4fa2489b8ecc245b8629b612d.jpg)
+)
+
+rules (
+# Níveis de Perícia
+Perícias possuem 5 níveis, e cada nível modifica o quanto de bônus de rolagem você ganhará ao melhorar seus status e rolar com a perícia:
+
+## Destreinado
+                                        +0
+
+## Treinado
+                                        +2
+
+## Expert
+                                        +4
+
+## Mestre
+                                        +6
+
+## Lendário
+                                        +8
+
+Você é considerado destreinado em todas as perícias até que outra característica diga o contrário.
+)
+
+|
+
+note (
+# Exemplo Prático
+Um Orc com 9 de força sem treinamento nenhum possui **+0 de rolagens de Ataque Desarmado**.
+
+Esse mesmo Orc eventualmente se torna treinado em **Ataque Desarmado**, que utiliza o atributo **FORÇA**, sendo assim seu bônus sobe para +2.
+
+Esse Orc eventualmente fecha **10 em Força**, ou seja, somamos seu bônus adquirido de **Força** e **Ataque Desarmado**: (+1)+(+2)=(+3), totalizando um bônus de **+3** em suas rolagens com a perícia de ataque desarmado.
+)
+
+/
+
+
+=
+head (
+## PERÍCIAS E TRABALHO ((+Perícias e Trabalho))
+-
+Perícias são especializações, áreas de conhecimento que podem ser tão específicas quanto abrir uma lata de atum, mas dentre todas as perícias, algumas coisas são básicas.
+|
+![Perícias](https://i.pinimg.com/736x/c7/a8/68/c7a8689773d9880557a8fa63b2add835.jpg)
+)
+
+# Sobre Perícias
+
+Um personagem começa com um número de Perícias Treinadas igual a **5+Ego inicial**. Esse número só é aumentado após uma Autonarrada/Narrada aprendendo uma nova perícia, ou via efeito similar que lhe forneça uma perícia.
+
+Certas ações mais complexas podem exigir uma perícia específica para serem executadas, tal como uma cirurgia sem a perícia de medicina. Ações complexas de perícia possuem **desvantagem** e um modificador de **-5** em suas rolagens.
+
+Quase qualquer coisa pode ser uma perícia, então sinta-se à vontade para se especializar naquilo que faria mais sentido com o seu personagem. Apenas consulte o ADM responsável pela aprovação de sua ficha para determinar qual Atributo a sua perícia utilizará.
+
+|
+=
+# Perícias de Combate ((+Perícias de Combate))
+
+Algumas perícias envolvem o coração do combate, treiná-las fornece bônus aditivos diretos às suas rolagens usadas em uma luta:
+![Combate4](https://i.pinimg.com/736x/ab/78/3e/ab783e9bf4dd02d309217ac23f0deed1.jpg)
+
+
+|
+
+##### Perícias de Ataque
+
+* ⚔️ **Armas Convencionais** (For ou Des) — A capacidade de usar as armas do velho mundo, nunca sai de moda. Influencia modificadores de ataque.
+* 🔫 **Armas Balísticas** (For ou Des) — A capacidade de usar as armas de fogo. Influencia modificadores de ataque.
+* 🔩 **Armas Tecno-mágicas** (For ou Des) — A capacidade de usar as armas tecno-mágicas criadas pelas corporações. Influencia modificadores de ataque.
+* 👊 **Ataques Desarmados** (For ou Des) — A capacidade de usar o seu corpo para atacar. Influencia modificadores de ataque.
+
+##### Perícias de Defesa
+
+* 🩻 **Armadura** (Con ou For) — A capacidade de usar armaduras dos mais diversos tipos. Influencia sua CA.
+* 🛡️ **Escudo ou Esquiva** (Con, For ou Des) — A capacidade de usar um escudo, capa ou faixas para desviar ou se defender de ataques. Influencia sua CA.
+
+##### Perícias de Magia
+
+* 🌀 **Magia Arcana** (Mag ou Ego) — Influencia modificadores de ataque e CDs de Magia.
+* 🔥 **Magia Elemental** (Mag ou Ego) — Influencia modificadores de ataque e CDs de Magia.
+* 🌓 **Magia Divina/Profana** (Mag ou Sor) — Influencia modificadores de ataque e CDs de Magia.
+* 🫯 **Magia Caótica/Primal** (Mag ou Sor) — Influencia modificadores de ataque e CDs de Magia.
+
+##### Perícias de Resistência
+
+* 🧠 **Mente** (Ego ou Mag) — Influencia modificadores de resistência para efeitos mentais e proezas mentais em combate.
+* 💪 **Corpo** (Con ou For) — Influencia modificadores de resistência para efeitos físicos e proezas físicas em combate.
+* 🧏 **Aura** (Ego ou Mag) — Influencia modificadores de resistência para efeitos sociais ou para executar certas ações tais como intimidar um inimigo, causar boa impressão e etc.
+
+
+
+/

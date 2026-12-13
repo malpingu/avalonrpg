@@ -1,0 +1,162 @@
+title (
+    ORIGENS MUNDANAS
+)
+head (
+## 🌟 DOM NATURAL
+-
+"Nascer sabendo de algo naturalmente tem suas facilidades. O talento não é algo conquistado, ele só tá lá."
+|
+![Dom Natural](https://i.pinimg.com/736x/e8/ee/f9/e8eef95877a0c63d1755fdc45fcbf997.jpg)
+)
+
+item (
+# Dom Natural
+## ORIGEM MUNDANA
+-
+;MUNDANO,DOM NATURAL
+-
+O personagem começa com **2 perícias extras** além do padrão. A perícia escolhida como seu **Dom** possui dificuldade de melhoria reduzida, sendo mais fácil de evoluir que o normal.
+
+A partir do Dom escolhido, o personagem pode desenvolver **1 habilidade extra** ligada diretamente a essa perícia.
+
+**Requisito** Escolher a perícia que representa seu Dom Natural no momento da criação do personagem.
+-
+)
+
+/
+
+=
+
+head (
+## 💪 TRABALHO DURO
+-
+"Não ter habilidade natural te forçou a aprender muito mais. É mais difícil, mas cada conquista vale o dobro."
+|
+![Trabalho Duro](https://i.pinimg.com/1200x/20/ae/a8/20aea8daffbac1e59fbbeac2e9a1fb35.jpg)
+)
+
+item (
+# Trabalho Duro
+## ORIGEM MUNDANA
+-
+;MUNDANO,TRABALHO DURO
+-
+O personagem inicia com apenas **1 perícia** (além das 5 iniciais), porém todos os efeitos e recompensas de autonarradas, treinos e métodos de obtenção de perícias são **dobrados**.
+
+**Debuff** Requisitos de autonarradas, treinos e métodos para conseguir perícias aumentam em **50%**.
+
+Sua perícia inicial representa seu **primeiro grande esforço**. Graças a ele, pode desenvolver um **buff inicial** em uma habilidade que envolva essa perícia, tornando-a **um nível mais forte** e aumentando sua potência, seja defensiva ou ofensiva.
+-
+)
+
+/
+
+=
+
+head (
+## 🤝 PATROCINADO
+-
+"A incapacidade de conseguir algo sozinho mas ter talento fez com que chamasse atenção dos poderosos que oferecem ajuda através de contratos e burocracia."
+####Requisitos: 300 palavras
+|
+![Patrocinado](https://i.pinimg.com/736x/9d/41/0d/9d410de16043c1de3ef299c3748551c3.jpg)
+)
+
+note (
+# Escolha um dos seguintes patrocinadores:
+)
+
+item (
+# Perícia [Empregado]
+## ORIGEM MUNDANA
+-
+;MUNDANO,PATROCINADO
+-
+Acesso à perícia exclusiva **[Empregado]**, um coringa que varia de acordo com o patrocinador escolhido, podendo agrupar **até 3 perícias em uma só**.
+
+Treinar **[Empregado]** é impossível por meios normais, sendo necessário cumprir tarefas que o patrocinador pedir, sua função como um patrocinado e dar mais influência e poder para ele, sendo assim, sua recompensa vem com base na fama do patrocinador, os benefícios variam de cada um, mas no geral garante ouro, itens, técnicas exclusivas além de apoio de outros patrocinados de patente igual ou menor com garantia e talvez uma ajudinha dos que estão no topo.
+
+**Patrocinadores Disponíveis**
+* Líder Religioso
+* Líder da Guilda
+* Lorde *(varia por cidade)*
+* Rei ou Rainha
+* Líder do Mercado
+-
+)
+
+/
+
+=
+
+head (
+## 🃏 TRAPACEIRO
+-
+"Crescer em meio as ruas o obrigou a saber de tudo um pouco, sendo chamado de trapaceiro por não ser um especialista naquilo mas também não é um desinformado por completo."
+|
+![Trapaceiro](https://i.pinimg.com/webp/1200x/3d/a7/53/3da753f6ad8db40c4dc4d178e4dc0fd8.webp)
+)
+
+item (
+# Trapaceiro
+## ORIGEM MUNDANA
+-
+;MUNDANO,TRAPACEIRO
+-
+Perícias extremamente específicas que não possua recebem apenas **-2** ao invés da penalidade padrão. Perícias iniciais concedem apenas **+3**.
+
+Realizar com sucesso uma perícia "falsa" garante **+1 permanente** na mesma, podendo acumular até **+3 pontos** desta forma.
+-
+)
+
+/
+
+=
+
+head (
+## 👑 DO POVO
+-
+"Seu carisma trouxe qualidades que lhe faltavam em outros atributos através das pessoas, seja sua beleza sem igual, seja sua gentileza que cativa os outros, seja sua forma direta de lidar com as situações e sua pose de imbatível, estas coisas fizeram a crença popular acreditar que você era capaz, e por acreditarem você também passou a acreditar nisso."
+####Requisitos: 500 palavras
+|
+![Do Povo](https://i.pinimg.com/736x/26/90/b2/2690b284494e134465f7badbce5ad1b3.jpg)
+)
+
+item (
+# Do Povo
+## ORIGEM MUNDANA
+-
+;MUNDANO,DO POVO,EGO
+-
+Totalmente baseado em popularidade, streamer, pop star ou qualquer semelhante. Concede **bônus maior em Ego** e toda perícia relacionada a **Ego** escolhida inicialmente tem seu **efeito dobrado**.
+
+**Limitação** Após escolher suas perícias de Ego iniciais, não poderá obter novas perícias de Ego por meios normais, apenas convencendo suas massas de seguidores de que também é capaz daquilo.
+
+Como a multidão te dá forças, você naturalmente ouve o **clamor do povo**. Esse clamor te garante uma **habilidade extra** baseada na sua história, pois não é você quem a faz. É o povo quem decide, ele é sua força!
+-
+)
+
+/
+=
+
+head (
+## 🙏 O DE FÉ
+-
+"A Fé move montanhas, foi o que disseram para você, mas você tornou isso literal."
+|
+![A Fé](https://i.pinimg.com/1200x/af/2b/dd/af2bdd80b9d79ffbb81aeeb91e891c03.jpg)
+)
+
+item (
+# A Fé
+## ORIGEM MUNDANA
+-
+;MUNDANO, FÉ
+-
+Para aqueles que crêem, a **Fé** é sua maior aliada. Na criação de sua ficha você terá direito apenas às **5 perícias iniciais**, dispensando as adicionais de **EGO**.
+
+Entretanto, você possuirá uma **Perícia Extra** denominada **Fé**, esta perícia possui apenas **metade do modificador** do seu nível de perícia (**Treinado +1, Expert +2, Mestre +3, Lendário +4**), porém ela pode ser usada para **QUALQUER teste**, por mais sobrenatural que seja, você tem tanta Fé que ao menos um teste é concedido ao usar essa perícia.
+-
+)
+
+/
