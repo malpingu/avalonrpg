@@ -275,7 +275,7 @@ def main():
     for k,pasta,nome,ic,desc,pags in SECOES:
         ms=build_group(pasta,[(a,b) for a,b,_ in pags],k,nome,f'{pasta}/index.html',nome,'{} · Avalon')
         totais[k]=len(ms)
-        corpo=f'<div class="ribbon first">{esc(nome)}</div><p class="lead2">{esc(desc)}</p><div class="cards wide">'+''.join(unit(m) for m in ms)+'</div>'
+        corpo=f'<div class="ribbon first">{esc(nome)}</div><p class="lead2">{esc(desc)}</p><div class="cards wide">'+''.join(unit(m,'../') for m in ms)+'</div>'
         open(os.path.join(ROOT,pasta,'index.html'),'w',encoding='utf-8').write(page('../',f'{nome} · Avalon',corpo,nome,desc))
     tiles=[('helmet','Raças','Vinte e três povos, de humanos a slimes.',f'{len(metas)} raças','racas.html')]
     for k,pasta,nome,ic,desc,pags in SECOES:
