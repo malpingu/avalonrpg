@@ -269,6 +269,24 @@ def build_group(pasta,paginas,fonte_dir,crumb_nome,crumb_href,on,desc_fmt):
         open(os.path.join(ROOT,pasta,sl+'.html'),'w',encoding='utf-8').write(out)
     return metas
 
+BASE_PATH='/avalonrpg/'   # endereço do site no GitHub Pages (mude se trocar o nome do repositório)
+
+def verificar_links():
+    """Falha o build se algum link ou imagem local apontar para um arquivo que não existe."""
+    erros=[]
+    for pasta,_,arqs in os.walk(ROOT):
+        if '.git' in pasta or os.sep+'fonte' in pasta: continue
+        for a in arqs:
+            if not a.endswith('.html') or a=='404.html': continue
+            f=os.path.join(pasta,a); h=open(f,encoding='utf-8').read()
+            for m in re.finditer(r'(?:href|src)="([^"#]+)"',h):
+                u=m.group(1)
+                if u.startswith(('http','mailto','data:')): continue
+                if '@@' in u or not os.path.exists(os.path.normpath(os.path.join(pasta,u))): erros.append((os.path.relpath(f,ROOT),u))
+    if erros:
+        for f,u in erros: print('LINK QUEBRADO:',f,'->',u)
+        raise SystemExit(f'{len(erros)} link(s) quebrado(s). Nada foi publicado.')
+
 def main():
     build_sprite(); open(os.path.join(ROOT,'assets','site.js'),'w').write(SITEJS)
     metas=build_group('racas',[(a,b) for a,b in RACAS],'racas','Raças','racas.html','Raças','Raça {} do RPG Avalon')
@@ -290,5 +308,10 @@ def main():
           f'<p class="more"><a class="btn" href="racas.html">Ver as {len(metas)} raças</a></p>')
     open(os.path.join(ROOT,'index.html'),'w',encoding='utf-8').write(page('','Avalon',home,None,'Livro de regras do RPG Avalon'))
     open(os.path.join(ROOT,'.nojekyll'),'w').write('')
+    # página 404 amigável (o GitHub Pages usa o arquivo 404.html na raiz)
+    c404=('<div class="banner"><div><h1>404</h1><p>Esta página não existe ou mudou de lugar. Volte ao início ou escolha uma seção no menu.</p>'
+          f'<p class="more" style="text-align:left"><a class="btn" href="{BASE_PATH}index.html">Ir para o início</a></p></div></div>')
+    open(os.path.join(ROOT,'404.html'),'w',encoding='utf-8').write(page(BASE_PATH,'Página não encontrada · Avalon',c404,None,''))
+    verificar_links()
     print('ok',len(metas),'raças',totais)
 main()
