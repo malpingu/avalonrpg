@@ -1,0 +1,90 @@
+title (
+    AVALON - SISTEMA
+)
+head (
+## EXPLICAÇÃO DE ATRIBUTOS (BETA) ((+Atributos))
+-
+O que cada ponto investido em um atributo faz pelo seu personagem.
+)
+
+##### Resumo por atributo ((+Resumo))
+Atributo | O que o investimento gera
+--- | :---:
+Força | 3 de dano físico por ponto (armas de força) e 20 kg de carga por ponto
+Destreza | 2 de dano por ponto (armas leves ou de precisão) e ações bônus
+Constituição | 10 de vida, 10 de Stamina e 2 de resistência física por ponto
+Magia | 10 de mana e 5 de resistência mágica por ponto
+Sorte | Redução de DT e de crítico, eventos aleatórios e rolagens de sorte
+Ego | Resistência mental, perícias sociais, tokens de invocação e pets
+
+info (
+## Força ((+Força))
+O status que determina o dano de armas físicas: a cada ponto investido em Força você terá **3 de dano físico** com armas de força.
+
+Força também é utilizada em várias perícias de combate, como testes de atletismo para imobilização e similares, e determina a proeza física de um personagem em cenas que necessitam desse parâmetro (**1 ponto = 20 Kg**).
+)
+
+|
+
+info (
+## Destreza ((+Destreza))
+Destreza determina parcialmente sua **Classe de Acerto**:
+
+**10 + [Nível] + [Mod. de Des] + [Bônus de escudo/capa]**
+
+Armas leves ou que requerem grande perícia também utilizam Destreza para seu dano, porém com menos eficiência que um usuário de Força (**1 ponto de Des = 2 de dano**).
+
+Destreza também determina quantas **ações bônus** você pode ter. Nenhuma vem de graça: a cada **100 pontos** investidos em Destreza você desbloqueia uma ação bônus, e o limite máximo sobe com o nível do personagem (um "cap" novo a cada 20 níveis).
+
+##### Máximo de ações bônus por nível ((++Ações bônus))
+Nível | Ações bônus
+--- | :---:
+1 a 19 | 1
+20 | 2
+40 | 3
+60 | 4
+80 | 5
+100+ | 6
+)
+
+=
+
+rules (
+## Constituição ((+Constituição))
+Determina a vida máxima de um personagem (**1 ponto em Con = 10 pontos de vida**), assim como seu limite máximo de Stamina (**1 ponto = 10 de Stamina**).
+
+Investir um ponto em Constituição também lhe garante uma resistência fixa passiva a dano físico (**1 ponto = 2 de resistência**).
+)
+
+|
+
+rules (
+## Magia ((+Magia))
+O atributo mágico ou sobrenatural de um personagem. Ele determina quantos pontos de mana máxima um personagem possui (**1 ponto = 10 de mana**), dita qualquer perícia ligada ao mágico ou sobrenatural e determina quantos seres podem ser controlados através de **[NECROMANCIA]**, sendo **1 a cada 20 pontos** em Magia.
+
+Magia também lhe garante uma resistência fixa passiva a dano mágico (**1 ponto = 5 de resistência**).
+)
+
+=
+
+note (
+## Sorte ((+Sorte))
+Ligado diretamente à sorte do personagem. Dependendo do seu valor, ele pode gerar um evento aleatório uma vez por missão, podendo ser bom ou ruim.
+
+Durante as missões, os jogadores podem fazer uma rolagem de sorte; dependendo do valor, pode ou não ganhar dicas ou realizar ações que pareciam impossíveis.
+
+Além disso, **3 vezes por combate** o usuário pode "ativar" sua sorte, reduzindo o número da DT em **1 para cada 20 de Sorte** e baixando o valor do crítico em **1 para cada 50 de Sorte**.
+
+Ela se torna uma habilidade passiva ao alcançar **70 de Sorte** (diminui a DT em 1 para cada 70 passivamente) e **120 de Sorte** (diminui o crítico passivamente em -1 a cada 120 pontos).
+)
+
+|
+
+note (
+## Ego ((+Ego))
+Um atributo ligado à resistência mental e ao carisma do personagem. Quanto maior o atributo, maior a resistência mental contra efeitos de controle (**1% para cada 10 pontos** alocados).
+
+Também é usado em perícias sociais, como lábia ou charme, aumentando o sucesso de doma de feras selvagens e podendo até gerar descontos em vendas pela cidade.
+
+Ego influencia na sua cadeia de controle: você obtém **+1 token de invocação a cada 20 pontos** e pode comandar **um pet novo a cada 25 pontos**.
+)

@@ -1,7 +1,7 @@
 (function(){
 var e=document.getElementById('estilo');
 if(e){function ex(){e.querySelector('span').textContent='Estilo: '+(document.documentElement.dataset.ui==='grimorio'?'Grimório':'Retro')}
-ex();e.addEventListener('click',function(){var d=document.documentElement.dataset.ui==='grimorio'?'retro':'grimorio';document.documentElement.dataset.ui=d;try{localStorage.setItem('ui',d)}catch(x){}ex()});}
+ex();e.addEventListener('click',function(){var d=document.documentElement.dataset.ui==='grimorio'?'retro':'grimorio';document.documentElement.dataset.ui=d;avSet('ui',d);ex()});}
 /* fundos dinâmicos */
 var BGS={a:{light:['d',4],dark:['n',4]},b:{light:['p',5],dark:['v',4]},e:{light:['o',5],dark:['r',4]},f:{light:['m',4],dark:['t',4]},c:{light:['cd',5],dark:['cn',5]}};
 var bgBase=(window.AV_BASE||'');var bgCur=null;
@@ -18,8 +18,11 @@ addEventListener('scroll',function(){if(tk)return;tk=true;requestAnimationFrame(
 
 var b=document.getElementById('tema');
 if(b){var u=b.querySelector('use');var base=u.getAttribute('href').split('#')[0];
-function ax(){var d=document.documentElement.dataset.theme==='dark';u.setAttribute('href',base+'#i-'+(d?'sun':'moon'));b.querySelector('span').textContent=d?'Tema claro':'Tema escuro'}
-ax();b.addEventListener('click',function(){var d=document.documentElement.dataset.theme==='dark'?'light':'dark';document.documentElement.dataset.theme=d;try{localStorage.setItem('tema',d)}catch(e){}ax()});}
+function sys(){return matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}
+function ax(){var D=document.documentElement,m=D.dataset.mode||'auto';u.setAttribute('href',base+'#i-'+(m==='auto'?'palette':m==='dark'?'moon':'sun'));var t='Tema: '+(m==='auto'?'automático':m==='dark'?'escuro':'claro');b.querySelector('span').textContent=t;b.setAttribute('title',m==='auto'?'Segue o tema do seu sistema ('+(sys()==='dark'?'escuro':'claro')+')':'Clique para trocar o tema')}
+function aplica(m){var D=document.documentElement;D.dataset.mode=m;D.dataset.theme=m==='auto'?sys():m;avSet('tema',m);ax()}
+ax();b.addEventListener('click',function(){var m=document.documentElement.dataset.mode||'auto';aplica(m==='auto'?'light':m==='light'?'dark':'auto')});
+try{matchMedia('(prefers-color-scheme: dark)').addEventListener('change',function(){if((document.documentElement.dataset.mode||'auto')==='auto'){document.documentElement.dataset.theme=sys();ax()}})}catch(e){}}
 
 /* explicação ao passar o mouse / focar / tocar nos termos do glossário */
 var tip=document.createElement('div');tip.className='tip';tip.id='tip';tip.setAttribute('role','tooltip');tip.hidden=true;document.body.appendChild(tip);
@@ -55,7 +58,7 @@ if(q){var cards=[].slice.call(document.querySelectorAll('.gcard')),secs=[].slice
 })();
 
 (function(){
-var rj=document.querySelector('select.rj');if(rj)rj.addEventListener('change',function(){location.href=rj.value});
+var rj=document.querySelector('select.rj');if(rj)rj.addEventListener('change',function(){avGo(rj.value)});
 var cm=document.getElementById('cmp');if(!cm||!window.AV_RACAS)return;
 var R=window.AV_RACAS,sels=[].slice.call(cm.querySelectorAll('select'));
 function esc(t){return String(t).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
@@ -85,6 +88,27 @@ document.addEventListener('focusin',function(e){var a=e.target.closest&&e.target
 document.addEventListener('focusout',function(e){if(el&&e.target===el)fecha()});
 document.addEventListener('keydown',function(e){if(e.key==='Escape')fecha()});
 window.addEventListener('scroll',function(){if(el)fecha()},{passive:true});
+})();
+
+/* Em file:// (abrir o html direto) alguns navegadores não compartilham memória entre arquivos: o estilo e o tema viajam no endereço. */
+(function(){
+var F=location.protocol==='file:';
+function cur(){var D=document.documentElement;return {ui:D.dataset.ui,tema:D.dataset.mode||'auto'}}
+function avUrl(h){
+ if(!F||!h||/^(https?:|mailto:|data:|javascript:|tel:)/i.test(h)||h.charAt(0)==='#')return h;
+ var i=h.indexOf('#'),hash=i<0?'':h.slice(i),b=i<0?h:h.slice(0,i);
+ var j=b.indexOf('?'),path=j<0?b:b.slice(0,j),q=j<0?'':b.slice(j+1);
+ var parts=q?q.split('&').filter(function(p){return p&&!/^(ui|tema)=/.test(p)}):[];
+ var c=cur();parts.push('ui='+c.ui,'tema='+c.tema);
+ return path+'?'+parts.join('&')+hash;
+}
+window.avGo=function(u){location.href=avUrl(u)};
+if(!F)return;
+function fix(a){var h=a.getAttribute('href');if(h==null)return;var n=avUrl(h);if(n!==h)a.setAttribute('href',n)}
+function all(){var l=document.querySelectorAll('a[href]');for(var i=0;i<l.length;i++)fix(l[i])}
+all();
+['pointerdown','click','keydown','focusin','contextmenu'].forEach(function(t){document.addEventListener(t,function(e){var a=e.target.closest&&e.target.closest('a[href]');if(a)fix(a)},true)});
+document.addEventListener('click',function(e){if(e.target.closest&&e.target.closest('#estilo,#tema'))setTimeout(all,0)},true);
 })();
 
 /* busca no site: Ctrl+K ou / */
@@ -123,7 +147,7 @@ document.addEventListener('keydown',function(e){
  if(e.key==='Escape'){fechar()}
  else if(e.key==='ArrowDown'){e.preventDefault();if(res.length){sel=(sel+1)%res.length;marca()}}
  else if(e.key==='ArrowUp'){e.preventDefault();if(res.length){sel=(sel-1+res.length)%res.length;marca()}}
- else if(e.key==='Enter'&&res[sel]){e.preventDefault();location.href=base+res[sel].u}
+ else if(e.key==='Enter'&&res[sel]){e.preventDefault();avGo(base+res[sel].u)}
  else if(e.key==='Tab'){e.preventDefault();q.focus()}});
 })();
 

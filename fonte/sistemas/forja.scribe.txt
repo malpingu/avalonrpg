@@ -1,0 +1,119 @@
+title (
+    AVALON - SISTEMA
+)
+head (
+## FORJA, MATERIAIS E SINERGIA ((+Forja, Materiais e Sinergia))
+-
+Peças, materiais e o bônus extra de equipar um conjunto sinérgico.
+)
+
+note (
+# Em construção
+Esta página ainda é um **WIP**: o texto original está marcado como em desenvolvimento.
+)
+
+info (
+## O básico ((+O básico))
+Quando se trata de forja, temos as seguintes peças:
+
+* 4 peças de Armadura formam um **Conjunto de Armadura**;
+* 2 slots de arma formam um **Conjunto de Armas**;
+* 1 sub arma;
+* 3 acessórios.
+)
+
+|
+
+rules (
+## Sinergia ((+Sinergia))
+Estar equipado com um conjunto **SINÉRGICO** fornece um bônus extra baseado no material de fabricação.
+
+Um **CONJUNTO de ARMADURA** é SINÉRGICO quando suas peças são feitas do mesmo tipo de **MATERIAL** (descrições mais à frente).
+
+Já um **CONJUNTO de ARMAS** se torna SINÉRGICO quando se equipam duas armas do mesmo tipo como armas gêmeas, ou duas armas que interagem muito bem entre si, como rapieiras e adaga/escudo. Armas de duas mãos sempre são SINÉRGICAS consigo mesmas. Se suas duas armas possuem um efeito de SINERGIA diferente, aplique apenas um.
+)
+
+## Materiais ((+Materiais))
+
+Cada material rankeado fornece ao menos uma vantagem e uma desvantagem elemental, uma propriedade, além de **UM EFEITO por SINERGIA** para Armaduras e Armas. Quanto maior o rank do material, mais espaço ele tem para vantagens elementais sem precisar de desvantagens. Materiais Incomuns para frente muitas vezes possuem habilidades únicas além da Sinergia, sendo classificados da seguinte forma:
+
+Rank | Habilidades únicas
+--- | :---:
+Comum | Nenhuma
+Incomum | 1
+Raro | 2
+Épico | 3
+Lendário | 4
+
+**Propriedades** são os efeitos em porcentagem (%) que a arma ou armadura tem aptidão em amplificar, muitas vezes sendo a mesma da vantagem elemental, mas podendo variar. Ferreiros mais experientes podem mudar as propriedades padrões de um material por um preço a mais.
+
+Uma **vantagem elemental** é uma resistência ao elemento associado ao material: ao usar o conjunto, você considera sua maior defesa, entre *defesa física ou defesa mágica*, na hora do cálculo de dano para mitigar aquele elemento. Já uma **desvantagem elemental** desconsidera qualquer defesa que não seja específica daquele elemento, independentemente de sua fonte.
+
+### Exemplo: Prata ((++Exemplo: Prata))
+
+item (
+# Prata
+## COMUM · METAL
+-
+**Propriedades** Dano Divino, Defesa Profana, Regeneração.
+**Vantagem Elemental** Profano
+**Desvantagem Elemental** Elétrico
+-
+**Efeito de Sinergia, Armadura:** quando em Sinergia, criaturas profanas recebem desvantagem em rolagens de ataque contra você.
+
+**Efeito de Sinergia, Arma:** quando em Sinergia, criaturas profanas têm suas curas desativadas até o final do turno em que foram atingidas pela arma.
+)
+
+Um aventureiro com um conjunto de Prata é atingido por um ataque Profano. Esse aventureiro possui 54 de defesa mágica e 20 de física: mesmo que o ataque tenha sido um soco, sua vantagem elemental permite reduzir 54 de dano como defesa profana, usando de base a defesa mágica, algo que só é possível com a vantagem elemental.
+
+Agora, esse mesmo aventureiro é atingido por um feixe de raio de um mago, que causa dano elétrico. Normalmente ele reduziria seus 54 de defesa do dano, mas como sua armadura é particularmente vulnerável a dano elétrico, ele receberá o dano por completo, mesmo com a fonte do ataque sendo magia.
+
+## Classificação dos materiais ((+Classificação dos materiais))
+
+Existem 4 classificações de materiais, com a classificação tendo um peso maior em relação a armaduras:
+
+info (
+## Couro ((++Couro))
+Couro de bestas diversas, usado em ARMADURAS, ACESSÓRIOS e raramente em ARMAS.
+
+Estar equipado com um CONJUNTO SINÉRGICO de Couro concede:
+
+* ESCALA 3 em Defesa Física;
+* +4 em testes de Destreza.
+)
+
+|
+
+info (
+## Metal ((++Metal))
+Metal refinado de diversos minérios, usado amplamente em ARMADURAS, ACESSÓRIOS e ARMAS.
+
+Estar equipado com um CONJUNTO SINÉRGICO de Metal concede:
+
+* ESCALA 5 em Defesa Física;
+* +2 em testes de Força.
+)
+
+=
+
+info (
+## Tecido ((++Tecido))
+Tecido entrelaçado de vários fios de fonte animal ou vegetal, usado em ROUPAS, alguns ACESSÓRIOS e muito raramente em ARMAS.
+
+Estar equipado com um CONJUNTO SINÉRGICO de Tecido concede:
+
+* ESCALA 8 em Defesa Mágica;
+* +2 em testes de Magia.
+)
+
+|
+
+info (
+## Sintético ((++Sintético))
+Borracha, plástico reforçado ou outros materiais altamente refinados por processos químicos complexos, usado em ARMAS, ARMADURAS e ACESSÓRIOS.
+
+Estar equipado com um CONJUNTO SINÉRGICO de material Sintético concede:
+
+* ESCALA 3 em Defesa Física;
+* ESCALA 6 em Defesa Mágica.
+)

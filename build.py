@@ -23,8 +23,8 @@ LOCAL={}   # id do Scribe -> caminho local
 SECOES=[ # chave, pasta, nome, ícone, descrição, páginas (slug, nome, id do Scribe)
  ('origens','origens','Origens','wand','Artefatos, tecnologia, sobrenatural ou mundano: de onde vem o seu poder.',
   [('artefatos','Artefatos','tJxV5H4S'),('tecnologia','Tecnologia','DTRpcc56'),('sobrenatural','Sobrenatural','dTlfqT3m'),('mundano','Mundano','ZDFCQF09')]),
- ('sistemas','sistemas','Sistemas','swords','Combate, dano e elementos, armas, modificadores, condições, missões, afinidade e party.',
-  [('combate','Combate básico','7MBsYzq2'),('dano','Dano e elementos','novo-dano'),('armas','Armas','Fl10zm03'),('modificadores','Modificadores','V8YCm5WJ'),('condicoes','Condições','LRxMvPTq'),('missoes','Missões, narrações e confusões','V3w5BbVO'),('afinidade','Afinidade e interações sociais','BBMXwSD1'),('party','Party','Q4Lwlv97')]),
+ ('sistemas','sistemas','Sistemas','swords','O básico, XP, atributos, combate, dano e elementos, armas, forja, loot, modificadores, condições, missões, invocações, pets, necromancia, multis, Guilda, sistema de fé, afinidade e party.',
+  [('basico','O básico do básico','novo-basico'),('xp','XP e níveis','novo-xp'),('atributos','Atributos','novo-atributos'),('combate','Combate básico','7MBsYzq2'),('dano','Dano e elementos','novo-dano'),('armas','Armas','Fl10zm03'),('forja','Forja, materiais e sinergia','novo-forja'),('loot','Loot','novo-loot'),('modificadores','Modificadores','V8YCm5WJ'),('condicoes','Condições','LRxMvPTq'),('missoes','Missões, narrações e confusões','V3w5BbVO'),('invocacoes','Invocações, capturas e parafernalhas','novo-invocacoes'),('pets','Pets','novo-pets'),('necromancia','Necromancia','novo-necromancia'),('multis','Multis, raças e classes de prestígio','novo-multis'),('guilda','Guilda, Qphone e Loja','novo-guilda'),('preces','Sistema de Fé','novo-preces'),('afinidade','Afinidade e interações sociais','BBMXwSD1'),('party','Party','Q4Lwlv97')]),
  ('mundo','mundo','O mundo','map-2','As regiões do Nexus, uma página para cada região.',
   [('avalon','Avalon','regiao-avalon'),('antory','Antory','regiao-antory'),('the-great-divide','The Great Divide','regiao-tgd'),('terrarium','Terrarium','regiao-terrarium')]),
 ]
@@ -165,7 +165,7 @@ EMO=re.compile('[\U0001F000-\U0001FFFF\u2600-\u27BF\uFE0F\u200d\u2B50]')
 def titulo(s):
     s=EMO.sub('',s).strip()
     PEQ={'e','de','do','da','dos','das','no','na','nos','nas','em','a','o','as','os','ou','para','por','com'}
-    SIGLAS={'RPG','HP','CA','NPC','PF2E'}
+    SIGLAS={'RPG','HP','CA','NPC','PF2E','HUD','DT','XP','LVL'}
     def f(w,i):
         if i>0 and w in ('E','A','O'): return w.lower()
         if w.isupper() and len(w)>1 and not re.search(r'\d',w):
@@ -354,7 +354,7 @@ def render_page(slug_, nome, texto, prev, nxt):
 
 # ---------- página ----------
 def nav(base,on):
-    items=[('Raças','helmet',base+'racas.html')]+[(n,ic,base+k+'/index.html') for k,_,n,ic,_,_ in SECOES]+[('Glossário','book',base+'glossario.html')]
+    items=[('Raças','helmet',base+'racas.html')]+[(n,ic,base+k+'/index.html') for k,_,n,ic,_,_ in SECOES]+[('Criar ficha','check',base+'ficha/index.html'),('Glossário','book',base+'glossario.html')]
     a=''.join(f'<a class="nv{" on" if n==on else ""}" href="{h}"><span class="m">{svg(i)}</span>{n}</a>' for n,i,h in items)
     return f'<aside class="rail"><a href="{base}index.html" aria-label="Início"><img class="crest" src="{base}assets/avalon-icone.webp" alt="Avalon"></a>{a}</aside>'
 
@@ -366,9 +366,9 @@ BG_RACA={'humano':'a','demi-humano':'a','elfo':'a','anjo':'a','gigante':'a','ana
  'demonios':'b','hexe':'b','morto-vivo':'b','makaianos':'b',
  'rakshasa':'e','lobisomem':'e','kobold':'e','goblin':'e'}
 BG_PAG={('origens','artefatos'):'e',('origens','tecnologia'):'c',('origens','sobrenatural'):'b',('origens','mundano'):'a',
- ('sistemas','combate'):'e',('sistemas','dano'):'b',('sistemas','armas'):'a',('sistemas','modificadores'):'f',('sistemas','condicoes'):'b',('sistemas','missoes'):'a',('sistemas','afinidade'):'f',
+ ('sistemas','combate'):'e',('sistemas','atributos'):'a',('sistemas','basico'):'f',('sistemas','necromancia'):'e',('sistemas','multis'):'b',('sistemas','guilda'):'a',('sistemas','forja'):'e',('sistemas','loot'):'a',('sistemas','invocacoes'):'b',('sistemas','pets'):'a',('sistemas','xp'):'e',('sistemas','preces'):'f',('sistemas','dano'):'b',('sistemas','armas'):'a',('sistemas','modificadores'):'f',('sistemas','condicoes'):'b',('sistemas','missoes'):'a',('sistemas','afinidade'):'f',
  ('mundo','avalon'):'a',('mundo','antory'):'f',('mundo','the-great-divide'):'e',('mundo','terrarium'):'c',('sistemas','party'):'b'}
-BG_PASTA={'racas':'a','origens':'b','sistemas':'f','mundo':'e'}
+BG_PASTA={'racas':'a','origens':'b','sistemas':'f','mundo':'e','ficha':'b'}
 def cena(pasta,sl=None):
     if pasta=='racas' and sl in BG_TECH: return 'c'
     if pasta=='racas' and sl: return BG_RACA.get(sl,'a')
@@ -379,7 +379,7 @@ def page(base,title,body,on=None,desc='',bg='a'):
 <title>{esc(title)}</title><meta name="description" content="{esc(desc)}">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Marcellus&family=Figtree:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap">
 <link rel="stylesheet" href="{base}assets/theme.css">
-<script>try{{var t=localStorage.getItem('tema')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');document.documentElement.dataset.theme=t;document.documentElement.dataset.ui=localStorage.getItem('ui')||'retro';}}catch(e){{document.documentElement.dataset.ui='retro'}}</script></head>
+<script>(function(){{var D=document.documentElement;function rn(){{try{{var n=window.name||'';return n.indexOf('AV:')===0?JSON.parse(n.slice(3)):{{}}}}catch(e){{return {{}}}}}}window.avGet=function(k){{var v=null;try{{v=localStorage.getItem(k)}}catch(e){{}}return v||rn()[k]||null}};window.avSet=function(k,v){{try{{localStorage.setItem(k,v)}}catch(e){{}}var o=rn();o[k]=v;try{{window.name='AV:'+JSON.stringify(o)}}catch(e){{}}}};var P=function(k){{var m=location.search.match(new RegExp('[?&]'+k+'=([a-z]+)'));return m?m[1]:null}};var m=P('tema')||avGet('tema');m=(m==='light'||m==='dark')?m:'auto';var t=m==='auto'?(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'):m,u=P('ui')||avGet('ui')||'retro';D.dataset.theme=t;D.dataset.mode=m;D.dataset.ui=u;avSet('tema',m);avSet('ui',u)}})()</script></head>
 <body data-bg="{bg}">{nav(base,on)}<div class="toolbar"><button class="theme busca-btn" id="abrir-busca" type="button" aria-label="Buscar no site"><svg class="ic"><use href="{base}assets/sprite.svg#i-search"/></svg><span>Buscar</span><kbd>Ctrl K</kbd></button><button class="theme" id="tema" type="button" aria-label="Alternar tema"><svg class="ic"><use href="{base}assets/sprite.svg#i-moon"/></svg><span>Tema escuro</span></button><button class="theme" id="estilo" type="button" aria-label="Alternar estilo visual"><svg class="ic"><use href="{base}assets/sprite.svg#i-swords"/></svg><span>Estilo</span></button></div>
 <main>{body}</main><script>window.AV_BASE="{base}"</script><script src="{base}assets/busca-index.js"></script><script src="{base}assets/site.js"></script></body></html>'''
     h=h.replace('@@BASE@@',base)
@@ -390,7 +390,7 @@ def page(base,title,body,on=None,desc='',bg='a'):
 SITEJS='''(function(){
 var e=document.getElementById('estilo');
 if(e){function ex(){e.querySelector('span').textContent='Estilo: '+(document.documentElement.dataset.ui==='grimorio'?'Grimório':'Retro')}
-ex();e.addEventListener('click',function(){var d=document.documentElement.dataset.ui==='grimorio'?'retro':'grimorio';document.documentElement.dataset.ui=d;try{localStorage.setItem('ui',d)}catch(x){}ex()});}
+ex();e.addEventListener('click',function(){var d=document.documentElement.dataset.ui==='grimorio'?'retro':'grimorio';document.documentElement.dataset.ui=d;avSet('ui',d);ex()});}
 /* fundos dinâmicos */
 var BGS={a:{light:['d',4],dark:['n',4]},b:{light:['p',5],dark:['v',4]},e:{light:['o',5],dark:['r',4]},f:{light:['m',4],dark:['t',4]},c:{light:['cd',5],dark:['cn',5]}};
 var bgBase=(window.AV_BASE||'');var bgCur=null;
@@ -407,8 +407,11 @@ addEventListener('scroll',function(){if(tk)return;tk=true;requestAnimationFrame(
 
 var b=document.getElementById('tema');
 if(b){var u=b.querySelector('use');var base=u.getAttribute('href').split('#')[0];
-function ax(){var d=document.documentElement.dataset.theme==='dark';u.setAttribute('href',base+'#i-'+(d?'sun':'moon'));b.querySelector('span').textContent=d?'Tema claro':'Tema escuro'}
-ax();b.addEventListener('click',function(){var d=document.documentElement.dataset.theme==='dark'?'light':'dark';document.documentElement.dataset.theme=d;try{localStorage.setItem('tema',d)}catch(e){}ax()});}
+function sys(){return matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}
+function ax(){var D=document.documentElement,m=D.dataset.mode||'auto';u.setAttribute('href',base+'#i-'+(m==='auto'?'palette':m==='dark'?'moon':'sun'));var t='Tema: '+(m==='auto'?'automático':m==='dark'?'escuro':'claro');b.querySelector('span').textContent=t;b.setAttribute('title',m==='auto'?'Segue o tema do seu sistema ('+(sys()==='dark'?'escuro':'claro')+')':'Clique para trocar o tema')}
+function aplica(m){var D=document.documentElement;D.dataset.mode=m;D.dataset.theme=m==='auto'?sys():m;avSet('tema',m);ax()}
+ax();b.addEventListener('click',function(){var m=document.documentElement.dataset.mode||'auto';aplica(m==='auto'?'light':m==='light'?'dark':'auto')});
+try{matchMedia('(prefers-color-scheme: dark)').addEventListener('change',function(){if((document.documentElement.dataset.mode||'auto')==='auto'){document.documentElement.dataset.theme=sys();ax()}})}catch(e){}}
 
 /* explicação ao passar o mouse / focar / tocar nos termos do glossário */
 var tip=document.createElement('div');tip.className='tip';tip.id='tip';tip.setAttribute('role','tooltip');tip.hidden=true;document.body.appendChild(tip);
@@ -446,7 +449,7 @@ if(q){var cards=[].slice.call(document.querySelectorAll('.gcard')),secs=[].slice
 
 SITEJS+=r'''
 (function(){
-var rj=document.querySelector('select.rj');if(rj)rj.addEventListener('change',function(){location.href=rj.value});
+var rj=document.querySelector('select.rj');if(rj)rj.addEventListener('change',function(){avGo(rj.value)});
 var cm=document.getElementById('cmp');if(!cm||!window.AV_RACAS)return;
 var R=window.AV_RACAS,sels=[].slice.call(cm.querySelectorAll('select'));
 function esc(t){return String(t).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
@@ -547,6 +550,11 @@ def gerar_busca(paginas_html):
             vistos.add(tx.lower())
             ida=re.search(r'id="([^"]+)"',h.group(2))
             itens.append({'t':tx,'s':f'{secao} › {titulo_p}','u':rel+('#'+ida.group(1) if ida else '')})
+    sin={'godling':'deusinho','deusinho':'godling'}
+    for it in list(itens):
+        tl=it['t'].lower()
+        if it['u'].startswith('sistemas/preces') and tl in sin: itens.append({'t':sin[tl].capitalize()+' ('+it['t']+')','s':it['s'],'u':it['u']})
+        if it['u'].startswith('sistemas/preces') and tl=='categorias de deuses': itens.append({'t':'Godling (Deusinho)','s':it['s'],'u':it['u']}); itens.append({'t':'Deusinho (Godling)','s':it['s'],'u':it['u']})
     for k,g in GLOSS.items():
         itens.append({'t':'['+g['nome']+']','s':'Glossário · '+g['cat'],'u':'glossario.html#'+g['id'],'d':g['plain'][:140]})
     open(os.path.join(ROOT,'assets','busca-index.js'),'w',encoding='utf-8').write('window.AV_INDEX='+json.dumps(itens,ensure_ascii=False,separators=(',',':'))+';')
@@ -566,6 +574,29 @@ def verificar_links():
     if erros:
         for f,u in erros: print('LINK QUEBRADO:',f,'->',u)
         raise SystemExit(f'{len(erros)} link(s) quebrado(s). Nada foi publicado.')
+
+SITEJS+=r'''
+/* Em file:// (abrir o html direto) alguns navegadores não compartilham memória entre arquivos: o estilo e o tema viajam no endereço. */
+(function(){
+var F=location.protocol==='file:';
+function cur(){var D=document.documentElement;return {ui:D.dataset.ui,tema:D.dataset.mode||'auto'}}
+function avUrl(h){
+ if(!F||!h||/^(https?:|mailto:|data:|javascript:|tel:)/i.test(h)||h.charAt(0)==='#')return h;
+ var i=h.indexOf('#'),hash=i<0?'':h.slice(i),b=i<0?h:h.slice(0,i);
+ var j=b.indexOf('?'),path=j<0?b:b.slice(0,j),q=j<0?'':b.slice(j+1);
+ var parts=q?q.split('&').filter(function(p){return p&&!/^(ui|tema)=/.test(p)}):[];
+ var c=cur();parts.push('ui='+c.ui,'tema='+c.tema);
+ return path+'?'+parts.join('&')+hash;
+}
+window.avGo=function(u){location.href=avUrl(u)};
+if(!F)return;
+function fix(a){var h=a.getAttribute('href');if(h==null)return;var n=avUrl(h);if(n!==h)a.setAttribute('href',n)}
+function all(){var l=document.querySelectorAll('a[href]');for(var i=0;i<l.length;i++)fix(l[i])}
+all();
+['pointerdown','click','keydown','focusin','contextmenu'].forEach(function(t){document.addEventListener(t,function(e){var a=e.target.closest&&e.target.closest('a[href]');if(a)fix(a)},true)});
+document.addEventListener('click',function(e){if(e.target.closest&&e.target.closest('#estilo,#tema'))setTimeout(all,0)},true);
+})();
+'''
 
 ORDEM_CAT=['Condições Positivas','Condições Negativas','Condições Especiais','Distâncias e alcance']
 
@@ -606,7 +637,7 @@ document.addEventListener('keydown',function(e){
  if(e.key==='Escape'){fechar()}
  else if(e.key==='ArrowDown'){e.preventDefault();if(res.length){sel=(sel+1)%res.length;marca()}}
  else if(e.key==='ArrowUp'){e.preventDefault();if(res.length){sel=(sel-1+res.length)%res.length;marca()}}
- else if(e.key==='Enter'&&res[sel]){e.preventDefault();location.href=base+res[sel].u}
+ else if(e.key==='Enter'&&res[sel]){e.preventDefault();avGo(base+res[sel].u)}
  else if(e.key==='Tab'){e.preventDefault();q.focus()}});
 })();
 
@@ -686,14 +717,34 @@ def main():
            '<div class="cards" id="rl">'+''.join(unit(m,'',True) for m in metas)+'</div><p class="fvazio" id="fv" hidden>Nenhuma raça combina com esse filtro.</p>')
     open(os.path.join(ROOT,'racas.html'),'w',encoding='utf-8').write(page('','Raças · Avalon',lista,'Raças','Todas as raças de Avalon'))
     totais={}
+    origens_res=None
     for k,pasta,nome,ic,desc,pags in SECOES:
+        if k=='origens':
+            os.makedirs(os.path.join(ROOT,'origens'),exist_ok=True)
+            origens_res=build_origens(); ms=[m for _,_,_,mm in origens_res for m in mm]; totais[k]=len(ms)
+            for cs,cn,intro,mm in origens_res:
+                if intro:
+                    corpo,_=render_page(cs,cn,intro,None,None); corpo=corpo.replace('<div class="pager"><span></span><span></span></div>','')
+                else: corpo=f'<div class="ribbon first">{esc(cn)}</div>'
+                corpo+=f'<div class="ribbon">{len(mm)} origens {esc(cn)}</div><div class="cards">'+''.join(unit(m,'../') for m in mm)+'</div>'
+                open(os.path.join(ROOT,'origens',cs+'.html'),'w',encoding='utf-8').write(page('../',f'{cn} · Avalon',f'<div class="crumbs"><a href="index.html">Origens</a> / {esc(cn)}</div>'+corpo,'Origens',f'Origens de poder: {cn}',bg=cena('origens',cs)))
+            corpo=f'<div class="ribbon first">{esc(nome)}</div><p class="lead2">{len(ms)} origens de poder em quatro grupos. Escolha uma para ver as habilidades e os requisitos.</p>'
+            for cs,cn,intro,mm in origens_res:
+                corpo+=f'<h2 class="catn"><a href="{cs}.html">{esc(cn)}</a> <small>{len(mm)} origens</small></h2><div class="cards">'+''.join(unit(m,'../') for m in mm)+'</div>'
+            open(os.path.join(ROOT,pasta,'index.html'),'w',encoding='utf-8').write(page('../',f'{nome} · Avalon',corpo,nome,desc,bg=cena(pasta)))
+            continue
         ms=build_group(pasta,[(a,b) for a,b,_ in pags],k,nome,f'{pasta}/index.html',nome,'{} · Avalon')
         totais[k]=len(ms)
         corpo=f'<div class="ribbon first">{esc(nome)}</div><p class="lead2">{esc(desc)}</p><div class="cards wide">'+''.join(unit(m,'../') for m in ms)+'</div>'
         open(os.path.join(ROOT,pasta,'index.html'),'w',encoding='utf-8').write(page('../',f'{nome} · Avalon',corpo,nome,desc,bg=cena(pasta)))
+    os.makedirs(os.path.join(ROOT,'ficha'),exist_ok=True)
+    open(os.path.join(ROOT,'ficha','index.html'),'w',encoding='utf-8').write(page('../','Criar ficha · Avalon',pagina_ficha(),'Criar ficha','Modelo da ficha de personagem de Avalon, com campos explicados e formulário opcional.',bg=cena('ficha')))
     paginas={'racas/'+a:(b,'racas/'+a+'.html') for a,b in RACAS}
     for k,pasta,nome,ic,desc,pags in SECOES:
         for sl,n,_ in pags: paginas[f'{k}/{sl}']=(n,f'{pasta}/{sl}.html')
+        if k=='origens':
+            for _,_,_,mm in origens_res:
+                for m in mm: paginas[f'origens/{m["slug"]}']=(m['exib'],m['href'])
     open(os.path.join(ROOT,'glossario.html'),'w',encoding='utf-8').write(page('','Glossário · Avalon',pagina_glossario(paginas).replace('href="racas/','href="racas/'),'Glossário','Termos de jogo de Avalon explicados'))
     def curto(t,n=96):
         t=re.sub(r'\s+',' ',t).strip()
@@ -710,7 +761,8 @@ def main():
     }
     tiles=[('helmet','Raças','Vinte e três povos, de humanos a slimes.',f'{len(metas)} raças','racas.html')]
     for k,pasta,nome,ic,desc,pags in SECOES:
-        tiles.append((ic,nome,desc,f'{len(pags)} páginas',pasta+'/index.html'))
+        tiles.append((ic,nome,desc,(f'{totais[k]} origens' if k=='origens' else f'{len(pags)} páginas'),pasta+'/index.html'))
+    tiles.append(('check','Criar ficha','Modelo para copiar, campos explicados e formulário que monta a ficha.','modelo + formulário','ficha/index.html'))
     tiles.append(('book','Glossário','Condições, distâncias e outros termos explicados.',f'{len(GLOSS)} termos','glossario.html'))
     tl=''.join(f'<a class="panel tile" href="{h}"><div class="m">{svg(i)}</div><h3>{t}</h3><p>{d}</p>{decos.get(t,"")}<b>{c}</b></a>' for i,t,d,c,h in tiles)
     home=(f'<div class="banner"><div><h1>AVALON</h1><blockquote>“O Nexus se partiu. E com ele, a ilusão de que os mundos eram separados.”</blockquote><p>Há noventa anos, a quebra do Nexus distorceu o tempo e o espaço, misturando mundos inteiros. Reinos em ruínas se fundiram para sobreviver, e foi nesse equilíbrio frágil que os demônios voltaram, agora sob um conselho de alto grau, tomando terras e devorando o que restou da ordem. As nações mais poderosas fundaram a Guilda, última linha de defesa contra a extinção.</p></div>'
@@ -723,10 +775,153 @@ def main():
     c404=('<div class="banner"><div><h1>404</h1><p>Esta página não existe ou mudou de lugar. Volte ao início ou escolha uma seção no menu.</p>'
           f'<p class="more" style="text-align:left"><a class="btn" href="{BASE_PATH}index.html">Ir para o início</a></p></div></div>')
     open(os.path.join(ROOT,'404.html'),'w',encoding='utf-8').write(page(BASE_PATH,'Página não encontrada · Avalon',c404,None,'',bg='b'))
-    ph=[('index.html','Início'),('racas.html','Raças'),('comparar.html','Raças')]+[(f'racas/{a}.html','Raças') for a,_ in RACAS]+[('glossario.html','Glossário')]
+    ph=[('index.html','Início'),('racas.html','Raças'),('comparar.html','Raças')]+[(f'racas/{a}.html','Raças') for a,_ in RACAS]+[('ficha/index.html','Criar ficha'),('glossario.html','Glossário')]
     for k,pasta,nome,ic,desc,pags in SECOES:
         ph.append((f'{pasta}/index.html',nome)); ph+=[(f'{pasta}/{sl}.html',nome) for sl,_,_ in pags]
+        if k=='origens': ph+=[(m['href'],nome) for _,_,_,mm in origens_res for m in mm]
     gerar_busca(ph)
     verificar_links()
     print('ok',len(metas),'raças',totais)
+def _slug(t):
+    import unicodedata
+    t=unicodedata.normalize('NFD',t).encode('ascii','ignore').decode().lower()
+    return re.sub(r'[^a-z0-9]+','-',t).strip('-')
+def _ancora(pagina_html,nome):
+    """Acha o id real do título (o build acrescenta -N) para linkar direto na seção."""
+    h=open(os.path.join(ROOT,pagina_html),encoding='utf-8').read()
+    m=re.search(r'id="('+re.escape(_slug(nome))+r'(?:-\d+)?)"',h)
+    return m.group(1) if m else ''
+ORIGEM_CATS=[('sobrenatural','Sobrenatural'),('artefatos','Artefato'),('tecnologia','Tecnologia'),('mundano','Mundano')]
+def _serializa(blocos):
+    out=[]
+    for k,n,l in blocos:
+        out.append(f'{n} (\n'+'\n'.join(l)+'\n)\n' if k=='bloco' else '\n'.join(l)+'\n')
+    return '\n'.join(out)
+_DIV=[]
+def dividir_origens():
+    """Cada arquivo de origens vira várias origens: uma nova começa em todo bloco head cujo título é de nível 2 (##)."""
+    if _DIV: return _DIV
+    vistos=set()
+    for cs,cn in ORIGEM_CATS:
+        blocos=parse(open(os.path.join(ROOT,'fonte','origens',cs+'.scribe.txt'),encoding='utf-8').read())
+        intro=[];orig=[];cur=None
+        for b in blocos:
+            k,n,l=b
+            if k=='bloco' and n in ('title','watermark'): continue
+            if k=='bloco' and n=='head':
+                fl=next((x.strip() for x in l if x.strip()),'')
+                if re.match(r'^##(?!#)',fl):
+                    cur=[titulo(re.sub(r'^##\s*','',fl)),[b]]; orig.append(cur); continue
+            (cur[1] if cur else intro).append(b)
+        lista=[]
+        for nome,bl in orig:
+            sl=slug(nome); assert sl not in vistos,'origem repetida: '+sl; vistos.add(sl)
+            lista.append((sl,nome,_serializa(bl)))
+        _DIV.append((cs,cn,_serializa(intro) if intro else '',lista))
+    return _DIV
+def origens_do_site():
+    return [(cn,f'../origens/{cs}.html',[(nm,f'../origens/{sl}.html') for sl,nm,_ in lista]) for cs,cn,_,lista in dividir_origens()]
+def build_origens():
+    res=[]
+    for cs,cn,intro,orig in dividir_origens():
+        pag=[(sl,nm) for sl,nm,_ in orig]; metas=[]
+        for i,(sl,nm,txt) in enumerate(orig):
+            prev=pag[i-1] if i>0 else None; nxt=pag[i+1] if i<len(pag)-1 else None
+            body,meta=render_page(sl,nm,txt,prev,nxt)
+            hb=meta.get('habs',[]); reqs=list(meta['chips'])
+            meta.update(slug=sl,exib=nm,href=f'origens/{sl}.html',cat=cn,catslug=cs,nhab=len(hb))
+            rq=re.search(r'^#{3,4}\s*(Requisitos?:[^\n]+)',txt,re.M)
+            if rq and not reqs: reqs=[rq.group(1).strip()]
+            meta['chips']=reqs or ([f'{len(hb)} habilidade'+('s' if len(hb)!=1 else '')] if hb else [])
+            metas.append(meta)
+            chip=f'<a class="chip x" href="{cs}.html">{svg("wand")}{esc(cn)}</a>'
+            if '<div class="chips">' in body: body=body.replace('</div><div class="lead">',chip+'</div><div class="lead">',1)
+            crumb=f'<div class="crumbs"><a href="index.html">Origens</a> / <a href="{cs}.html">{esc(cn)}</a> / {esc(nm)}</div>'
+            BG_PAG[('origens',sl)]=BG_PAG[('origens',cs)]
+            open(os.path.join(ROOT,'origens',sl+'.html'),'w',encoding='utf-8').write(page('../',f'{nm} · Avalon',crumb+body,'Origens',f'Origem {nm} do RPG Avalon',bg=cena('origens',sl)))
+        res.append((cs,cn,intro,metas))
+    return res
+
+DICAS=[
+ ('Nome','O nome próprio ou apelido do seu personagem.',None),
+ ('Idade','Não tem mínimo ou máximo de idade, desde que seja condizente com a sua raça e ADULTO.',None),
+ ('Região de Origem','De qual região do Nexus o personagem vem.','../mundo/index.html'),
+ ('Raça','Gera um bônus dependente da escolha da raça.','../racas.html'),
+ ('Origem','Escolha uma das opções de origem de poder (lista abaixo).','../origens/index.html'),
+ ('História','Algumas origens podem demandar uma história para fornecer um item ou similar. Veja se é o seu caso.',None),
+ ('Habilidades','Crie até 3 habilidades, ativas e ou passivas, ligadas à sua Origem de Poder. Cada uma tem nome, custo e efeito. Em Habilidade de Origem, escolha uma das opções da sua origem de poder.',None),
+ ('Atributos','30 pontos iniciais. Não pode negativar nem zerar atributos.','../sistemas/atributos.html'),
+ ('Perícias','Número de perícias iniciais: 5 + o Ego inicial do personagem.','../sistemas/modificadores.html#@@PER@@'),
+ ('Itens iniciais','Três opções de itens para começar.',None),
+]
+POCKET_ATT='''꒷꒦꒷꒦꒷꒦꒷꒦꒷꒦꒷
+> Pocket Att 𐔌՞. .՞𐦯
+────────────
+*ఌ︎。* Nome: 
+*ఌ︎。* Raça:
+*ఌ︎。* Origem:
+────────────
+*ఌ︎。* Créditos: 
+*ఌ︎。* XP: 
+*ఌ︎。* Level: 
+*ఌ︎。* Atributos: 
+For:
+Dex: 
+Mag: 
+Con: 
+Ego: 
+Sor: 
+╰┈➤Total: 
+────────────
+*ఌ︎。* `Perícias:`
+────────────
+*ఌ︎。* `Itens Equipados:`
+* Capacete:
+* Peitoral:
+* Manoplas:
+* Perneiras:
+* Arma 1:
+* Arma 2:
+* Sub-Arma:
+* Acessório 1:
+* Acessório 2:
+* Acessório 3:
+
+*ఌ︎。* `Equipamento:`
+* 
+*ఌ︎。* `Forja:`
+* 
+*ఌ︎。* `Alquimia:`
+* 
+*ఌ︎。* `Tralha:`
+* 
+*ఌ︎。* `Habilidades:`
+
+・┆✦ʚ♡ɞ✦┆・ᝰ.ᐟ'''
+
+def pagina_ficha():
+    regs=[n for k,pasta,nome,ic,desc,pags in SECOES if k=='mundo' for _,n,_ in pags if n!='Party']
+    orig=origens_do_site()
+    dados={'regioes':regs,'racas':[n for _,n in RACAS],'origens':[{'cat':c,'itens':[n for n,_ in it]} for c,_,it in orig]}
+    per=_ancora('sistemas/modificadores.html','Perícias e Trabalho')
+    dicas=''
+    for t,d,h in DICAS:
+        h=h.replace('@@PER@@',per) if h else h
+        link=f' <a href="{h}">Ver página</a>' if h else ''
+        dicas+=f'<div class="fxd"><dt>{esc(t)}</dt><dd>{esc(d)}{link}</dd></div>'
+    cats=''.join(f'<div class="fxo"><h3><a href="{u}">{esc(c)}</a></h3><ul>'+''.join(f'<li><a href="{h}">{esc(n)}</a></li>' for n,h in it)+'</ul></div>' for c,u,it in orig)
+    return (f'<div class="ribbon first">Criar ficha</div>'
+      f'<p class="lead2">Copie o modelo e preencha no WhatsApp, ou preencha aqui e copie a ficha pronta. Os campos abaixo explicam o que cada parte pede.</p>'
+      '<div class="fx"><section class="panel fxm" aria-labelledby="fx-h"><h2 id="fx-h">Modelo da ficha</h2>'
+      '<div class="bar"><button class="btn" type="button" id="fx-copiar">Copiar ficha</button><button class="btn sec" type="button" id="fx-limpar">Limpar</button><span class="st" id="fx-st" role="status" aria-live="polite"></span></div>'
+      '<pre id="fx-texto" tabindex="0" aria-label="Texto da ficha"></pre></section>'
+      '<section class="panel fxf" aria-labelledby="fx-h2"><h2 id="fx-h2">Preencher aqui</h2><p class="st">Opcional. O modelo ao lado acompanha o que você digita.</p>'
+      '<details id="fx-form"><summary>Abrir formulário</summary><div id="fx-campos"></div></details></section></div>'
+      '<div class="ribbon">Ficha de atualização (Pocket Att)</div><p class="lead2">Modelo curto para manter o controle do personagem: créditos, XP, atributos, equipamento e habilidades. Copie e preencha no WhatsApp.</p>'
+      '<section class="panel fxm2" aria-labelledby="pa-h"><h2 id="pa-h">Pocket Att</h2><div class="bar"><button class="btn" type="button" id="pa-copiar">Copiar Pocket Att</button><span class="st" id="pa-st" role="status" aria-live="polite"></span></div><pre id="pa-texto" tabindex="0" aria-label="Texto da Pocket Att">'+esc(POCKET_ATT)+'</pre></section>'
+      '<div class="ribbon">O que cada campo pede</div><div class="panel"><dl class="fxdl">'+dicas+'</dl></div>'
+      '<div class="ribbon">Origens de poder</div><p class="lead2">Escolha uma. Cada título leva direto para a origem na página dela.</p><div class="fxog">'+cats+'</div>'
+      '<script type="application/json" id="fx-data">'+json.dumps(dados,ensure_ascii=False)+'</script><script src="../assets/ficha.js"></script>')
+
+
 main()

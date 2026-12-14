@@ -1,0 +1,109 @@
+title (
+    AVALON - SISTEMA
+)
+head (
+## SISTEMA DE FÉ – PRECES: MANUAL DE COMO CONVENCER O DIVINO ((+Sistema de Fé))
+-
+Deuses existem e regem o mundo, mantendo o equilíbrio entre a fé e a esperança trazida por eles em conluio com os demônios.
+)
+
+Originalmente, preces eram realizadas por seguidores para alertar os deuses caso as coisas saíssem de controle, entregando justa causa para as suas ações e interferência no mundo mortal. Porém, após a unificação de universos causada pelos demônios, forças maiores entraram em interferência para trazer rigidez ao equilíbrio, forçando transações.
+
+Essas forças são nomeadas **"Triagon"**: três entidades que regem a vida, o declínio e, por fim, as transações, regrando interações mortais e divinas por três leis fundamentais do capitalismo.
+
+## Categorias de Deuses ((+Categorias de Deuses))
+
+Deuses se dividem em 3 categorias distintas: **Pilar**, **Popular** e **Godling**.
+
+A existência e a categorização desses Deuses se devem à lei da oferta e demanda. Deuses populares, por exemplo, são aqueles que possuem grande procura de suas capacidades divinas, devido a seus conceitos serem algo comum, como Amor, Caça, Noite, Esperança ou Guerra. Em contrapartida, Deuses Desconhecidos são aqueles que caíram no ostracismo ou foram esquecidos pelo tempo, seja por falta de seguidores ou por seu conceito não ser muito atraente, como Deus do Arco, Deus das Cachoeiras e Chuvas; em resumo, pouco abrangentes. Por fim, Godlings passaram a existir há pouco tempo e não possuem muitos seguidores (ou até nenhum). Muitas vezes, mas não obrigatoriamente, seus conceitos são extremamente específicos, como Deus do Fogo Roxo ou Deusa da Lágrima.
+
+As categorias também impactam a chance de o Deus existir nesse mundo: qualquer Deus pode ascender ao nível de pilar se tiver seguidores o suficiente, mas também pode cair na inexistência se ninguém mais o seguir. Devido a isso, Deuses de menor categoria cobram menos em seus feitos.
+
+info (
+## Como seguir um Deus ((+Como seguir um Deus))
+Para iniciar o processo de seguir um Deus você deve cumprir um requisito mínimo: encontrar o Deus em questão (para Godlings) ou encontrar uma igreja ou culto para ele (Populares e Pilares) e entregar uma oferenda, como item, ao valor de pelo menos **5.000 Créditos**.
+)
+
+|
+
+rules (
+## O que é realizar uma prece? ((+Realizar uma prece))
+O ato da prece é tornar a sua vontade vista pelo seu divino, iniciando com ele uma transação pelo milagre de que você mais precisa. Atente-se: Deuses que compõem os pilares da realidade pouco se importam com a quantidade de fiéis ou até com valores de fé. Tratados como abissais ou criadores, eles não dependem da crença para existir, bastando que decidam que devem estar lá.
+
+No momento em que uma prece é feita você oferta **pontos de devoção**. Você ganha **10** com aquele Deus no exato momento em que se torna crente dele, e adquire mais por atos devocionais, entre eles (mas não se limitando a):
+
+* **Fundar uma Igreja:** +5 pontos, e +1 ponto a cada 7 dias;
+* **Pregação Pública:** +2 pontos, pode ser feita a cada 3 dias, com risco de opositores;
+* **Missão Divina:** varia de 1 a 20. Normalmente é requisitada pelo seu Deus, mas quem tem fé pode pedir uma, apenas uma vez por semana e somente se a missão anterior foi finalizada.
+)
+
+=
+
+## Preços de prece ((+Preços de prece))
+
+Os preços do que se pede variam em três categorias, representadas assim: **X / Y / Z**, onde X são Deuses populares, Y Deuses desconhecidos e, por fim, Z Godlings.
+
+Pedido | Populares (X) | Desconhecidos (Y) | Godlings (Z)
+--- | :---: | :---: | :---:
+Comunicação | 30 | 20 | 15
+Intervenção Divina | 300 | 200 | 100
+
+info (
+## Comunicação ((++Comunicação))
+Se entrega como uma revelação divina: análises sobre alguma coisa, revelação do status de alguém ou soluções de impasse. O que cada comunicação vai entregar é baseado inteiramente na personalidade do Deus, na sua área de atuação e, por fim, na importância dessas informações, às vezes dependendo de convencer a entidade.
+)
+
+|
+
+info (
+## Intervenção Divina ((++Intervenção Divina))
+Um avatar minúsculo daquela entidade observa a situação e manipula algum acontecimento, interagindo com base nas capacidades de seu domínio de direito.
+)
+
+=
+
+## Os Deuses ((+Os Deuses))
+
+Os Deuses conhecidos, separados por categoria.
+
+info (
+## Pilar ((++Pilar))
+* Algiz, Divindade da Ordem
+* Destino, Deusa do Destino
+* Otto, Deus do Tempo
+* Triagon: Vida, Morte e Transação
+* Baal: Deus da Criação
+* Isabel: Deusa da Vida
+* Abraxas, Deus da Magia e Contratos
+* Grigori, Mensageiro dos Deuses
+* Celine, Deusa da Ordem
+* Arbórea, Deusa do Primitivismo
+* X — A primeira Face
+)
+
+|
+
+info (
+## Popular ((++Popular))
+* @Queen, Deusa do Mercado e Propaganda
+* Berkana, Deusa da Natureza
+* Angel Deusa das Tempestades e Amor
+* Randgrid Deusa da Justiça
+* Phenuel, Deus da Sabedoria
+* Oregon, Deus do Tempo
+* Nyzlagun, Deusa dos Desejos Carnais
+)
+
+|
+
+info (
+## Deusinho ((++Deusinho))
+* Águia da Tempestade, Deus das Tempestades e Líder COG
+* Angra, Deusa dos Druidas e Mestiços
+* Fehu Deus da Forja
+* Ruby, Deusa do Azar
+* Gabriel, Deus da Ira
+* Hela, Deusa do Mau
+* Pigmeu, Deus da Humanidade
+* Jack o Lantern Deus da Colheita e do Halloween
+)

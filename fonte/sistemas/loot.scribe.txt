@@ -1,0 +1,36 @@
+title (
+    AVALON - SISTEMA
+)
+head (
+## LOOT ((+Loot))
+-
+Sempre que se completa uma missão há **RECOMPENSAS**, sendo as básicas **XP** e **CRÉDITOS**. Um player também pode "lootear" um inimigo em busca de seus materiais, com a quantidade determinada pelo narrador, a depender das condições da missão.
+)
+
+Existem 4 categorias de loot que podem ser dropadas por inimigos diversos:
+
+info (
+## [Forja] ((+Forja))
+Material destinado à forja. Fornecerá efeitos ao ser utilizado para forjar.
+)
+
+|
+
+info (
+## [Alquímico] ((+Alquímico))
+Material destinado à alquimia, por meio de poções e similares. Também pode ser requisito de certos feitiços ou rituais. Materiais para cozinha também entram na categoria de alquimia.
+)
+
+=
+
+info (
+## [Tralha] ((+Tralha))
+Tralha diversa imprópria para algum dos usos acima, geralmente vendida como miscelânea apenas para acumular crédito. Certas tralhas podem ter uso ou mais valor para certos NPCs.
+)
+
+|
+
+info (
+## [Equipamentos] ((+Equipamentos))
+Armas, armaduras, poções ou basicamente qualquer item com uso ativo.
+)

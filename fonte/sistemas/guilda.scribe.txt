@@ -1,0 +1,134 @@
+title (
+    AVALON - SISTEMA
+)
+head (
+## A GUILDA – QPHONE E LOJA ((+Guilda))
+-
+O que a Guilda entrega ao aventureiro que entra nela, e o que ela vende em troca de Créditos.
+)
+
+item (
+# @Qphone™
+## COMUM
+-
+;item,guilda,comum
+-
+Ao entrar na Guilda você ganha este dispositivo de telecomunicação altamente avançado, tanto mágica quanto tecnologicamente. O modelo básico tem, por ora, as seguintes funcionalidades:
+
+* Indestrutível. Sério, você pode tentar muito.
+* Bateria nuclear possivelmente segura, que vai durar por anos!
+* App do **Quadro da Guilda**, para consultar rapidamente as missões disponíveis.
+* App bancário **QueenPay**, o banco ideal para todas as suas transações de Créditos. Livre-se daquelas horrorosas moedas!
+* Acesso ao **RoundTable**, um aplicativo de mensagens interno da Guilda, para combinar uma missão com seu amiguinho! Devido às alterações temporais pelo Nexus, mensagens trocadas entre regiões diferentes têm limite de **5 por dia**, e mais 5 podem ser compradas pela mesma quantidade de créditos.
+* Acesso à **Intranet do Chapéu**.
+* Mais em breve?
+)
+
+## A Loja da Guilda ((+Loja da Guilda))
+
+*OIIIIE OwO, @Queen na área abrindo a lojinha da guilda ao público! O número recente de adesão de partys mostrou que pode ser mais conveniente abrir a loja aos lobos solitários! (parem de morrer, isso me deixa tristinha).*
+
+Nesta loja você encontra tudo que é ofertado pela Guilda a seus aventureiros e pode ser trocado por Créditos.
+
+info (
+## Ala de Serviços ((+Ala de Serviços))
+**👥 Cirurgia de Troca de Raça – 1500 CRÉDITOS**
+
+Uma cirurgia ou feitiço complicado para alterar sua raça. Não pode ser usada para se tornar um Elíseo, Ura, Anjo, Análogo, Hexe, Goblin, Morto-Vivo, Kobold ou Demônio.
+
+**🧠 Melhoria de Habilidade – Variável**
+
+Um MESTRE pago para melhorar o nível de suas habilidades. Também é possível solicitar ao mestre uma missão para cobrir os custos do treinamento.
+
+* HABILIDADE 1>2: **750 CRÉDITOS**, LVL mínimo 5
+* HABILIDADE 2>3: **1500 CRÉDITOS**, LVL mínimo 10
+
+**🦾 Implante Básico – Variável**
+
+Implantes fornecidos pela Alpha Corp., desenvolvidos para uso civil. Não deve haver problemas em implantar apenas dois deles.
+
+* Braços Pneumáticos – **1500 CRÉDITOS** (aumentam sua força de levantamento para 50 × For)
+* Pés-de-Coelho – **1500 CRÉDITOS** (aumentam seu deslocamento de padrão para médio)
+* Olho Infravermelho – **500 CRÉDITOS** (fornece Visão Térmica e Noturna)
+* Pulmão Devidamente Pressurizado – **750 CRÉDITOS** (permite respirar debaixo d'água)
+* Implante de Arma Natural – **1000 CRÉDITOS** (implanta uma arma "natural" como um implante tecnológico; ainda exige perícia de ataque desarmado)
+
+**🐶 Permit da Angra – 250 CRÉDITOS**
+
+Uma autorização para acessar a loja dedicada a PETS.
+
+**💀 CRÉDITOS>Drawcoin – 1000 CRÉDITOS**
+
+Converte 1000 Créditos em 1 DC.
+
+**💀 Cupom Drawkill – 1 DC**
+
+Fornece acesso à loja de DCs da Drawkill.
+
+**🔀 Realocamento de Atributos – 500 CRÉDITOS**
+
+Realoca 10 pontos de atributo por 500 créditos.
+)
+
+|
+
+info (
+## Ala de Itens de Utilidade ((+Ala de Itens de Utilidade))
+**⚪ Sinalizador Branco (Comum) – Consumível – 500 CRÉDITOS**
+
+Um sinalizador que pode ser atirado para o alto com uma reação, emitindo um sinal padrão da Guilda e avisando que você está em perigo. Em áreas isoladas, sem sinal claro de outros aventureiros, a chance média de alguém responder é de 25%. Obviamente não funciona em cavernas, labirintos e dimensões fechadas.
+
+**🔴 Sinalizador Vermelho Escarlate (Raro) – Consumível – 3000 CRÉDITOS**
+
+Um sinalizador que pode ser atirado para o alto com uma reação, abrindo um portal para um aventureiro especializado em resgate chegar até você. Só não pode ser usado em dimensões seladas.
+
+**❤️💙💚 Poção de Vida/Mana/Estamina ultra básica (Comum) – Consumível – 50 CRÉDITOS**
+
+Ao ser bebida com uma ação, recupera 20 ou 20% (o que for maior) da respectiva energia.
+)
+
+=
+
+info (
+## Ala de Origens, Classes e Raças ((+Ala de Origens))
+**🍫 Barrinha de inibição – 50 CRÉDITOS por unidade**
+
+Desativa o efeito do heat no dia; é preciso comer três delas para adiar o Heat e ficar livre... O gosto é horrível. Além disso, o heat é adiado para a próxima semana, sendo uma medida de emergência para o demi-humano conseguir sair de situações complicadas, ainda sendo necessário usar seus meios naturais (ou não) para se livrar do heat.
+
+**💉 Ampola de Satisfação – 800 CRÉDITOS**
+
+Uma tecnologia experimental: ao beber seu líquido, o demi-humano sente sua necessidade natural ser saciada, ficando livre do estado de [Heat] até acontecer novamente. <s>Efeitos colaterais não serão de responsabilidade da Guilda.</s>
+)
+
+|
+
+info (
+## Ala de Forja ((+Ala de Forja))
+Uma ala dedicada à compra de melhorias de forja para seu equipamento, realizadas via encomenda; também consta itens padrões. Materiais ordinários não fornecem nenhum efeito além de ditarem do que sua armadura/arma é feita e as características de defesa dela.
+
+* **Set de Armadura Básico de 4 peças** (qualquer material ordinário) – 300 CRÉDITOS
+* **Arma Convencional básica** – 50 CRÉDITOS
+
+**🥈 Lingote de Prata (Comum) – 150 CRÉDITOS**
+
+**Propriedades:** Dano Divino, Defesa Profana, Regeneração.
+
+**Vantagem Elemental:** Profano
+
+**Desvantagem Elemental:** Elétrico
+
+**Efeito de Sinergia, Armadura:** quando em Sinergia, criaturas profanas recebem desvantagem em rolagens de ataque contra você.
+
+**Efeito de Sinergia, Arma:** quando em Sinergia, criaturas profanas têm suas curas desativadas até o final do turno em que foram atingidas pela arma.
+)
+
+##### Preços de efeitos de forja ((+Preços de forja))
+Valores em créditos **por ponto**, conforme a faixa de percentual.
+
+Faixa | Amplificação simples (físico, mágico, elemental básico) | Amplificação complexa (explosão, biológico, sacro, profano, espiritual) | Amplificação geral e regeneração de vida/mana/estamina | Chance de condições simples (charme, veneno etc.)
+--- | :---: | :---: | :---: | :---:
+1-10% | 31 | 63 | 188 | 375
+11-20% | 94 | 188 | 563 | 1125
+21-30% | 281 | 563 | 1688 | 3375
+31-40% | 844 | 1688 | 5063 | 10125
+41-50% | 2531 | 5063 | 15188 | 30375

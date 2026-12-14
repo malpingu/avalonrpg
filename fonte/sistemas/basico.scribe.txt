@@ -1,0 +1,59 @@
+title (
+    AVALON - SISTEMA
+)
+head (
+## O BÁSICO DO BÁSICO ((+O básico))
+-
+Este texto é destinado a quem acabou de entrar no RPG formalmente conhecido como Avalon. Ele explica o básico do sistema e responde algumas dúvidas pertinentes.
+)
+
+info (
+## Onde estão as coisas sobre o RPG? ((+Onde achar))
+Sua principal fonte de informação será este **SITE**, e a maioria das coisas também está disponível por meio dos comandos no grupo **AVALON - COMANDOS**. Tenha apenas a noção de que o site pode estar mais atualizado em certas coisas, simplesmente porque é mais fácil de atualizar.
+)
+
+|
+
+info (
+## O combate ((+O combate))
+Primariamente você tem **3 AÇÕES**. Se uma ação não tem acerto garantido e requer um ataque ou teste, o seu narrador vai pedir a rolagem de **1d20**. Ataques são testes de **1d20 + Bônus** contra a **CA** do alvo (Classe de Armadura).
+
+Para mais informações sobre bônus de rolagens e combate, consulte [Modificadores](modificadores.html) e [Combate](combate.html).
+)
+
+=
+
+info (
+## Perícias ((+Perícias))
+São as diversas coisas que seu personagem faz. Salvo exceções de certas origens e raças, você começa treinado em um número de perícias igual a **5 + EGO** inicial, com o nível **TREINADO** e o bônus condizente. Os níveis e bônus existentes:
+
+* **TREINADO** +2
+* **EXPERT** +4
+* **MESTRE** +6
+* **LENDÁRIO** +8
+)
+
+|
+
+info (
+## E as narrações? Só posso ir em uma? ((+Narrações))
+Você tem **três slots de narração por personagem**, podendo usá-los da maneira que desejar. Faça um pedido de narração no grupo **AVALON - VAGAS**, seguindo o modelo padrão.
+
+Muitas vezes os ADMs disponibilizam um quadro de missões no grupo **AVALON - AVISOS**. Você pode entrar em contato com o ADM responsável e pedir a respectiva missão no grupo Vagas. Os tipos de narração estão em [Missões, narrações e confusões](missoes.html).
+)
+
+=
+
+info (
+## Onde eu compro coisas? ((+Compras))
+Até você estar formalmente em uma Party, é necessário fazer suas compras diretamente com um NPC responsável. Consulte [Party](party.html) e a [Guilda e a Loja](guilda.html).
+)
+
+|
+
+info (
+## Como eu upo e o que ganho? ((+Subir de nível))
+A tabela de XP está em [XP e níveis](xp.html). A princípio, até o LVL 10 você ganha **10 pontos de atributo por LVL**.
+
+No **LVL 5**, e a cada 5 LVLs depois disso, você ganha um **AUMENTO DE HABILIDADE**, para melhorar uma habilidade sua de nível ou criar uma nova, e uma **HABILIDADE DE CLASSE** referente ao caminho que seu personagem vai tomar no RPG.
+)

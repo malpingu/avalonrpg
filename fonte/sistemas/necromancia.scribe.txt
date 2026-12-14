@@ -1,0 +1,30 @@
+title (
+    AVALON - SISTEMA
+)
+head (
+## NECROMANCIA ((+Necromancia))
+-
+"Levantar os mortos!"
+
+*Nem sempre o ato de profanar um cadáver, mas sempre desrespeitoso em algum nível.* – Drawkill
+)
+
+Necromancia no Avalon denomina o ato de trazer um ser de volta da morte como um servo, mantendo parte de seus atributos originais. Mesmo que sua habilidade não use o cadáver ou a alma do ser que morreu e crie um receptáculo ou uma cópia de algum modo, ainda é considerado Necromancia. Não adianta tentar se sentir menos mal por profanar os mortos.
+
+Toda habilidade capaz de criar um servo a partir da morte de outra criatura recebe o traço **[NECROMANCIA]**. Poucos seres são imunes a esse tipo de habilidade; os exemplos mais comuns são **Construtos**, **Deuses** e seres que já voltaram dos mortos.
+
+info (
+## Um ser revivido por Necromancia, por padrão ((+Regras padrão))
+* Possui **50% dos seus atributos base**;
+* É imune a efeitos mentais que não sejam feitos para interferir com necromancia, porque já não possui uma mente;
+* Possui suas **3 ações base**, mas deve ser comandado com **1 ação de comando**; do contrário ficará parado até receber uma ordem do seu mestre. Ele pode seguir um padrão simples pré-determinado se uma ordem foi emitida em um turno anterior, como "fuja" ou "ataque";
+* Possui todas as habilidades que tinha em vida;
+* É incapaz de adquirir experiência ou novas habilidades, mantendo-se no estado em que foi revivido.
+)
+
+|
+
+note (
+## Habilidades evoluídas ((+Habilidades evoluídas))
+Estas são as regras padrão de uma habilidade inicial de necromancia. Habilidades evoluídas podem mudar certas coisas, mas vão requerer um LVL elevado.
+)

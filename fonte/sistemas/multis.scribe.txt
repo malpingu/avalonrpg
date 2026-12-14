@@ -1,0 +1,48 @@
+title (
+    AVALON - SISTEMA
+)
+head (
+## MULTIS: MULTIRAÇAS, RAÇAS E CLASSES DE PRESTÍGIO ((+Multis))
+-
+Existem várias maneiras de acumular novas habilidades no Avalon, mas o jeito mais direto é através de **"Multis"**: classes ou raças que podem ser adquiridas em instâncias do RPG ou, às vezes, em lojas de evento. Abaixo, as diferenças vitais no tratamento dessas Multis.
+)
+
+info (
+## Classe ((+Classe))
+Uma classe do RPG, adquirida por meio de certos requisitos do personagem. Apesar de não possuir requisitos de nível, muitos personagens só conseguem a primeira classe no **LVL 5**, embora esse processo possa ser adiantado.
+)
+
+|
+
+info (
+## Classe de Prestígio ((+Classe de Prestígio))
+Em tese e mecânica segue o mesmo padrão de uma classe, mas costuma ter efeitos mais fortes e únicos por conta da sua raridade.
+
+Toda classe de prestígio possui um **LVL inicial mínimo**. Esse LVL representa a dificuldade mínima da missão que você enfrentará para tentar obter a classe e também é o LVL mínimo que um personagem precisa ter para começar sua aventura com ela.
+
+Ao contrário das classes normais, as classes de prestígio são atreladas ao **player**: podem ser usadas por qualquer personagem feito por ele desde o começo da aventura, desde que o personagem comece com pelo menos o nível mínimo especificado. Personagens que compraram a classe em uma loja de evento não precisam obedecer a esse limitador.
+)
+
+=
+
+info (
+## Multiraça ((+Multiraça))
+Obter uma raça existente em adição à sua raça inicial. O bônus racial das raças **NÃO se soma**: os bônus de atributo da raça **DOMINANTE** sobrepõem os das **RECESSIVAS**.
+
+Certas raças podem ter prioridade sobre outras. Cheque a dominância com os ADMs antes de decidir ir atrás de uma multiraça.
+)
+
+|
+
+info (
+## Raça de Prestígio ((+Raça de Prestígio))
+Segue a mesma regra das classes de prestígio, com a adição de que, ao contrário das multiraças, os bônus obtidos de uma Raça de Prestígio **se acumulam** com os da sua raça original.
+)
+
+=
+
+note (
+## Observações ((+Observações))
+* Você tem **um slot de Raça de Prestígio a cada 10 NÍVEIS**.
+* Você não tem limite de quantas classes pode obter normalmente, mas o aprendizado de uma nova classe sempre envolve uma dificuldade elevada ou eventos limitados.
+)

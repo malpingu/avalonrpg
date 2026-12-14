@@ -1,0 +1,48 @@
+title (
+    AVALON - SISTEMA
+)
+head (
+## INVOCAÇÕES, CAPTURAS E PARAFERNALHAS ((+Invocações, Capturas e Parafernalhas))
+-
+"Invocar: Chamar em seu auxílio com uma prece, uma súplica." *— Dicio, Nário*
+)
+
+note (
+## Invocação, Pet ou Revivido? ((+Qual a diferença))
+* **Invocação:** um ser ligado por um contrato, com regras próprias.
+* **Pet:** um ser domesticado, fiel ao seu dono e não senciente. Evolui juntamente ao seu dono.
+* **Revivido** (veja [Necromancia](necromancia.html)): qualquer ser criado a partir da morte de outro ser por meio de uma habilidade, mantendo as habilidades que possuía anteriormente. Incapaz de evoluir.
+)
+
+Invocações são contratos firmados entre o invocador e a criatura subjugada de sua escolha: ao apresentar superioridade física, moral ou material, uma entidade pode se colocar à disposição do jogador, emprestando seu poder por um momento e recebendo um pequeno pagamento em troca, devido à grande influência da Trindade. Pets são outra coisa: têm página própria, em [Pets](pets.html).
+
+info (
+## Contratos e Tokens ((+Contratos e Tokens))
+Pelo menos 90% das criaturas do RPG podem ser forçadas a adotar um vínculo contratual com o jogador, com um limite máximo de **3 por vez**.
+
+Para trazer uma criatura ao seu comando é necessário cumprir um dos seguintes requisitos:
+
+* Atingir um limiar de HP em que ela esteja entre a vida e a morte (Ego vs Ego);
+* Demonstrar capacidades superiores às da criatura, para convencê-la;
+* Caso a criatura seja um ser consciente, apresentar o lucro monetário prévio.
+
+Atente-se: certos inimigos, assim como a maioria dos NPCs, possuem a tag **[Incapturável]**, devido ao novo sistema.
+)
+
+|
+
+rules (
+## Tokens ((+Tokens))
+Todo contrato com uma criatura tem como regra o presente de **1 habilidade** da entidade, sem nerfs ou alterações, apenas com um custo apresentado como uma nova parte do seu molde: os **Tokens**.
+
+* Todos os personagens possuem **5 tokens** inicialmente, podendo aumentar com habilidades ou itens;
+* Cada habilidade das criaturas possui um custo variável de **1 a 5 tokens**;
+* Tokens podem ser recuperados após cenas de descanso na missão ou após o fim de cada instância narrada;
+* Tokens só são necessários no molde caso o personagem possua uma invocação.
+)
+
+## Poder de Invocação ((+Poder de Invocação))
+
+Todos os personagens do RPG possuem um valor base de poder chamado **"Poder de Invocação™"**, o equivalente aos seus atributos de dano, seja físico ou mágico, usado para impulsionar a habilidade que a criatura emprestou a você.
+
+Esse valor pode ser aumentado por equipamentos e classes que melhorem o dano de invocações, ou pelo modo mais fácil: subindo de nível.

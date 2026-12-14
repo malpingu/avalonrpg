@@ -1,0 +1,29 @@
+title (
+    AVALON - SISTEMA
+)
+head (
+## XP E NÍVEIS ((+XP))
+-
+Quanto de experiência cada nível exige, e o que se ganha ao subir.
+)
+
+##### Tabela 1-1: XP por nível ((+Tabela de XP))
+Nível | XP necessário | XP acumulado
+--- | :---: | :---:
+1 | 0 | 0
+2 | 100 | 100
+3 | 400 | 500
+4 | 900 | 1.400
+5 | 1.600 | 3.000
+6 | 2.500 | 5.500
+7 | 3.600 | 9.100
+8 | 4.900 | 14.000
+9 | 6.400 | 20.400
+10 | 8.100 | 28.500
+
+info (
+## O que se ganha ao subir ((+Ganhos))
+* Ao subir de LVL, a vida que você ganha é **metade do HP base da sua raça**, e depois você soma a ela o que a [Constituição](atributos.html) fornece;
+* Até o **LVL 10**, você ganha **10 pontos de atributo por LVL**;
+* No **LVL 5**, e a cada 5 LVLs depois disso, você ganha um **AUMENTO DE HABILIDADE**, para melhorar uma habilidade sua de nível ou criar uma nova, e uma **HABILIDADE DE CLASSE** referente ao caminho que seu personagem vai tomar.
+)

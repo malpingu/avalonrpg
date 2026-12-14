@@ -1,0 +1,104 @@
+title (
+    AVALON - SISTEMA
+)
+head (
+## PETS, BICHINHOS OU TALVEZ UM HOBBY ESQUISITO ((+Pets))
+-
+"Não chame seus parceiros assim, é estranho." *— Angra*
+)
+
+note (
+## Invocação, Pet ou Revivido? ((+Qual a diferença))
+* **Invocação** (veja [Invocações](invocacoes.html)): um ser ligado por um contrato, com regras próprias.
+* **Pet:** um ser domesticado, fiel ao seu dono e não senciente. Evolui juntamente ao seu dono.
+* **Revivido** (veja [Necromancia](necromancia.html)): qualquer ser criado a partir da morte de outro ser por meio de uma habilidade, mantendo as habilidades que possuía anteriormente. Incapaz de evoluir.
+)
+
+Pets no Avalon são seres natural ou magicamente domesticados para servidão. Muitas vezes são inferiores em força às suas versões selvagens, mas se sobressaem pela inteligência, pela facilidade em seguir ordens e pela capacidade de evoluir junto ao seu dono.
+
+Todo pet possui um LVL e a capacidade de ganhar Experiência, geralmente acompanhando os mesmos números de seus donos. As características básicas de um pet são:
+
+info (
+## Características de um pet ((++Características))
+* Um pet possui 50% dos atributos base de um player do mesmo LVL, com a mesma progressão de XP necessária;
+* Um pet inicia com 2 ações, em vez de 3 como um player;
+* Um pet possui 2 HABILIDADES iniciais, em vez de 3 como um player, sendo obrigatoriamente uma passiva e uma ativa. Elas seguem a mesma progressão de LVL dos players: um pet de LVL elevado tem espaço para aprender novas habilidades ou melhorar uma existente a cada 5 LVLs, como um player;
+* Todo pet possui o que chamamos de **INSTINTO**, um padrão de comportamento frente a certas situações, presente na ficha de todo pet;
+* Um pet pode seguir ordens com 1 ação ou reação de seu dono; do contrário, agirá de acordo com seu **INSTINTO**;
+* Um pet só tem um dono ao qual é fiel por vez, reconsiderando sua lealdade apenas quando seu dono vai de encontro ao que dita seu **INSTINTO**.
+)
+
+|
+
+rules (
+## Antes de ter um pet ((++Antes de ter um pet))
+* Criaturas selvagens que são domesticadas e condicionadas à servidão seguem as regras padrões de criação de um pet;
+* Um player só é capaz de dar ordens a pets de seu LVL ou inferior. Pets de LVL superior têm 50% de chance de desobedecer completamente ou agir por **INSTINTO**, mas nunca obedecerão alguém de LVL inferior;
+* Um player inicialmente pode levar e comandar apenas um pet em suas missões, com esse número subindo em 1 a cada 25 pontos investidos em Ego. Essa foi uma regra ditada pela deusa Angra ao universo para evitar maus-tratos contra animais;
+* Caso um player possua mais de um pet, sua ação ou reação de comando se aplica a todos eles;
+* Por padrão, apenas seres sem senciência e pensamento lógico podem ser domesticados como pets, embora um ser consciente possa ser condicionado a esse estado através de... melhor não entrarmos nisso!
+)
+
+=
+
+##### Raridades de pets ((+Raridades))
+Pets também possuem diferentes "raridades". Diferente de itens, essas raridades não estão necessariamente ligadas ao LVL, mas determinam alguns aspectos básicos:
+
+Raridade | HP base | Mana e Estamina base | Habilidades iniciais | Escala
+--- | :---: | :---: | :---: | :---:
+Comuns | 25 | 50 | 2 | —
+Incomuns | 50 | 75 | 3 | —
+Raros | 75 | 100 | 4 | —
+Épicos | 100 | 125 | 5 | 15 em HP/Mana/Estamina
+Lendários | 150 | 150 | 6 | 20 em HP/Mana/Estamina
+
+## Ficha exemplo: o melhor amigo do homem ((+Ficha exemplo))
+
+item (
+# Cachorro Vira-Lata
+## PET COMUM
+-
+;pet,comum,animal
+**HP** 25
+**Mana** 50
+**Estamina** 50
+**Espécie** Cachorro
+**Level** 1
+-
+Um cão comum de uma raça não definida, grande demais para ser de uma madame, pequeno demais para ser um caçador.
+
+**Atributos** (total: 15)
+
+* **Força:** 1
+* **Destreza:** 5
+* **Magia:** 1
+* **Constituição:** 2
+* **Ego:** 5
+* **Sorte:** 1
+
+-
+
+**Instinto**
+
+* **Se meu dono está sendo atacado, eu:** vou *MORDER* quem tá atacando ele!
+* **Se eu estou sendo atacado, eu:** vou fugir.
+* **Se meu dono está fugindo, eu:** fujo junto.
+* **Se meu dono cai inconsciente, eu:** vou arrastá-lo para um lugar seguro.
+* **Se eu não vejo meu dono, eu:** procuro por ele.
+* **Se perco metade do meu HP, eu:** vou fugir.
+* **Eu abandonaria meu dono só se:** ele me largasse sozinho.
+
+-
+
+**Morder** (HABILIDADE 1)
+
+**Alcance** Corpo-a-Corpo
+
+**Custo** 1 Ação, 15 Estamina
+
+Morde um ser, causando 50 de PODER como dano físico.
+
+**Faro Apurado** (HABILIDADE 1)
+
+Um Vira-Lata pode rastrear com precisão seres em até 1 km com seu faro, desde que conheça o cheiro daquilo que está rastreando.
+)

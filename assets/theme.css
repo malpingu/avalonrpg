@@ -618,3 +618,41 @@ html[data-ui=retro] body[data-bg] main{background:color-mix(in srgb,var(--bg) 80
 html[data-ui=grimorio] body[data-bg] main{background:color-mix(in srgb,var(--bg) 84%,transparent);backdrop-filter:none}
 html[data-ui=grimorio][data-theme=dark] body[data-bg] main{background:color-mix(in srgb,var(--bg) 82%,transparent)}
 html[data-ui=retro] h1,html[data-ui=retro] .hero .hname,html[data-ui=grimorio] .crumbs{text-shadow:none}
+
+/* ---- Criar ficha ---- */
+.fx{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:22px;align-items:start}
+.fx h2{font:400 24px var(--fh);margin:0 0 12px;color:var(--ink)}
+.fx h3{font:400 19px var(--fh);margin:22px 0 4px;color:var(--ink)}
+.fx .bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:0 0 14px}
+.fx .btn{cursor:pointer;font-size:16px;padding:9px 22px}
+.fx .btn.sec{background:var(--panel2);color:var(--ink)}
+.fx .st{color:var(--muted);font:500 14px var(--fb);margin:6px 0}
+.fx .st.alerta{color:var(--bad);font-weight:700}
+.fx pre{margin:0;white-space:pre-wrap;word-break:break-word;font:500 14px/1.6 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:var(--ink);background:var(--panel2);padding:14px 16px;max-height:620px;overflow:auto;border:1px solid rgba(var(--g1),.5)}
+.fx summary{cursor:pointer;font:700 16px var(--fb);color:var(--ink);padding:6px 0}
+.fx label{display:block;font:600 14px var(--fb);margin:12px 0 4px;color:var(--ink)}
+.fx input,.fx select,.fx textarea{width:100%;box-sizing:border-box;font:500 15px var(--fb);color:var(--ink);background:var(--panel);border:2px solid var(--gold);padding:7px 10px;border-radius:0}
+.fx textarea{resize:vertical}
+.fx-attr{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 14px}
+.fxdl{margin:0;display:grid;gap:12px}
+.fxd{display:grid;grid-template-columns:150px minmax(0,1fr);gap:4px 18px;align-items:baseline}
+.fxd dt{font:400 19px var(--fh);color:var(--ink)}.fxd dd{margin:0;color:var(--ink);line-height:1.5}
+.fxd dd a{margin-left:6px;font-weight:600;white-space:nowrap}
+.fxog{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:18px}
+.fxo{background:var(--panel);border:2px solid var(--gold);padding:14px 18px}
+.fxo h3{margin:0 0 6px;font:400 21px var(--fh)}.fxo ul{margin:0;padding-left:20px;line-height:1.7}
+@media(max-width:900px){.fx{grid-template-columns:minmax(0,1fr)}.fxd{grid-template-columns:minmax(0,1fr)}}
+@media(min-width:901px){.fx .fxm{position:sticky;top:14px}.fx .fxm pre{max-height:calc(100vh - 190px)}}
+html[data-ui=retro]:not([data-theme=dark]) .lead2{color:#fff}
+.catn{font:400 26px var(--fh);margin:34px 0 12px;color:var(--ink)}.catn a{color:inherit;text-decoration:none}.catn small{font:600 14px var(--fb);color:var(--muted);margin-left:8px}
+html[data-ui=retro][data-theme=light] .md th{color:#fff}
+.fxm2 h2{font:400 24px var(--fh);margin:0 0 12px;color:var(--ink)}.fxm2 .bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:0 0 14px}.fxm2 .btn{cursor:pointer;font-size:16px;padding:9px 22px}.fxm2 .st{color:var(--muted);font:500 14px var(--fb)}
+.fxm2 pre{margin:0;white-space:pre-wrap;word-break:break-word;font:500 14px/1.6 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;color:var(--ink);background:var(--panel2);padding:14px 16px;max-height:520px;overflow:auto;border:1px solid rgba(var(--g1),.5)}
+html[data-ui=retro][data-theme=light] .toc summary,html[data-ui=retro][data-theme=light] .toc summary em{color:#fff}
+/* legibilidade: textos sobre fundos escuros ou sobre a cena */
+html[data-ui=retro][data-theme=light] .unit .art .ltr{color:#fff;border-color:#fff;background:rgba(0,0,40,.35)}
+html[data-ui=retro][data-theme=light] .crumbs,html[data-ui=retro][data-theme=light] .crumbs a,html[data-ui=retro][data-theme=light] .catn a,html[data-ui=retro][data-theme=light] .catn small,html[data-ui=retro][data-theme=light] .gbusca label{color:#fff;text-shadow:0 1px 2px rgba(0,0,40,.9)}
+html[data-ui=retro][data-theme=light] .crumbs a{border-bottom-color:#fff}
+html[data-ui=retro][data-theme=light] .catn a{-webkit-text-stroke:0}
+html[data-ui=grimorio][data-theme=light] .unit .art .ltr{color:#f3e2b0;border-color:#f3e2b0;background:rgba(20,8,30,.35)}
+html[data-ui=grimorio][data-theme=light] .md th,html[data-ui=grimorio][data-theme=light] .toc summary,html[data-ui=grimorio][data-theme=light] .toc summary em{color:#f3e2b0}
