@@ -6,7 +6,7 @@ head (
 ###+10% CON e MAG
 #-10% EGO
 
-"Androides senscientes criados a partir de seres orgânicos, Cog Head é o nome pejorativo dado a estes experimentos da Corporação Alpha, produzidos na intenção de serem heróis para o marketing deste novo mundo, os Cog acabaram virando mão de obra barata. "
+"Androides sencientes criados a partir de seres orgânicos, Cog Head é o nome pejorativo dado a estes experimentos da Corporação Alpha, produzidos na intenção de serem heróis para o marketing deste novo mundo, os Cog acabaram virando mão de obra barata. "
 
 |
 ![Noble](https://media.tenor.com/t1n1t6CNI2IAAAAi/mega-man-x-mega-man-x-ultimate-armour.gif)
@@ -14,7 +14,7 @@ head (
 INFO (
 #Positivos
 * Cogs possuem um núcleo de conversão elemental embutido, na maioria das vezes especializado em conversão elétrica, mas você pode selecionar qualquer elemento. Você recebe **amplificação de +10%** nesse elemento e quando receber dano do mesmo, converta esse dano em MANA até o total da sua mana máxima, o excedente se torna um escudo de HP que dura até o final do turno.
-* Cogs possuem uma armadura natural, não necessitando de itens de armadura para se aproveitar da pericia [ARMADURA], bem como outros efeitos similares.
+* Cogs possuem uma armadura natural, não necessitando de itens de armadura para se aproveitar da perícia [ARMADURA], bem como outros efeitos similares.
 
 )
 INFO (

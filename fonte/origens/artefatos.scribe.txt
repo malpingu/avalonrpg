@@ -25,7 +25,7 @@ As habilidades de um personagem com esta origem de poder vem diretamente do seu 
 Todo artefato possui sua própria linha de pensamento e maneirismos de RP, seu artefato inicial pode ter seus ideais e controle narrativo determinados pelo próprio jogador, mas novos artefatos adquiridos terão suas personalidades e RP executados pelos narradores que o disponibilizaram, podendo até mesmo discordar de você se acharem necessário.
 Apenas um artefato pode ser sintonizado por vez, alternar a sintonização de um artefato em meio ao combate custa uma ação [a] e corta seu acesso as habilidades do artefato anteriormente sintonizado, adquirindo as do seu artefato atual.
 # Ele anda? Sim!
-Um artefato tem dano/defesa equivalente a sua forma de item, bem como possui o **dobro das capacidades fisicas de seu mestre** sintonizado, como por exemplo sua força de levantamento, deslocamento e etc. O que difere um artefato de um ser comum é o fato de serem completamente imortais, possuindo uma "barra de quebra" (uma espécie de HP), a quantidade desta barra é equivalente a duas vezes o HP de seu mestre sintonizado, quando a barra de quebra de um artefato cai a 0, o artefato fica incapacitado por 1 turno, retornando um turno depois com 90% de sua barra de quebra recuperada, diminuindo para 70% na sua segunda queda, e depois 50% na sua terceira, um artefato que caia uma quarta vez fica inutilizado até o fim do combate. Se o mestre sintonizado de um artefato for morto, ele retorna para sua forma de item até ser empunhado por outra pessoa para retornar a sua forma humanoide/bestial.
+Um artefato tem dano/defesa equivalente a sua forma de item, bem como possui o **dobro das capacidades físicas de seu mestre** sintonizado, como por exemplo sua força de levantamento, deslocamento e etc. O que difere um artefato de um ser comum é o fato de serem completamente imortais, possuindo uma "barra de quebra" (uma espécie de HP), a quantidade desta barra é equivalente a duas vezes o HP de seu mestre sintonizado, quando a barra de quebra de um artefato cai a 0, o artefato fica incapacitado por 1 turno, retornando um turno depois com 90% de sua barra de quebra recuperada, diminuindo para 70% na sua segunda queda, e depois 50% na sua terceira, um artefato que caia uma quarta vez fica inutilizado até o fim do combate. Se o mestre sintonizado de um artefato for morto, ele retorna para sua forma de item até ser empunhado por outra pessoa para retornar a sua forma humanoide/bestial.
 Usar a forma humanoide/bestial de um artefato para um ataque básico consome uma ação [A] ou um número de ações determinado pela habilidade do artefato.
 #Humanoide, bestial ou item?
 Todo artefato possui uma forma de item, mesmo que seja humanoide ou bestial, podendo ser alternada livremente se tiver a capacidade. Alguns artefatos humanoides podem até empunhar a si mesmos.
@@ -128,7 +128,7 @@ Um campo translúcido e pesado envolve até **2 aliados escolhidos**, absorvendo
 
 
 item (
-# Efíge da Legião :r:
+# Efígie da Legião :r:
 ## GUERREIRO
 -
 ;SOBRENATURAL,GUERREIRO
@@ -145,7 +145,7 @@ Um brado que ecoa além do físico — o usuário e até **2 aliados** têm toda
 head (
 ## 🔮 CONJURADOR
 -
-"Um artefato focado no uso de magias para os mais diversos fins, seja conjurar espiritos antigos, controlar o campo de batalha ou só fazer um show."
+"Um artefato focado no uso de magias para os mais diversos fins, seja conjurar espíritos antigos, controlar o campo de batalha ou só fazer um show."
 |
 ![Conjurador](https://i.pinimg.com/originals/07/67/6c/07676c012f4a3e185925dfddfcc4d57b.gif)
 )
@@ -303,7 +303,7 @@ note (
 ##SOBRE A TULPA
 )
  Ao contrário de um artefato comum, uma tulpa não possui uma forma de item e nem pode ser usada em sua forma humanoide/bestial como aliado de maneira convencional, se manifestando apenas como uma visão dentro da mente do seu usuário.
- Tulpas se manifestam pelos mais diversos motivos, mas as duas mais comuns vem de mentes perturbadas que lutam contra si mesmas e daqueles carentes de afeto. Alguns dizem que pode se forçar a criação de uma Tulpa, mas eu não recomendaria...
+ Tulpas se manifestam pelos mais diversos motivos, mas as duas mais comuns vêm de mentes perturbadas que lutam contra si mesmas e daqueles carentes de afeto. Alguns dizem que pode se forçar a criação de uma Tulpa, mas eu não recomendaria...
 /
 note (
 # Escolha entre uma das seguintes habilidades:
@@ -313,12 +313,12 @@ item (
 #  VOCÊ deveria se...:a:
 ##Tulpa
 -
-;ARTEFATO,TULPA, prioridade, psiquico
+;ARTEFATO,TULPA, prioridade, psíquico
 -
 **Custo** *UMA AÇÃO [A]*
 **Alcance** DISTÂNCIA EXTREMA
 **Limite** 1 uso por combate
-Sua tulpa foi manifestada a partir de seus pensamentos auto-destrutivos. Um pulso psiquico é emanado a partir do usuário em **[DISTANCIA EXTREMA]**, os afetados devem usar todas as suas ações neste turno para realizar o seu melhor ataque ou habilidade contra si mesmo. Isso obviamente afeta o próprio usuário.
+Sua tulpa foi manifestada a partir de seus pensamentos autodestrutivos. Um pulso psíquico é emanado a partir do usuário em **[DISTANCIA EXTREMA]**, os afetados devem usar todas as suas ações neste turno para realizar o seu melhor ataque ou habilidade contra si mesmo. Isso obviamente afeta o próprio usuário.
 -
 )
 
@@ -334,8 +334,8 @@ item (
 **Requisitos** Você não demonstra afeto por outros seres e não tem NÍVEL DE AFINIDADE +5 com ninguém.
 
 Sua tulpa foi manifestada a partir de seu desejo desesperado por alguém que o amasse nessa sua vida patética.
-A sua Tulpa ganha uma manifestação fisica tangivel, possuindo acesso a mesma raça e habilidades que você, também sendo capaz de equipar itens, efetivamente fornecendo DOIS personagens. Caso você morra sua tulpa também morrerá já que é uma manifestação da sua mente. 
-Entretanto, uma tulpa criada para o afeto apresenta comportamento possessivo, demonstrar o minimo de afetos por outros seres pode resultar em uma confusão generalizada, cabe a você ser capaz de convencer sua tulpa ou sofrer as consequências de suas ações.
+A sua Tulpa ganha uma manifestação física tangível, possuindo acesso a mesma raça e habilidades que você, também sendo capaz de equipar itens, efetivamente fornecendo DOIS personagens. Caso você morra sua tulpa também morrerá já que é uma manifestação da sua mente. 
+Entretanto, uma tulpa criada para o afeto apresenta comportamento possessivo, demonstrar o mínimo de afetos por outros seres pode resultar em uma confusão generalizada, cabe a você ser capaz de convencer sua tulpa ou sofrer as consequências de suas ações.
 * **DISCLAIMER**: Tulpas de Eliseos não acionam ajuda divina duas vezes, é nós
 -
 )
@@ -344,4 +344,4 @@ Entretanto, uma tulpa criada para o afeto apresenta comportamento possessivo, de
 =
 #Patch Notes:
 ##* 24/06/2026:
-* Essa página foi criada e a mecanica dos artefatos foram levemente reworkadas
+* Essa página foi criada e a mecânica dos artefatos foram levemente reworkadas

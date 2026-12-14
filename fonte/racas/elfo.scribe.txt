@@ -40,8 +40,8 @@ info (
 
 #Negativos
 
-* A ligação entre um elfo e sua **MANA** não é apenas intíma, mas também vital. Elfos sofrem o dobro dos efeitos de **[QUEIMAÇÃO ARCANA]**.
-* Para um elfo, seu corpo é extensão da sua mana, corrompe-lo é como machucar um amigo próximo. Elfos sofrem **+50% de dano [BIOLÓGICO]** e possuem desvantagem em testes contra **[VENENO]**, doenças e similares.
+* A ligação entre um elfo e sua **MANA** não é apenas íntima, mas também vital. Elfos sofrem o dobro dos efeitos de **[QUEIMAÇÃO ARCANA]**.
+* Para um elfo, seu corpo é extensão da sua mana, corrompê-lo é como machucar um amigo próximo. Elfos sofrem **+50% de dano [BIOLÓGICO]** e possuem desvantagem em testes contra **[VENENO]**, doenças e similares.
 
 )
 INFO (

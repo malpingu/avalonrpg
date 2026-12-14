@@ -103,7 +103,7 @@ item (
 -
 ;MUNDANO,TRAPACEIRO
 -
-Perícias extremamente específicas que não possua recebem apenas **-2** ao invés da penalidade padrão. Perícias iniciais concedem apenas **+3**.
+Perícias extremamente específicas que não possua recebem apenas **-2** em vez da penalidade padrão. Perícias iniciais concedem apenas **+3**.
 
 Realizar com sucesso uma perícia "falsa" garante **+1 permanente** na mesma, podendo acumular até **+3 pontos** desta forma.
 -
@@ -153,7 +153,7 @@ item (
 -
 ;MUNDANO, FÉ
 -
-Para aqueles que crêem, a **Fé** é sua maior aliada. Na criação de sua ficha você terá direito apenas às **5 perícias iniciais**, dispensando as adicionais de **EGO**.
+Para aqueles que creem, a **Fé** é sua maior aliada. Na criação de sua ficha você terá direito apenas às **5 perícias iniciais**, dispensando as adicionais de **EGO**.
 
 Entretanto, você possuirá uma **Perícia Extra** denominada **Fé**, esta perícia possui apenas **metade do modificador** do seu nível de perícia (**Treinado +1, Expert +2, Mestre +3, Lendário +4**), porém ela pode ser usada para **QUALQUER teste**, por mais sobrenatural que seja, você tem tanta Fé que ao menos um teste é concedido ao usar essa perícia.
 -

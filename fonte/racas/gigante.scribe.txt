@@ -12,7 +12,7 @@ head (
 )
 INFO (
 #Positivos
-* Gigantes ainda possuem uma ligação intima com as raizes do mundo. Eles são incapazes de se perder em uma floresta.
+* Gigantes ainda possuem uma ligação íntima com as raízes do mundo. Eles são incapazes de se perder em uma floresta.
 * Para viverem com mais facilidade entre as outras raças do Nexus, os gigantes desenvolveram uma técnica para suprimir sua altura a meros 1.9m. Porém isso é apenas um disfarce:
 )
 item (
@@ -28,8 +28,8 @@ O Gigante entrou em sua forma verdadeira adquirindo sua **ALTURA** original. Ele
 * Sua **FORÇA DE LEVANTAMENTO** tem **ESCALA 100**. Ou seja, você pode levantar uma quantidade de KG igual a 100x sua FORÇA.
 * Distância Corpo-a-Corpo para você é igual a 2/3 de sua **ALTURA**
 * Você tem **ESCALA 20** em HP e ESTAMINA
-* Todo **dano final** que seja **Fisico e Corpo-a-Corpo** inflingido por você é multiplicado por 1.2x.
-* Quando usar a ação **DEFENDER**, aumente sua CA em +2 ao invés dos +1 padrão.
+* Todo **dano final** que seja **Físico e Corpo-a-Corpo** infligido por você é multiplicado por 1.2x.
+* Quando usar a ação **DEFENDER**, aumente sua CA em +2 em vez dos +1 padrão.
 * Como sabemos que isso ta destinado a acontecer: Sair do seu disfarce para sua forma verdadeira dentro de um lugar apertado tem um dano igual a sua escala de HP, se a estrutura ou criatura que está impedindo seu crescimento sobreviver, VOCÊ também sofre esse dano.
 -
 
@@ -39,7 +39,7 @@ info (
 
 #Negativos
 
-* A natureza metamorfa do disfarce dos gigantes cobra um preço alto em relação a logistica dos equipamentos. Todo **EQUIPAMENTO** forjado no tamanho comum deve conter uma runa especial para conseguir acompanhar seu tamanho, com essa runa custando 25% do preço atual do equipamento para ser anexada a uma peça.
+* A natureza metamorfa do disfarce dos gigantes cobra um preço alto em relação a logística dos equipamentos. Todo **EQUIPAMENTO** forjado no tamanho comum deve conter uma runa especial para conseguir acompanhar seu tamanho, com essa runa custando 25% do preço atual do equipamento para ser anexada a uma peça.
 * Gigantes são seres desajeitados por natureza, em sua forma verdadeira seu deslocamento total é reduzido pela metade, porém nunca será menor que a sua altura.
 
 )

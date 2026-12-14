@@ -2,12 +2,12 @@ title (
     RAÇAS DE AVALON
 )
 head (
-# DEMONIOS - Hp Base ??
-"As castas mais baixas dos invasores dos Nexus, um personagem demoniaco é um agente raso ou um desertor fraco demais para se dar o esforço de se ir atrás."
+# DEMÔNIOS - Hp Base ??
+"As castas mais baixas dos invasores dos Nexus, um personagem demoníaco é um agente raso ou um desertor fraco demais para se dar o esforço de se ir atrás."
 
 )
 INFO (
-#Demônios  tem 3 variações, especifique qual a sua entre:
+#Demônios têm 3 variações, especifique qual a sua entre:
 # * TIEFLING
 # * DIABRETE
 # * SUCCUBI
@@ -17,7 +17,7 @@ INFO (
 head (
 # TIEFLING - Hp Base 80
 ###+5% em três atributos
-"Herdeiro de linhagem demoníaca expulso de sua familia ou talvez uma bucha de canhão para as legiões, como um hibrido é quase impossível que um dia você tenha algum respeito de seus parentes demoníacos."
+"Herdeiro de linhagem demoníaca expulso de sua família ou talvez uma bucha de canhão para as legiões, como um híbrido é quase impossível que um dia você tenha algum respeito de seus parentes demoníacos."
 
 |
 ![floresta](https://i.pinimg.com/1200x/5d/ab/b4/5dabb40e4f7c611551c62ecf6da2447e.jpg)
@@ -40,7 +40,7 @@ item (
 **Custo** 100 de STAMINA, *UMA AÇÃO [A]*, uma vez por combate
 **Alcance** PESSOAL
 **Duração** 3 turnos
-Seu sangue demoníaco aflore com tudo, o buff em seus três atributos iniciais aumenta para **50%**, você ganha um aumento em todo o seu **dano FINAL de 1,5x**, recuperando metade de todo dano infligido como regeneração. Nesta forma você ganha asas e **[DESLOCAMENTO EXTREMO]** de voô, além disso **aumente o Alcance de todas as suas habilidades em um passo (Padrão>Média>Grande>Extrema)**
+Seu sangue demoníaco aflore com tudo, o buff em seus três atributos iniciais aumenta para **50%**, você ganha um aumento em todo o seu **dano FINAL de 1,5x**, recuperando metade de todo dano infligido como regeneração. Nesta forma você ganha asas e **[DESLOCAMENTO EXTREMO]** de voo, além disso **aumente o Alcance de todas as suas habilidades em um passo (Padrão>Média>Grande>Extrema)**
 -
 
 )
@@ -78,14 +78,14 @@ head (
 # Diabrete - Hp Base 50
 ###+10% MAG, +10% DEX, +10% EGO
 #-30% FOR
-"Demonios baixinhos especializados em infiltração e serventia simples, diabretes tem entre 30 e 140cm de altura, por vezes assumindo o disfarce de crianças humanas, fadas ou mesmo gnomos."
+"Demônios baixinhos especializados em infiltração e serventia simples, diabretes têm entre 30 e 140cm de altura, por vezes assumindo o disfarce de crianças humanas, fadas ou mesmo gnomos."
 
 |
 ![Noble](https://i.pinimg.com/1200x/59/06/d7/5906d7b942da774ae5da5319f7f9edb2.jpg)
 )
 INFO (
 #Positivos
-* Nem todo diabrete serve a um Lorde Demônio, aqueles do tipo Homunculo são criados por usuários de magia especializada, portanto é impossível discernir seu verdadeiro mestre e intenções até que você deixe isso óbvio. Se torne **imune a leitura mental, efeitos para controla-lo e sedução que não venham de seu *  MESTRE*.**
+* Nem todo diabrete serve a um Lorde Demônio, aqueles do tipo Homunculo são criados por usuários de magia especializada, portanto é impossível discernir seu verdadeiro mestre e intenções até que você deixe isso óbvio. Se torne **imune a leitura mental, efeitos para controlá-lo e sedução que não venham de seu *  MESTRE*.**
 * Você é fraco e seu mestre reconhece isso, lhe concedendo uma **ORIGEM EXTRA** com mais 3 HABILIDADES (3 de uma origem, 3 de outra). Verifique a compatibilidade de origens com o ADM responsável.
 * Todo diabrete possui a capacidade de mudar a própria aparência a bel prazer desde que respeite o seu próprio tamanho, também possuindo um *PAR DE ASAS* ao qual pode usar para voar com [DESLOCAMENTO PADRÃO]
 
@@ -130,7 +130,7 @@ head (
 )
 info (
 #Positivos
-* Mesmo que seus traços fisicos não gerem atração, seu charme sobrenatural cuida disso para você. Todos os seres potencialmente podem ser atraídos por uma succubi, e toda vez que tentarem te atacar ou afetar com um efeito nocivo para as succubi, role 1d20 sem modificadores, se o resultado for 5 ou inferior, negue este efeito ou ataque.
+* Mesmo que seus traços físicos não gerem atração, seu charme sobrenatural cuida disso para você. Todos os seres potencialmente podem ser atraídos por uma succubi, e toda vez que tentarem te atacar ou afetar com um efeito nocivo para as succubi, role 1d20 sem modificadores, se o resultado for 5 ou inferior, negue este efeito ou ataque.
 * SuccubI podem se alimentar da energia vital de um alvo, usando seu traço de nascimento:
 )
 item (

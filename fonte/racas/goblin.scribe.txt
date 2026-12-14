@@ -25,7 +25,7 @@ INFO (
 info (
 
 #Negativos
-•	Goblins estão infectados com Gripe Goblin, uma doença que se alastra no contato direto com fluidos e partículas de um goblin, apesar de ser uma doença de grau menor facilmente tratada com antídotos comuns (ou amputação), se uma vítima de Gripe Goblin não for tratada em até 24 horas ela se tornará um goblin. Goblins são proibidos de entrar em centros urbanos comuns, sendo obrigados a se isolar entre seres que não podem ser infectados, como autômatos e mortos-vivos. Todos os personagens e npcs tem conhecimento comum sobre a gripe goblin, sendo assim um contratante comum pode simplesmente negar sua presença em uma missão se desejar.
+•	Goblins estão infectados com Gripe Goblin, uma doença que se alastra no contato direto com fluidos e partículas de um goblin, apesar de ser uma doença de grau menor facilmente tratada com antídotos comuns (ou amputação), se uma vítima de Gripe Goblin não for tratada em até 24 horas ela se tornará um goblin. Goblins são proibidos de entrar em centros urbanos comuns, sendo obrigados a se isolar entre seres que não podem ser infectados, como autômatos e mortos-vivos. Todos os personagens e npcs têm conhecimento comum sobre a gripe goblin, sendo assim um contratante comum pode simplesmente negar sua presença em uma missão se desejar.
 •	Apesar de sua natureza estranha e persistente, goblins são MUITO frágeis a elementos, **sofrendo 10% a mais de dano** de todas as fontes elementais. 
 
 )

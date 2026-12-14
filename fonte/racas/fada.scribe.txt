@@ -7,7 +7,7 @@ head (
 
 )
 INFO (
-#Fadas tem 3 variações, especifique qual a sua entre:
+#Fadas têm 3 variações, especifique qual a sua entre:
 # * PIXIE
 # * NINFA
 # * WIP
@@ -51,15 +51,15 @@ info (
 
 #Negativos
 
-* Para uma pixie, esforço fisico é INFERNAL. Pixies tem **um slot de arma a menos** e seus corpos franzinos sofrem **+15% de dano fisico total**. 
+* Para uma pixie, esforço físico é INFERNAL. Pixies têm **um slot de arma a menos** e seus corpos franzinos sofrem **+15% de dano físico total**. 
 * Fadas de um modo geral possuem aversão ao metal processado. Fadas recebem **[QUEIMADURA]** por tempo indeterminado enquanto estão em contato com metais processados, sendo necessária **UMA AÇÃO** para cessar seus efeitos ao terminar o contato.
-* Pixies são MUITO leves, recebendo desvantagem em qualquer teste que envolva mover uma pixie do lugar com um efeito fisico, percorrendo o triplo da distância quando isso ocorre... Talvez isso explique a alta mortalidade.
+* Pixies são MUITO leves, recebendo desvantagem em qualquer teste que envolva mover uma pixie do lugar com um efeito físico, percorrendo o triplo da distância quando isso ocorre... Talvez isso explique a alta mortalidade.
 
 )
 INFO (
 #NEUTROS
 
-* Pixies tem deslocamento **[MÉDIO]** de voo determinado pela sua **MAGIA** (Mag*3), porém só podem voar livremente até atingirem 50% de sua mana, sendo necessário gastar **10 de mana** para se manter no ar após isso.
+* Pixies têm deslocamento **[MÉDIO]** de voo determinado pela sua **MAGIA** (Mag*3), porém só podem voar livremente até atingirem 50% de sua mana, sendo necessário gastar **10 de mana** para se manter no ar após isso.
 * Ao custo de **UMA AÇÃO[A] e 25 de mana**, uma pixie pode balançar suas asas para espalhar um pó chamado de Pirlinpimpim em cima de alguém, permitindo que essa criatura voe com o mesmo deslocamento da Pixie por 3 turnos, mas a criatura recebe a condição de **[ALVO]** enquanto o efeito durar.... BRILHA DEMAIS!
 
 )
@@ -89,7 +89,7 @@ INFO (
 #Positivos
 * Toda Ninfa pertence a uma comunidade abençoada por um deus ou espíritos natural, receba um **PET** ou **INVOCAÇÃO** de raridade **[INCOMUM]** daquele que abençoa sua comunidade;
 * Quando estiver em sua região de origem, ignore custos por serviços mundanos como hospedagem, transporte ou comida, você é da casa mesmo!;
-* Como guardiãs serenas, Ninfas tem acesso a seguinte habilidade para imobilizar invasores:
+* Como guardiãs serenas, Ninfas têm acesso a seguinte habilidade para imobilizar invasores:
 
 )
 item (
@@ -117,7 +117,7 @@ info (
 INFO (
 #NEUTROS
 
-* Ninfas podem usar suas asas pra voar pelo campo de batalha ou em situações livres, porém o peso do pólem afeta seu desempenho, enquanto estiverem voando, o peso que a mesma consegue carregar é cortado pela metade, assim como seu deslocamento enquanto estiver no ar, já que não são especializadas em voos longos
+* Ninfas podem usar suas asas pra voar pelo campo de batalha ou em situações livres, porém o peso do pólen afeta seu desempenho, enquanto estiverem voando, o peso que a mesma consegue carregar é cortado pela metade, assim como seu deslocamento enquanto estiver no ar, já que não são especializadas em voos longos
 
 )
 
@@ -143,7 +143,7 @@ INFO (
 #Positivos
 * Elfos noturnos são ligados a lua, tirando dela sua fonte de poder, durante a noite seus atributos aumentam em 25%
 * Durante as noites de lua, os elfos negros ganham uma camuflagem ótica passiva. 
-* Elfos negros podem pedir benção a lua, recebendo dela as direções a seguir, alvos a abater e etc 
+* Elfos negros podem pedir bênção a lua, recebendo dela as direções a seguir, alvos a abater e etc 
  
 
 )
@@ -154,7 +154,7 @@ info (
 #Negativos
 
 * Por serem seres noturnos, durante o dia perdem 20% dos seus atributos 
-* Elfos noturnos tem inaptidão a magia arcana.
+* Elfos noturnos têm inaptidão a magia arcana.
 
 )
 INFO (

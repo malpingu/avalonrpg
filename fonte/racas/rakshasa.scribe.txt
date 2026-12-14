@@ -9,7 +9,7 @@ head (
 
 -
 Sangue amaldiçoado por uma Deusa Ancestral, Rakshasas são uma linhagem que manifestam seus poderes através do uso da energia primordial da Mãe.
-Nem todo Rakshasa usa seus dons para fins egoistas, mas duvido explicar isso para os outros.
+Nem todo Rakshasa usa seus dons para fins egoístas, mas duvido explicar isso para os outros.
 
 |
 ![floresta](https://i.pinimg.com/736x/6b/2b/4f/6b2b4f2ac382fee5e954879f015ddc31.jpg)
@@ -29,7 +29,7 @@ item (
 **Requisitos** Rakshasa
 **Custo** *UMA AÇÃO LIVRE [f]*, 15 de Mana
 **Alcance** PESSOAL
-O Rakshasa assume a forma de um ser a qual esteja vendo, copiando o aumento de seus atributos de raça, forma fisica padrão, bem como quaisquer buffs ao qual o ser esteja sobre efeito no momento seguindo as mesmas regras da fonte original do buff. Isto não altera seus atributos base mas para todos os efeitos a sua raça se torna a mesma do alvo.
+O Rakshasa assume a forma de um ser a qual esteja vendo, copiando o aumento de seus atributos de raça, forma física padrão, bem como quaisquer buffs ao qual o ser esteja sobre efeito no momento seguindo as mesmas regras da fonte original do buff. Isto não altera seus atributos base mas para todos os efeitos a sua raça se torna a mesma do alvo.
 Rakshasas só podem assumir uma forma por vez, mas ela não possui limite de duração, em contrapartida, um rakshasa já sabe algumas formas por padrão caso não se interesse em assumir a de um inimigo, considere todas as formas abaixo um estágio humanoide-animal e não o animal por completo:
 * **Tigre** +10 Dex e For/ -10% Ego e Mag
 * **Cachorro** +10% Dex e Ego/ -10% For e Sor
@@ -93,7 +93,7 @@ item (
 **Custo** 15 de MANA, *UMA AÇÃO [A]*
 **Alcance** Pessoal
 **Duração** 3 turnos
-Qinggong não é uma técnica exclusiva dos Rakshasa, mas é repassada entre suas gerações, consistindo na capacidade de tornar seu corpo mais leve sem prejudicar sua potência. Quando Qinggong está ativo, você adquire **[DESLOCAMENTO EXTREMO]** que pode usar para se mover livremente desde que possua o minímo de base (Pode caminhar em cima da água mas não pode voar livremente sem pegar impulso). Aumente o alcance de suas habilidades não marciais em um passo quando Qinggong está ativo (Padrão>Média>Grande>Extrema)
+Qinggong não é uma técnica exclusiva dos Rakshasa, mas é repassada entre suas gerações, consistindo na capacidade de tornar seu corpo mais leve sem prejudicar sua potência. Quando Qinggong está ativo, você adquire **[DESLOCAMENTO EXTREMO]** que pode usar para se mover livremente desde que possua o mínimo de base (Pode caminhar em cima da água mas não pode voar livremente sem pegar impulso). Aumente o alcance de suas habilidades não marciais em um passo quando Qinggong está ativo (Padrão>Média>Grande>Extrema)
 )
 /
 item (
@@ -105,5 +105,5 @@ item (
 **Requisitos** METAMORFOSE RAKSHASA ativa por pelo menos um turno na forma alvo.
 **Custo** 35 de mana, *UMA AÇÃO [A]*
 Absorva o conhecimento da sua forma atual e adicione ela ao seu repertório de maneira permanente assim como suas formas animais, também absorva UMA HABILIDADE ALEATÓRIA do alvo desde que essa habilidade não dependa de fatores externos (Artefatos, tecnologia, contratos etc), essa habilidade só pode ser usada nesta forma.
-Quando consumir uma essência, você pode especifica-la como sua nova forma favorita.
+Quando consumir uma essência, você pode especificá-la como sua nova forma favorita.
 )

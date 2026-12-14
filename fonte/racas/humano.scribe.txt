@@ -7,11 +7,11 @@ title (
 )
 head (
 # Humanos
-"Preciso dizer mais? seres que não são de origem mágica, entrando no topo da cadeia alimentar pela sua experimentação e grande intelecto, além do fator óbvio, a sua grandiosa população, onde a cada geração se fortalecem mais com os erros de seus anteriores."
+"Preciso dizer mais? Seres que não são de origem mágica, entrando no topo da cadeia alimentar pela sua experimentação e grande intelecto, além do fator óbvio, a sua grandiosa população, onde a cada geração se fortalecem mais com os erros de seus anteriores."
 
 )
 INFO (
-#Humanos tem 4 variações, especifique qual a sua entre:
+#Humanos têm 4 variações, especifique qual a sua entre:
 # * Humano: Adaptável
 # * Humano Variante: Médio
 # * Humano Variante: Elíseo 
@@ -57,10 +57,10 @@ Progressão de Doenças
 INFO (
 #NEUTROS
 ##Mente fraca, mas determinada.
-- Humanos tem a mente fraca e forte demais ao mesmo tempo, dependendo principalmente de seu humor, por isso, são vulneráveis a golpes mentais ao mesmo tempo que conseguem sair de manipulações mentais a partir de determinação pura.
+- Humanos têm a mente fraca e forte demais ao mesmo tempo, dependendo principalmente de seu humor, por isso, são vulneráveis a golpes mentais ao mesmo tempo que conseguem sair de manipulações mentais a partir de determinação pura.
 Qualquer técnica que envolva um ataque mental tem vantagem em sua rolagem (ou desvantagem para o humano) em sua primeira aplicação, entretanto, em aplicações subsequentes ou caso ele note que sofreu um golpe mental (como ilusões), no poder da força de vontade é capaz de desfazer o efeito dele e ficar imune ao mesmo por um turno, com um tempo de recarga de 2 turnos para poder fazer isso novamente.
 ##Os melhores, ou não, depende.
-- Humanos são uma raça carismática, mas normalmente considerada como inferior por várias das outras por serem seres frágeis e sem muita capacidade inata ao contrário de outros seres que vem ao mundo com grandes poderes, por isso, é odiado por alguns seres ao mesmo tempo que adorado por outros, fazendo com que tenha um desconto de 30% em todas as compras caso a pessoa em que esteja vendendo seja simpatizante da humanidade, caso ache humanos ao menos minimamente inferiores, o custo aumentará em 30%.
+- Humanos são uma raça carismática, mas normalmente considerada como inferior por várias das outras por serem seres frágeis e sem muita capacidade inata ao contrário de outros seres que vêm ao mundo com grandes poderes, por isso, é odiado por alguns seres ao mesmo tempo que adorado por outros, fazendo com que tenha um desconto de 30% em todas as compras caso a pessoa em que esteja vendendo seja simpatizante da humanidade, caso ache humanos ao menos minimamente inferiores, o custo aumentará em 30%.
 
 )
 |
@@ -81,8 +81,8 @@ head (
 )
 INFO (
 #NEUTRO
-Você é bom em algumas coisas, terrivel em nada, mas sem algo que distingua muito em relação as outras raças, quer dizer... tem **DUAS** coisas!
-A população humana atual no Nexus é composta por 45% de **Adaptáveis**, 45% de **Médios** e 10% de **Elíseos** (Dados obtidos pela Alpha Corp.). Ao contrário dos Adaptáveis, que possuem genes recessivos em excesso e dos Elíseos que muitas vezes morrem antes de espalhar sua herança, os Médios tem a combinação genética ideal para miscigenação, permitindo compatibilidade total com qualquer raça que tenha um método biológico de procriação.
+Você é bom em algumas coisas, terrível em nada, mas sem algo que distingua muito em relação as outras raças, quer dizer... tem **DUAS** coisas!
+A população humana atual no Nexus é composta por 45% de **Adaptáveis**, 45% de **Médios** e 10% de **Elíseos** (Dados obtidos pela Alpha Corp.). Ao contrário dos Adaptáveis, que possuem genes recessivos em excesso e dos Elíseos que muitas vezes morrem antes de espalhar sua herança, os Médios têm a combinação genética ideal para miscigenação, permitindo compatibilidade total com qualquer raça que tenha um método biológico de procriação.
 Por conta desta característica única, os Médios podem apresentar as mais diversas formas e aptidões, ignorando requisitos **RACIAIS, DE CLASSE E DE MAGIA** de todos os tipos (A não ser que algo especifico diga o contrário). Adicionalmente um humano médio pode selecionar **QUASE QUALQUER NEUTRO DE OUTRA RAÇA** (Desde que o mesmo não dependa de um positivo ou negativo para existir), possuindo **DOIS DELES**, com isso representando o sangue miscigenado de um humano em um mundo mágico.
 É claro, isso nunca faz eles deixarem de serem o que sempre foram: Humanos!
 
@@ -112,7 +112,7 @@ head (
 )
 INFO (
 #Positivos
-* Elíseos é o termo atribuído aos humanos abençoados pelo divino, seja por linhagem ou benção direta de um poder maior. Na primeira vez que um Elíseo enfrentar de fato a sua morte absoluta, a entidade que o favorece tem o direito de executar uma intervenção direta em favor do Elíseo. 
+* Elíseos é o termo atribuído aos humanos abençoados pelo divino, seja por linhagem ou bênção direta de um poder maior. Na primeira vez que um Elíseo enfrentar de fato a sua morte absoluta, a entidade que o favorece tem o direito de executar uma intervenção direta em favor do Elíseo. 
 Essa intervenção fortalece o vinculo com a entidade, mas também cria um débito entre as partes. Um Elíseo deve realizar um **TRABALHO** escolhido pela entidade para pagar seu débito antes de retornar a QUALQUER outra coisa que estava fazendo, após cumprido, a intervenção se torna disponível novamente, com a dificuldade dos trabalhos aumentando cada vez mais. (A dificuldade do trabalho também é determinada pela complexidade da intervenção)
 * Todo Elíseo possui seu próprio objetivo pessoal, seja ela ligada a sua entidade ou não. Ao criar um Elíseo defina um **DEVER**, em qualquer narração que o seu **DEVER** estiver sendo perseguido **DIRETAMENTE**, aumente seu bônus de atributo racial para 30%. Um **DEVER** não é algo mundano e repetitivo, é sua meta de vida máxima, aquilo que o acorda todo dia.
 
@@ -122,14 +122,14 @@ Essa intervenção fortalece o vinculo com a entidade, mas também cria um débi
 info (
 
 #Negativos
-* Um Elíseo sempre é ligado (mesmo que contra a sua vontade) a um poder maior, sendo incapaz de se aproveitar de bençãos de qualquer outra entidade que não seja aquela que a favorece. (Embora outra entidade possa o adotar.)
+* Um Elíseo sempre é ligado (mesmo que contra a sua vontade) a um poder maior, sendo incapaz de se aproveitar de bênçãos de qualquer outra entidade que não seja aquela que a favorece. (Embora outra entidade possa o adotar.)
 * Um Elíseo deve se manter puro, sendo incapaz de obter qualquer multiraça ou raça de prestígio.
-* Os aliados de um Elíseo devem ser condizentes a indole de sua benção. Se sua entidade não aprovar uma aliança, você terá a chance de se afastar antes das consequências. 
+* Os aliados de um Elíseo devem ser condizentes a índole de sua bênção. Se sua entidade não aprovar uma aliança, você terá a chance de se afastar antes das consequências. 
 
 )
 INFO (
 #NEUTROS
-* Comumemnte chamados de "Heróis" ou "Virtuosos", **Elíseos** possuem tanto qualidades quanto defeitos bem aparentes. Selecione uma **QUALIDADE** e um **DEFEITO** abaixo:
+* Comumente chamados de "Heróis" ou "Virtuosos", **Elíseos** possuem tanto qualidades quanto defeitos bem aparentes. Selecione uma **QUALIDADE** e um **DEFEITO** abaixo:
 ##QUALIDADES:
 * Se torne MESTRE em UMA perícia.
 * Selecione um elemento e obtenha amplificação de 20% com ele. Ou obtenha 5% com todos os elementos.
@@ -176,7 +176,7 @@ item (
 # Furtividade Ura :a:
 ## TÉCNICA 1
 -
-;URA,SOBRENATURAL, BIOLOGICO
+;URA,SOBRENATURAL, BIOLÓGICO
 -
 **Custo**  *UMA AÇÃO [A]*
 **Cooldown** 3 turnos após sair do estado de camuflagem
@@ -201,10 +201,10 @@ item (
 # A Tiny Taste
 ## TÉCNICA
 -
-;URA,BIOLOGICO
+;URA,BIOLÓGICO
 -
 **Tipo** Passiva/Reativa
-Uras possuem naturalmente **100% de chance de serem afetados por venenos** em sua aplicação, com seus efeitos aplicados em **dobro da quantidade padrão** (custando 50% de HP ao invés de 25%, por exemplo).
+Uras possuem naturalmente **100% de chance de serem afetados por venenos** em sua aplicação, com seus efeitos aplicados em **dobro da quantidade padrão** (custando 50% de HP em vez de 25%, por exemplo).
 
 Seus corpos se adaptam completamente após envenenamento caso o Ura sobreviva por toda a sua duração, adquirindo **100% de resistência** para aquele tipo de veneno e sendo capazes de recriar em seus corpos (mãos e saliva) em quantidades menores, o suficiente para aplicar contra alvos. São **2 aplicações por combate** (+1 para cada dois níveis).
 -

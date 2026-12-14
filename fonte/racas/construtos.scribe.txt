@@ -3,11 +3,11 @@ title (
 )
 head (
 # CONSTRUTOS 
-"É dificil dizer se podemos chama-los de Seres, mas aqui estamos não é mesmo?"
+"É difícil dizer se podemos chamá-los de Seres, mas aqui estamos não é mesmo?"
 
 )
 INFO (
-#Construtos tem 2 variações, especifique qual a sua entre:
+#Construtos têm 2 variações, especifique qual a sua entre:
 # * Boneco
 # * Robô
 # 
@@ -24,7 +24,7 @@ head (
 )
 INFO (
 #Positivos
-* Construtos em sua maioria são criados para exercer funções manuais ou que exigem dominío motor. Todo boneco possui **UM ITEM PERMANENTE [CONVENCIONAL]** acoplado ou escondido em si, que não conta para o limite máximo de itens carregados. Escolha entre ARMA, SUB-ARMA, ARMADURA ou ACESSÓRIO. A cada **10 NÍVEIS** um boneco pode acoplar um novo item permanente ao qual tem acesso.
+* Construtos em sua maioria são criados para exercer funções manuais ou que exigem domínio motor. Todo boneco possui **UM ITEM PERMANENTE [CONVENCIONAL]** acoplado ou escondido em si, que não conta para o limite máximo de itens carregados. Escolha entre ARMA, SUB-ARMA, ARMADURA ou ACESSÓRIO. A cada **10 NÍVEIS** um boneco pode acoplar um novo item permanente ao qual tem acesso.
 * Bonecos não possuem **MANA** ou **ESTAMINA** próprias, com esse poder sendo fornecido por seu **NÚCLEO ARCANO**. Some seus valores de Estamina e Mana como uma nova energia denominada **ARCANA**. 
 
 )
@@ -40,7 +40,7 @@ info (
 INFO (
 #NEUTROS
 
-* Bonecos não são criaturas de verdade, não tendo necessidades orgânicas como alimentação, respiração ou mesmo descanso, sendo imunes a efeitos de **[SONO]**, dano **[BIOLÓGICO]** e a condição de [**SANGRAMENTO**]. Por outro lado, o custo mágico para mover um boneco em longas distâncias é insano, mesmo com um núcleo autosustentável, sendo assim, todo gasto de **MANA** e **ESTAMINA** de um boneco é **DOBRADO**
+* Bonecos não são criaturas de verdade, não tendo necessidades orgânicas como alimentação, respiração ou mesmo descanso, sendo imunes a efeitos de **[SONO]**, dano **[BIOLÓGICO]** e a condição de [**SANGRAMENTO**]. Por outro lado, o custo mágico para mover um boneco em longas distâncias é insano, mesmo com um núcleo autossustentável, sendo assim, todo gasto de **MANA** e **ESTAMINA** de um boneco é **DOBRADO**
 * Bonecos não são afetados por magias de ressurreição, porém podem ser reparados por um **TITEREIRO**.
 
 )
@@ -63,13 +63,13 @@ head (
 # ROBÔS - Hp Base 80
 ###+10% em For, +5% em Des
 #-10% em Sor, -5% em EGO
-"Criações metálicas amplamente adotadas como força de trabalho barato, alguns ativistas defendem que a IA usada em Robôs é sensciente demais para trabalho sem recompensa."
+"Criações metálicas amplamente adotadas como força de trabalho barato, alguns ativistas defendem que a IA usada em Robôs é senciente demais para trabalho sem recompensa."
 |
 ![floresta](https://i.pinimg.com/originals/a4/2c/ec/a42cecde339bba353bcffce28d464e90.gif)
 )
 INFO (
 #Positivos
-* Construtos em sua maioria são criados para exercer funções manuais ou que exigem dominío motor. Todo robô possui **UM ITEM PERMANENTE [TECNOLÓGICO]** acoplado ou escondido em si, que não conta para o limite máximo de itens carregados. Escolha entre ARMA, SUB-ARMA, ARMADURA ou ACESSÓRIO. A cada **10 NÍVEIS** um robô pode acoplar um novo item permanente ao qual tem acesso.
+* Construtos em sua maioria são criados para exercer funções manuais ou que exigem domínio motor. Todo robô possui **UM ITEM PERMANENTE [TECNOLÓGICO]** acoplado ou escondido em si, que não conta para o limite máximo de itens carregados. Escolha entre ARMA, SUB-ARMA, ARMADURA ou ACESSÓRIO. A cada **10 NÍVEIS** um robô pode acoplar um novo item permanente ao qual tem acesso.
 * Robôs não possuem **MANA** ou **ESTAMINA** próprias, com esse poder sendo fornecido por seu **NÚCLEO ALPHA**. Some seus valores de Estamina e Mana como uma nova energia denominada **GAMA**. 
 
 )
@@ -85,7 +85,7 @@ info (
 INFO (
 #NEUTROS
 
-* Robôs possuem um corpo artificial, não tendo necessidades orgânicas como alimentação, respiração ou mesmo descanso, sendo imunes a efeitos de **[SONO]**, dano **[BIOLÓGICO]** e a condição de [**SANGRAMENTO**]. Por outro lado, o custo energético para manter um robô funcionando é insano, mesmo com um núcleo autosustentável, sendo assim, todo gasto de **MANA** e **ESTAMINA** de um robô é **DOBRADO**
+* Robôs possuem um corpo artificial, não tendo necessidades orgânicas como alimentação, respiração ou mesmo descanso, sendo imunes a efeitos de **[SONO]**, dano **[BIOLÓGICO]** e a condição de [**SANGRAMENTO**]. Por outro lado, o custo energético para manter um robô funcionando é insano, mesmo com um núcleo autossustentável, sendo assim, todo gasto de **MANA** e **ESTAMINA** de um robô é **DOBRADO**
 * Robôs não são afetados por magias de ressurreição, porém podem ser reparados por um **ENGENHEIRO**.
 
 )

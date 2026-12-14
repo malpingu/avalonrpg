@@ -1,3 +1,132 @@
-(function(){var b=document.getElementById('tema');if(!b)return;var u=b.querySelector('use');var base=u.getAttribute('href').split('#')[0];
+(function(){
+var b=document.getElementById('tema');
+if(b){var u=b.querySelector('use');var base=u.getAttribute('href').split('#')[0];
 function ax(){var d=document.documentElement.dataset.theme==='dark';u.setAttribute('href',base+'#i-'+(d?'sun':'moon'));b.querySelector('span').textContent=d?'Tema claro':'Tema escuro'}
-ax();b.addEventListener('click',function(){var d=document.documentElement.dataset.theme==='dark'?'light':'dark';document.documentElement.dataset.theme=d;try{localStorage.setItem('tema',d)}catch(e){}ax()});})();
+ax();b.addEventListener('click',function(){var d=document.documentElement.dataset.theme==='dark'?'light':'dark';document.documentElement.dataset.theme=d;try{localStorage.setItem('tema',d)}catch(e){}ax()});}
+
+/* explicação ao passar o mouse / focar / tocar nos termos do glossário */
+var tip=document.createElement('div');tip.className='tip';tip.id='tip';tip.setAttribute('role','tooltip');tip.hidden=true;document.body.appendChild(tip);
+var atual=null,timer=null,toque=false;
+var abertoAntes=false;
+document.addEventListener('pointerdown',function(e){toque=(e.pointerType==='touch'||e.pointerType==='pen');var el=e.target.closest&&e.target.closest('.gl');abertoAntes=!!(el&&!tip.hidden&&atual===el)},true);
+function mostrar(el){clearTimeout(timer);atual=el;
+ tip.textContent='';var h=document.createElement('b');h.textContent=el.dataset.t;var p=document.createElement('span');p.textContent=el.dataset.d;
+ var a=document.createElement('a');a.href=el.getAttribute('href');a.textContent='Ver no glossário';tip.appendChild(h);tip.appendChild(p);tip.appendChild(a);
+ tip.hidden=false;el.setAttribute('aria-describedby','tip');
+ var r=el.getBoundingClientRect(),w=tip.offsetWidth,hh=tip.offsetHeight;
+ var x=Math.max(8,Math.min(window.innerWidth-w-8,r.left+r.width/2-w/2));
+ var y=r.bottom+8; if(y+hh>window.innerHeight-8&&r.top-hh-8>8)y=r.top-hh-8;
+ tip.style.left=(x+window.scrollX)+'px';tip.style.top=(y+window.scrollY)+'px';}
+function esconder(){timer=setTimeout(function(){tip.hidden=true;if(atual)atual.removeAttribute('aria-describedby');atual=null},120)}
+document.addEventListener('mouseover',function(e){var el=e.target.closest&&e.target.closest('.gl');if(el)mostrar(el);else if(e.target.closest&&e.target.closest('#tip'))clearTimeout(timer)});
+document.addEventListener('mouseout',function(e){if(toque)return;if(e.target.closest&&(e.target.closest('.gl')||e.target.closest('#tip')))esconder()});
+document.addEventListener('focusin',function(e){var el=e.target.closest&&e.target.closest('.gl');if(el)mostrar(el)});
+document.addEventListener('focusout',function(e){if(toque)return;if(e.target.closest&&e.target.closest('.gl'))esconder()});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'){tip.hidden=true}});
+document.addEventListener('click',function(e){var el=e.target.closest&&e.target.closest('.gl');
+ if(el&&toque&&!abertoAntes){e.preventDefault();mostrar(el);return}
+ if(!el&&!(e.target.closest&&e.target.closest('#tip'))){tip.hidden=true;atual=null}});
+
+/* busca no glossário */
+var q=document.getElementById('gbusca');
+if(q){var cards=[].slice.call(document.querySelectorAll('.gcard')),secs=[].slice.call(document.querySelectorAll('.gsec')),vazio=document.querySelector('.gvazio');
+ function norm(t){return t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'')}
+ q.addEventListener('input',function(){var t=norm(q.value.trim()),n=0;
+  cards.forEach(function(c){var ok=!t||norm(c.dataset.q).indexOf(t)>-1;c.hidden=!ok;if(ok)n++});
+  secs.forEach(function(s){s.hidden=!s.querySelector('.gcard:not([hidden])')});vazio.hidden=n>0});
+ if(location.hash){var alvo=document.getElementById(location.hash.slice(1));if(alvo)alvo.classList.add('alvo')}}
+})();
+
+(function(){
+var rj=document.querySelector('select.rj');if(rj)rj.addEventListener('change',function(){location.href=rj.value});
+var cm=document.getElementById('cmp');if(!cm||!window.AV_RACAS)return;
+var R=window.AV_RACAS,sels=[].slice.call(cm.querySelectorAll('select'));
+function esc(t){return String(t).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function ch(l,t){var o=l.filter(function(c){return c[1]===t});return o.length?o.map(function(c){return '<span class="pl '+t+'">'+esc(c[0])+'</span>'}).join(''):'<span class="nada">Nenhum</span>'}
+function desenha(){var esc_=sels.map(function(s){return R[s.value]}).filter(Boolean),out=document.getElementById('cmpout');
+ if(esc_.length<2){out.innerHTML='<p class="fvazio">Escolha pelo menos duas raças para comparar.</p>';return}
+ var rows=[['Vida base',function(r){return ch(r.chips,'n')}],['Bônus',function(r){return ch(r.chips,'g')}],['Penalidades',function(r){return ch(r.chips,'b')}],
+  ['Habilidade racial',function(r){return r.habs.length?r.habs.map(function(h){return '<a class="hab" href="'+r.href+'#'+h[1]+'" data-hp="'+esc(h[2])+'">'+esc(h[0])+'</a>'}).join(', '):'<span class="nada">Nenhuma registrada</span>'}]];
+ var h='<table class="cmpt"><thead><tr><td></td>'+esc_.map(function(r){return '<th scope="col"><a href="'+r.href+'">'+(r.img?'<img src="'+esc(r.img)+'" alt="" referrerpolicy="no-referrer" onerror="this.remove()">':'')+'<b>'+esc(r.nome)+'</b></a></th>'}).join('')+'</tr></thead><tbody>';
+ rows.forEach(function(x){h+='<tr><th scope="row">'+x[0]+'</th>'+esc_.map(function(r){return '<td>'+x[1](r)+'</td>'}).join('')+'</tr>'});
+ out.innerHTML=h+'</tbody></table>';
+ try{history.replaceState(null,'','?r='+sels.map(function(s){return s.value}).filter(Boolean).join(','))}catch(e){}}
+var q=(location.search.match(/[?&]r=([^&]*)/)||[])[1];if(q){q.split(',').forEach(function(v,i){if(sels[i]&&R[v])sels[i].value=v})}
+sels.forEach(function(s){s.addEventListener('change',desenha)});desenha();
+})();
+
+(function(){
+var t=document.createElement('div');t.id='htip';t.setAttribute('role','tooltip');t.hidden=true;document.body.appendChild(t);var el=null;
+function pos(){var r=el.getBoundingClientRect(),w=t.offsetWidth,h=t.offsetHeight,x=r.left,y=r.bottom+8;
+ if(x+w>innerWidth-12)x=innerWidth-w-12;if(x<8)x=8;if(y+h>innerHeight-8&&r.top-h-8>8)y=r.top-h-8;
+ t.style.left=(x+scrollX)+'px';t.style.top=(y+scrollY)+'px'}
+function abre(e){el=e;t.innerHTML=e.getAttribute('data-hp');t.hidden=false;e.setAttribute('aria-describedby','htip');pos()}
+function fecha(){t.hidden=true;if(el)el.removeAttribute('aria-describedby');el=null}
+document.addEventListener('mouseover',function(e){var a=e.target.closest&&e.target.closest('[data-hp]');if(a&&a!==el)abre(a)});
+document.addEventListener('mouseout',function(e){var a=e.target.closest&&e.target.closest('[data-hp]');if(a&&!(e.relatedTarget&&a.contains(e.relatedTarget)))fecha()});
+document.addEventListener('focusin',function(e){var a=e.target.closest&&e.target.closest('[data-hp]');if(a)abre(a)});
+document.addEventListener('focusout',function(e){if(el&&e.target===el)fecha()});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')fecha()});
+window.addEventListener('scroll',function(){if(el)fecha()},{passive:true});
+})();
+
+/* busca no site: Ctrl+K ou / */
+(function(){
+var idx=window.AV_INDEX||[],base=window.AV_BASE||'';
+var btn=document.getElementById('abrir-busca');
+function norm(t){return t.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'')}
+var ov=document.createElement('div');ov.className='bov';ov.hidden=true;
+ov.innerHTML='<div class="bbox" role="dialog" aria-modal="true" aria-label="Buscar no site"><div class="bin"><svg class="ic"><use href="#i-search"/></svg><input id="bq" type="search" placeholder="Buscar raça, habilidade, regra ou termo" autocomplete="off" aria-controls="blista"><kbd>Esc</kbd></div><ul id="blista" role="listbox"></ul><p class="bdica"></p></div>';
+document.body.appendChild(ov);
+var q=ov.querySelector('#bq'),ul=ov.querySelector('#blista'),dica=ov.querySelector('.bdica'),sel=0,res=[],ant=null;
+function pontua(it,ts){var t=norm(it.t),s=norm(it.s||''),d=norm(it.d||''),p=0;
+ for(var i=0;i<ts.length;i++){var w=ts[i],k=t.indexOf(w);
+  if(k===0)p+=6;else if(k>-1)p+=(t.charAt(k-1)===' '||t.charAt(k-1)==='[')?5:3;
+  else if(s.indexOf(w)>-1)p+=1.5;else if(d.indexOf(w)>-1)p+=1;else return 0}
+ if(it.u.indexOf('#')<0)p+=1;
+ return p}
+function marca(){[].forEach.call(ul.children,function(li,i){var on=i===sel;li.classList.toggle('on',on);li.setAttribute('aria-selected',on)});var c=ul.children[sel];if(c){q.setAttribute('aria-activedescendant',c.id);c.scrollIntoView({block:'nearest'})}else q.removeAttribute('aria-activedescendant')}
+function render(){
+ var v=q.value.trim(),ts=norm(v).split(/\s+/).filter(Boolean);
+ if(!ts.length){res=[];ul.innerHTML='';dica.textContent='Digite parte do nome de uma raça, habilidade, regra ou termo.';return}
+ res=idx.map(function(it){return [pontua(it,ts),it]}).filter(function(x){return x[0]>0}).sort(function(a,b){return b[0]-a[0]}).slice(0,12).map(function(x){return x[1]});
+ sel=0;ul.innerHTML='';
+ res.forEach(function(it,i){var li=document.createElement('li');li.id='b'+i;li.setAttribute('role','option');
+  var a=document.createElement('a');a.href=base+it.u;var b=document.createElement('b');b.textContent=it.t;var sm=document.createElement('small');sm.textContent=it.s+(it.d?' — '+it.d:'');a.appendChild(b);a.appendChild(sm);li.appendChild(a);ul.appendChild(li)});
+ dica.textContent=res.length?'':'Nada encontrado para “'+v+'”.';marca()}
+function abrir(){ant=document.activeElement;ov.hidden=false;document.body.classList.add('bopen');q.value='';render();q.focus()}
+function fechar(){ov.hidden=true;document.body.classList.remove('bopen');if(ant&&ant.focus)ant.focus()}
+if(btn)btn.addEventListener('click',abrir);
+ov.addEventListener('mousedown',function(e){if(e.target===ov)fechar()});
+q.addEventListener('input',render);
+document.addEventListener('keydown',function(e){
+ if((e.ctrlKey||e.metaKey)&&e.key&&e.key.toLowerCase()==='k'){e.preventDefault();ov.hidden?abrir():fechar();return}
+ if(e.key==='/'&&ov.hidden&&!/INPUT|TEXTAREA|SELECT/.test((document.activeElement||{}).tagName||'')){e.preventDefault();abrir();return}
+ if(ov.hidden)return;
+ if(e.key==='Escape'){fechar()}
+ else if(e.key==='ArrowDown'){e.preventDefault();if(res.length){sel=(sel+1)%res.length;marca()}}
+ else if(e.key==='ArrowUp'){e.preventDefault();if(res.length){sel=(sel-1+res.length)%res.length;marca()}}
+ else if(e.key==='Enter'&&res[sel]){e.preventDefault();location.href=base+res[sel].u}
+ else if(e.key==='Tab'){e.preventDefault();q.focus()}});
+})();
+
+/* filtro da lista de raças */
+(function(){
+var L=document.getElementById('rl');if(!L)return;
+var cards=[].slice.call(L.querySelectorAll('.unit')),inp=document.getElementById('rf'),fb=document.getElementById('fb'),fz=document.getElementById('fz'),fn=document.getElementById('fn'),fv=document.getElementById('fv');
+var bons={},semPen=false;
+function norm(t){return t.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'')}
+function aplicar(){var t=norm(inp.value.trim()),n=0;
+ cards.forEach(function(c){var ok=!t||c.dataset.n.indexOf(t)>-1;
+  for(var k in bons){if(bons[k]&&(' '+c.dataset.b+' ').indexOf(' '+k+' ')<0)ok=false}
+  if(semPen&&c.dataset.p!=='0')ok=false;
+  c.hidden=!ok;if(ok)n++});
+ var ativo=!!t||semPen||Object.keys(bons).some(function(k){return bons[k]});
+ fz.hidden=!ativo;fv.hidden=n>0;fn.textContent=ativo?n+' de '+cards.length+' raças':''}
+fb.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;
+ if(b.id==='fz'){inp.value='';bons={};semPen=false;[].forEach.call(fb.querySelectorAll('button[aria-pressed]'),function(x){x.setAttribute('aria-pressed','false')});aplicar();return}
+ var on=b.getAttribute('aria-pressed')!=='true';b.setAttribute('aria-pressed',on);
+ if(b.dataset.b)bons[b.dataset.b]=on;else if(b.dataset.p!==undefined)semPen=on;aplicar()});
+inp.addEventListener('input',aplicar);
+})();
+

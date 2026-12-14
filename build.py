@@ -2,7 +2,7 @@
 """Gera o site de Avalon a partir do texto original do Scribe (pasta fonte/).
 Uso: python3 build.py
 """
-import re, os, html, json, glob
+import re, os, html, json, glob, collections
 import markdown
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
@@ -17,25 +17,26 @@ RACAS = [  # slug, nome exibido
  ('gigante','Gigante'),('anao','Anão'),('construtos','Construtos'),('cog-heads','Cog Heads'),('makaianos','Makaianos'),
  ('metamorfo','Metamorfo'),('goblin','Goblin'),('morto-vivo','Morto-Vivo'),('hexe','Hexe'),('kobold','Kobold'),
  ('anjo','Anjo'),('insetoide','Insetoide'),('lobisomem','Lobisomem'),('rakshasa','Rakshasa'),('demonios','Demônios'),
- ('doggos','Doggos'),('slime','Slime'),('felicatus','Felicatus')]
+ ('doggos','Doggos'),('slime','Slime'),('felicatus','Felicatus'),('duende-polar','Duende Polar')]
 
 LOCAL={}   # id do Scribe -> caminho local
 SECOES=[ # chave, pasta, nome, ícone, descrição, páginas (slug, nome, id do Scribe)
  ('origens','origens','Origens','wand','Artefatos, tecnologia, sobrenatural ou mundano: de onde vem o seu poder.',
   [('artefatos','Artefatos','tJxV5H4S'),('tecnologia','Tecnologia','DTRpcc56'),('sobrenatural','Sobrenatural','dTlfqT3m'),('mundano','Mundano','ZDFCQF09')]),
- ('sistemas','sistemas','Sistemas','swords','Combate, armas, modificadores, condições, missões e afinidade.',
-  [('combate','Combate básico','7MBsYzq2'),('armas','Armas','Fl10zm03'),('modificadores','Modificadores','V8YCm5WJ'),('condicoes','Condições','LRxMvPTq'),('missoes','Missões, narrações e confusões','V3w5BbVO'),('afinidade','Afinidade e interações sociais','BBMXwSD1')]),
- ('mundo','mundo','O mundo','map-2','Regiões de Avalon e o sistema de party.',
-  [('regioes','Regiões','T2B7QvBH'),('party','Party','Q4Lwlv97')]),
+ ('sistemas','sistemas','Sistemas','swords','Combate, dano e elementos, armas, modificadores, condições, missões, afinidade e party.',
+  [('combate','Combate básico','7MBsYzq2'),('dano','Dano e elementos','novo-dano'),('armas','Armas','Fl10zm03'),('modificadores','Modificadores','V8YCm5WJ'),('condicoes','Condições','LRxMvPTq'),('missoes','Missões, narrações e confusões','V3w5BbVO'),('afinidade','Afinidade e interações sociais','BBMXwSD1'),('party','Party','Q4Lwlv97')]),
+ ('mundo','mundo','O mundo','map-2','As regiões do Nexus, uma página para cada região.',
+  [('avalon','Avalon','regiao-avalon'),('antory','Antory','regiao-antory'),('the-great-divide','The Great Divide','regiao-tgd'),('terrarium','Terrarium','regiao-terrarium')]),
 ]
 RACA_IDS=dict(analogo='QRzOWl0z',humano='Ojct87TT',**{'demi-humano':'7Xh5Zhjt'},elfo='cSsHtJfB',fada='5tj7hMzp',gigante='QHORWV2d',anao='H7S78FzH',construtos='DR9ZcPsP',**{'cog-heads':'vqbh5QLM'},makaianos='43jm1oXC',metamorfo='fx4cMotD',goblin='MTjCyj85',**{'morto-vivo':'Rl7x5BjO'},hexe='ZyfoHjxR',kobold='l2yP2xsT',anjo='oqXj2dYp',insetoide='Q5FySVLL',lobisomem='w3ctcHSV',rakshasa='bYwSLmob',demonios='bVcc5lw5',doggos='1xbtY4Tv',slime='61Z46zzm',felicatus='wyLF4mzB')
 for _k,_v in RACA_IDS.items(): LOCAL[_v]='racas/'+_k+'.html'
+LOCAL['T2B7QvBH']='mundo/index.html'
 for _s in SECOES:
     for _sl,_n,_i in _s[5]: LOCAL[_i]=_s[1]+'/'+_sl+'.html'
 
 # ---------- ícones ----------
 ICONS = ['heart','droplet','bolt','sword','shield','book','map-2','wand','circle-plus','circle-minus','circle-dot','sun','moon',
-         'ruler-2','users','compass','check','helmet','bow','swords','arrow-left','arrow-right','hourglass','target','photo','external-link','clock','dice']
+         'ruler-2','users','compass','check','helmet','bow','swords','arrow-left','arrow-right','hourglass','target','photo','external-link','clock','dice','search','x','palette']
 def build_sprite():
     d='/tmp/icons/node_modules/@tabler/icons/icons/outline/'
     s='<svg xmlns="http://www.w3.org/2000/svg">'
@@ -84,20 +85,72 @@ def prep(lines):
         if l.strip() in ('|','-','/','='): continue
         l=re.sub(r'\s*\(\(\+*[^()]*\)\)\s*$','',l)
         l=re.sub(r'(!?\[[^\]]*\])\s+\((https?://)',r'\1(\2',l)
+        l=re.sub(r'(?<![*\\])(?<=\w)\*(?=\w)(?!\*)',r'\\*',l)   # * de multiplicação (MAG*4) não é itálico
         m=re.match(r'^#+\s*\*\s+(.*)$',l)        # "# * item" usado como marcador de lista
         if m: l='* '+m.group(1)
         else: l=re.sub(r'^(#{1,6})(?=[^#\s])',r'\1 ',l)
         res.append(l)
-    return res
+    LI=r'^\s*(?:[*+-]|\d+\.)\s+\S'
+    out=[]
+    for l in res:
+        if re.match(LI,l) and out and out[-1].strip() and not re.match(LI,out[-1]) and not out[-1].startswith('    '): out.append('')
+        out.append(l)
+    return out
+GLOSS={}   # chave -> {nome, cat, defin, plain, id, fonte}
+def chave(t): return re.sub(r'\s+',' ',re.sub(r'[*_]','',t).strip()).upper()
+def plano(t,n=260):
+    t=re.sub(r'[*`_]','',t); t=re.sub(r'\s+',' ',t).strip()
+    return t if len(t)<=n else t[:n].rsplit(' ',1)[0]+'…'
+def carregar_glossario():
+    GLOSS.clear()
+    pat=re.compile(r'^\s*(?:[*-]\s+)?\**\[([^\]\n]{2,40})\]\**\s*(?:\([^)]*\)\s*)?\**\s*[—–]\s*(.+)$')
+    def add(nome,defin,cat,fonte,forcar=False):
+        k=chave(nome)
+        if k in GLOSS and not forcar: return
+        GLOSS[k]=dict(nome=titulo(nome) if nome.isupper() else nome.strip(),cat=cat,defin=defin.strip(),plain=plano(defin),id=slug(nome),fonte=fonte)
+    prio=['sistemas/condicoes','sistemas/combate']
+    arqs=[os.path.join(ROOT,'fonte',p+'.scribe.txt') for p in prio]
+    arqs+=[f for f in sorted(glob.glob(os.path.join(ROOT,'fonte','*','*.scribe.txt'))) if '/_' not in f and f not in arqs]
+    for f in arqs:
+        rel=os.path.relpath(f,os.path.join(ROOT,'fonte')).replace('.scribe.txt','')
+        cat=None
+        for l in open(f,encoding='utf-8').read().split('\n'):
+            m=re.match(r'^#\s*(Condições\s+\w+)\s*$',l)
+            if m: cat=m.group(1); continue
+            m=pat.match(l)
+            if not m: continue
+            nome,defin=m.group(1),m.group(2)
+            if rel=='sistemas/condicoes': c=cat or 'Condições'
+            elif rel=='sistemas/dano': c='Elementos complexos'
+            elif rel=='sistemas/combate': c='Distâncias e alcance'
+            else: c='Específicos de raça'
+            add(nome,defin,c,rel)
+    ex=os.path.join(ROOT,'fonte','glossario.extra.txt'); cat='Outros'
+    if os.path.exists(ex):
+        for l in open(ex,encoding='utf-8').read().split('\n'):
+            if l.strip().startswith('//') or not l.strip(): continue
+            m=re.match(r'^##\s*(.+)$',l)
+            if m: cat=m.group(1).strip(); continue
+            m=re.match(r'^\s*\[([^\]]+)\]\s*[—–-]\s*(\S.*)$',l)
+            if m: add(m.group(1),m.group(2),cat,'extra',True)
+
+def kw_tag(m):
+    t=m.group(1); g=GLOSS.get(chave(t))
+    if not g: return f'<span class="kw">[{t}]</span>'
+    return (f'<a class="kw gl" href="@@BASE@@glossario.html#{g["id"]}" data-t="{html.escape(g["nome"],quote=True)}" '
+            f'data-d="{html.escape(g["plain"],quote=True)}">[{t}]</a>')
+
 def inline_tokens(s):
-    s=re.sub(r'\[(A{1,3})\]',lambda m:'<span class="act" title="ação">'+'◆'*len(m.group(1))+'</span>',s)
-    s=s.replace('[R]','<span class="act" title="reação">↺</span>').replace('[F]','<span class="act" title="ação livre">◇</span>')
-    s=re.sub(r'(?<!!)\[([^\]\n]{2,40})\](?!\()',r'<span class="kw">[\1]</span>',s)
+    s=re.sub(r'\[(a{1,3})\]',lambda m:'<span class="act" title="ação">'+'◆'*len(m.group(1))+'</span>',s,flags=re.I)
+    s=re.sub(r'\[r\]','<span class="act" title="reação">↺</span>',s,flags=re.I)
+    s=re.sub(r'\[f\]','<span class="act" title="ação livre">◇</span>',s,flags=re.I)
+    s=re.sub(r'(?<!!)\[([^\]\n]{2,40})\](?!\()',kw_tag,s)
     s=s.replace(':r:','<span class="act" title="reação">↺</span>').replace(':f:','<span class="act" title="ação livre">◇</span>')
-    s=re.sub(r':(a{1,3}):',lambda m:'<span class="act">'+'◆'*len(m.group(1))+'</span>',s)
+    s=re.sub(r':(a{1,3}):',lambda m:'<span class="act">'+'◆'*len(m.group(1))+'</span>',s,flags=re.I)
     return s
 def md(lines):
-    t=inline_tokens('\n'.join(prep(lines)))
+    t='\n'.join(prep(lines))
+    t=''.join(p if p.startswith('`') else inline_tokens(p) for p in re.split(r'(`[^`\n]*`)',t))
     h=markdown.markdown(t,extensions=['tables','sane_lists'])
     h=re.sub(r'<h([12])>',r'<h3>',h); h=re.sub(r'</h([12])>','</h3>',h)
     h=re.sub(r'<h([3-6])>',lambda m:'<h4>' if m.group(1)!='3' else '<h3>',h); h=re.sub(r'</h([3-6])>',lambda m:'</h4>' if m.group(1)!='3' else '</h3>',h)
@@ -111,7 +164,16 @@ def esc(s): return html.escape(s,quote=True)
 EMO=re.compile('[\U0001F000-\U0001FFFF\u2600-\u27BF\uFE0F\u200d\u2B50]')
 def titulo(s):
     s=EMO.sub('',s).strip()
-    return ' '.join(w.capitalize() if (w.isupper() and len(w)>1 and not re.search(r'\d',w)) else w for w in s.split(' '))
+    PEQ={'e','de','do','da','dos','das','no','na','nos','nas','em','a','o','as','os','ou','para','por','com'}
+    SIGLAS={'RPG','HP','CA','NPC','PF2E'}
+    def f(w,i):
+        if i>0 and w in ('E','A','O'): return w.lower()
+        if w.isupper() and len(w)>1 and not re.search(r'\d',w):
+            if w in SIGLAS: return w
+            if i>0 and w.lower() in PEQ: return w.lower()
+            return w.capitalize()
+        return w
+    return ' '.join(f(w,i) for i,w in enumerate(s.split(' ')))
 def heading_split(lines):
     heads=[];rest=[]
     for l in lines:
@@ -126,7 +188,8 @@ def tone(txt):
     if t[:1]=='+': return 'g'
     if t[:1] in '-−–': return 'b'
     return 'n'
-def slug(s): return re.sub(r'[^a-z0-9]+','-',s.lower().encode('ascii','ignore').decode()).strip('-') or 'sec'
+import unicodedata,json,html as _h
+def slug(s): return re.sub(r'[^a-z0-9]+','-',unicodedata.normalize('NFKD',s.lower()).encode('ascii','ignore').decode()).strip('-') or 'sec'
 def svg(n,c='ic'): return f'<svg class="{c}"><use href="@@BASE@@assets/sprite.svg#i-{n}"/></svg>'
 
 # ---------- renderização de blocos ----------
@@ -166,7 +229,7 @@ def render_info(name,lines):
     for i,l in enumerate(rest):
         if not l.strip(): continue
         m=re.match(r'^#{1,6}\s*(?!\*)(.*\S)\s*$',l)
-        if m: title=m.group(1); rest=rest[i+1:]
+        if m: title=re.sub(r'\s*\(\(\+*[^()]*\)\)\s*$','',m.group(1)); rest=rest[i+1:]
         break
     t=tone(title or '') if title and title.strip()[:1] in '+-−' else None
     low=(title or '').lower()
@@ -194,18 +257,48 @@ def render_item(lines):
         else: desc.append(l)
     cells=''.join(f'<div class="stat">{svg(LABEL_ICON.get(a.lower(),"circle-dot"))}<div><small>{esc(a)}</small>{md([b]).replace("<p>","").replace("</p>","")}</div></div>' for a,b in rows)
     tr=''.join(f'<span class="chip n">{esc(t.title() if t.isupper() else t)}</span>' for t in traits)
-    return (f'<div class="panel skill"><div class="hd"><div class="m">{svg("bow")}</div><div><h3>{inline_tokens(esc(titulo(nome)))}</h3>'
+    return (f'<div class="panel skill" id="hab-{slug(re.sub(r":[a-z]+:","",nome).strip())}"><div class="hd"><div class="m">{svg("bow")}</div><div><h3>{inline_tokens(esc(titulo(nome)))}</h3>'
             f'<span class="lv">{esc(titulo(sub))}</span></div></div><div class="traits">{tr}</div>'
             f'<div class="stats">{cells}</div><div class="md">{md(desc)}</div></div>')
 
+def _tam(h): return len(re.sub(r'<[^>]+>','',h))
+def item_previa(lines,nome):
+    sub='';traits=[];body=[];feito=False
+    for l in lines:
+        if re.match(r'^#\s+',l) and not feito: feito=True; continue
+        if re.match(r'^##\s*',l) and not sub: sub=re.sub(r'^##\s*','',l).strip(); continue
+        if re.match(r'^;',l): traits=[t.strip() for t in l[1:].split(',') if t.strip()]; continue
+        if l.strip()=='-': continue
+        body.append(l)
+    rows=[];desc=[]
+    for l in body:
+        m=re.match(r'^\*\*([^*]+)\*\*\s*(.*)$',l)
+        if m and not desc and len(m.group(1))<24: rows.append((m.group(1).strip(),m.group(2).strip()))
+        elif l.strip(): desc.append(l)
+    def lim(t): return re.sub(r'\s+',' ',re.sub(r'<[^>]+>','',t)).replace('&amp;','&').strip()
+    tx=lim(md(desc))
+    if len(tx)>230: tx=tx[:230].rsplit(' ',1)[0]+'…'
+    h=f'<b class="hn">{esc(titulo(nome))}</b>'
+    if sub: h+=f'<i class="hs">{esc(titulo(sub))}</i>'
+    for a,b in rows[:3]: h+=f'<span class="hr"><b>{esc(a)}</b> {esc(lim(md([b])))}</span>'
+    if tx: h+=f'<p>{esc(tx)}</p>'
+    return h
+
 def render_page(slug_, nome, texto, prev, nxt):
     blocos=parse(texto)
-    parts=[];toc=[];cards=None;heads_n=0;infos=[]
+    parts=[];toc=[];cards=None;heads_n=0;infos=[];habs=[]
     def flush_infos():
         nonlocal infos
         if infos:
-            n=len(infos); parts.append(f'<div class="cols c{min(n,3)}">'+''.join(infos)+'</div>'); infos=[]
-    for kind,name,lines in blocos:
+            n=len(infos); cls=f'c{min(n,3)}'
+            if n>=2:
+                t=sorted(_tam(x) for x in infos)
+                if n<=3 and t[0]>=0.55*t[-1]: cls+=f' eq n{n}'
+                elif n>=3 and _tam(infos[0])>=1.1*sum(_tam(x) for x in infos[1:]): cls='c3 dom'
+            parts.append(f'<div class="cols {cls}"'+(f' style="--r:{n-1};--s:{n}"' if 'dom' in cls else '')+'>'+''.join(infos)+'</div>'); infos=[]
+    i=0
+    while i<len(blocos):
+        kind,name,lines=blocos[i]; i+=1
         if kind=='bloco':
             if name in ('title','watermark','css','fonts','sticky'): continue
             if name=='head':
@@ -213,19 +306,46 @@ def render_page(slug_, nome, texto, prev, nxt):
                 if heads_n==1: cards=meta
                 else: toc.append(meta)
                 parts.append(h)
-            elif name=='item': flush_infos(); parts.append(render_item(lines))
-            else: infos.append(render_info(name,lines))
+            elif name=='item':
+                flush_infos(); parts.append(render_item(lines))
+                nm_=next((re.sub(r'^#\s+','',l).strip() for l in lines if re.match(r'^#\s+',l)),'')
+                nm_=re.sub(r':[a-z]+:','',nm_).strip()
+                if nm_: habs.append((titulo(nm_),'hab-'+slug(nm_),item_previa(lines,nm_)))
+            else:
+                ne=[l for l in lines if l.strip()]
+                # bloco que só tem um título: o texto que vem logo depois entra no mesmo painel
+                if len(ne)==1 and re.match(r'^#{1,6}\s',ne[0]) and i<len(blocos) and blocos[i][0]!='bloco':
+                    lines=list(lines)+['']+list(blocos[i][2]); i+=1
+                    flush_infos(); parts.append('<div class="cols c1">'+render_info(name,lines)+'</div>')
+                else: infos.append(render_info(name,lines))
         else:
             flush_infos()
             h=md(lines)
-            if h.strip(): parts.append(f'<section class="panel prose md">{h}</section>')
+            if h.strip():
+                imgp=re.findall(r'<p><img [^>]*></p>',h)
+                if len(imgp)==1 and len(re.findall(r'<img ',h))==1: h=h.replace(imgp[0],imgp[0].replace('<p>','<p class="solo">',1),1)
+                parts.append(f'<section class="panel prose md">{h}</section>')
     flush_infos()
     if cards is None: cards={'nome':nome,'chips':[],'img':'','id':''}
+    cards['habs']=habs
     tocs=''
     if toc: tocs='<nav class="toc" aria-label="Variações"><span>Nesta página</span>'+''.join(f'<a href="#{t["id"]}">{esc(t["nome"])}</a>' for t in toc)+'</nav>'
-    # primeiro bloco hero primeiro, depois toc
     first=parts[0] if parts else ''
     rest=''.join(parts[1:])
+    # páginas longas sem índice próprio: índice pelos títulos de seção
+    if not toc:
+        achados=[];usados=set()
+        def dar_id(m):
+            tx=re.sub(r'<[^>]+>','',m.group(3)).strip()
+            if not tx or tx.lower()=='índice': return m.group(0)
+            sid=slug(tx); k=2; base_=sid
+            while sid in usados: sid=f'{base_}-{k}'; k+=1
+            usados.add(sid); achados.append((sid,tx))
+            return f'<h{m.group(1)}{m.group(2)} id="{sid}">{m.group(3)}</h{m.group(1)}>'
+        rest2=re.sub(r'<h([23])((?:(?!id=)[^>])*)>(.*?)</h\1>',dar_id,rest,flags=re.S)
+        if len(achados)>=6 and slug_ not in {a for a,_ in RACAS}:
+            rest=rest2
+            tocs=(f'<details class="toc long"><summary>Nesta página <em>{len(achados)} seções</em></summary><nav aria-label="Nesta página">'+''.join(f'<a href="#{a}">{esc(b)}</a>' for a,b in achados)+'</nav></details>')
     pager='<div class="pager">'
     pager+=(f'<a class="panel" href="{prev[0]}.html">{svg("arrow-left")}<span><small>Anterior</small>{esc(prev[1])}</span></a>' if prev else '<span></span>')
     pager+=(f'<a class="panel nx" href="{nxt[0]}.html"><span><small>Próxima</small>{esc(nxt[1])}</span>{svg("arrow-right")}</a>' if nxt else '<span></span>')
@@ -234,28 +354,119 @@ def render_page(slug_, nome, texto, prev, nxt):
 
 # ---------- página ----------
 def nav(base,on):
-    items=[('Raças','helmet',base+'racas.html')]+[(n,ic,base+k+'/index.html') for k,_,n,ic,_,_ in SECOES]
+    items=[('Raças','helmet',base+'racas.html')]+[(n,ic,base+k+'/index.html') for k,_,n,ic,_,_ in SECOES]+[('Glossário','book',base+'glossario.html')]
     a=''.join(f'<a class="nv{" on" if n==on else ""}" href="{h}"><span class="m">{svg(i)}</span>{n}</a>' for n,i,h in items)
-    return f'<aside class="rail"><a href="{base}index.html" aria-label="Início"><svg class="crest"><use href="{base}assets/sprite.svg#crest"/></svg></a>{a}</aside>'
+    return f'<aside class="rail"><a href="{base}index.html" aria-label="Início"><img class="crest" src="{base}assets/avalon-icone.webp" alt="Avalon"></a>{a}</aside>'
 def page(base,title,body,on=None,desc=''):
     h=f'''<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex, nofollow">
 <title>{esc(title)}</title><meta name="description" content="{esc(desc)}">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Marcellus&family=Figtree:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap">
 <link rel="stylesheet" href="{base}assets/theme.css">
-<script>try{{var t=localStorage.getItem('tema')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');document.documentElement.dataset.theme=t}}catch(e){{}}</script></head>
-<body>{nav(base,on)}<button class="theme" id="tema" type="button" aria-label="Alternar tema"><svg class="ic"><use href="{base}assets/sprite.svg#i-moon"/></svg><span>Tema escuro</span></button>
-<main>{body}</main><script src="{base}assets/site.js"></script></body></html>'''
-    return h.replace('@@BASE@@',base)
+<script>try{{var t=localStorage.getItem('tema')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');document.documentElement.dataset.theme=t;}}catch(e){{}}</script></head>
+<body>{nav(base,on)}<div class="toolbar"><button class="theme busca-btn" id="abrir-busca" type="button" aria-label="Buscar no site"><svg class="ic"><use href="{base}assets/sprite.svg#i-search"/></svg><span>Buscar</span><kbd>Ctrl K</kbd></button><button class="theme" id="tema" type="button" aria-label="Alternar tema"><svg class="ic"><use href="{base}assets/sprite.svg#i-moon"/></svg><span>Tema escuro</span></button></div>
+<main>{body}</main><script>window.AV_BASE="{base}"</script><script src="{base}assets/busca-index.js"></script><script src="{base}assets/site.js"></script></body></html>'''
+    h=h.replace('@@BASE@@',base)
+    h=h.replace('href="'+base+'assets/sprite.svg#','href="#')
+    spr=open(os.path.join(ROOT,'assets','sprite.svg'),encoding='utf-8').read().replace('<svg xmlns="http://www.w3.org/2000/svg">','<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">',1)
+    return h.replace('<body>','<body>'+spr,1)
 
-SITEJS='''(function(){var b=document.getElementById('tema');if(!b)return;var u=b.querySelector('use');var base=u.getAttribute('href').split('#')[0];
+SITEJS='''(function(){
+var b=document.getElementById('tema');
+if(b){var u=b.querySelector('use');var base=u.getAttribute('href').split('#')[0];
 function ax(){var d=document.documentElement.dataset.theme==='dark';u.setAttribute('href',base+'#i-'+(d?'sun':'moon'));b.querySelector('span').textContent=d?'Tema claro':'Tema escuro'}
-ax();b.addEventListener('click',function(){var d=document.documentElement.dataset.theme==='dark'?'light':'dark';document.documentElement.dataset.theme=d;try{localStorage.setItem('tema',d)}catch(e){}ax()});})();
+ax();b.addEventListener('click',function(){var d=document.documentElement.dataset.theme==='dark'?'light':'dark';document.documentElement.dataset.theme=d;try{localStorage.setItem('tema',d)}catch(e){}ax()});}
+
+/* explicação ao passar o mouse / focar / tocar nos termos do glossário */
+var tip=document.createElement('div');tip.className='tip';tip.id='tip';tip.setAttribute('role','tooltip');tip.hidden=true;document.body.appendChild(tip);
+var atual=null,timer=null,toque=false;
+var abertoAntes=false;
+document.addEventListener('pointerdown',function(e){toque=(e.pointerType==='touch'||e.pointerType==='pen');var el=e.target.closest&&e.target.closest('.gl');abertoAntes=!!(el&&!tip.hidden&&atual===el)},true);
+function mostrar(el){clearTimeout(timer);atual=el;
+ tip.textContent='';var h=document.createElement('b');h.textContent=el.dataset.t;var p=document.createElement('span');p.textContent=el.dataset.d;
+ var a=document.createElement('a');a.href=el.getAttribute('href');a.textContent='Ver no glossário';tip.appendChild(h);tip.appendChild(p);tip.appendChild(a);
+ tip.hidden=false;el.setAttribute('aria-describedby','tip');
+ var r=el.getBoundingClientRect(),w=tip.offsetWidth,hh=tip.offsetHeight;
+ var x=Math.max(8,Math.min(window.innerWidth-w-8,r.left+r.width/2-w/2));
+ var y=r.bottom+8; if(y+hh>window.innerHeight-8&&r.top-hh-8>8)y=r.top-hh-8;
+ tip.style.left=(x+window.scrollX)+'px';tip.style.top=(y+window.scrollY)+'px';}
+function esconder(){timer=setTimeout(function(){tip.hidden=true;if(atual)atual.removeAttribute('aria-describedby');atual=null},120)}
+document.addEventListener('mouseover',function(e){var el=e.target.closest&&e.target.closest('.gl');if(el)mostrar(el);else if(e.target.closest&&e.target.closest('#tip'))clearTimeout(timer)});
+document.addEventListener('mouseout',function(e){if(toque)return;if(e.target.closest&&(e.target.closest('.gl')||e.target.closest('#tip')))esconder()});
+document.addEventListener('focusin',function(e){var el=e.target.closest&&e.target.closest('.gl');if(el)mostrar(el)});
+document.addEventListener('focusout',function(e){if(toque)return;if(e.target.closest&&e.target.closest('.gl'))esconder()});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'){tip.hidden=true}});
+document.addEventListener('click',function(e){var el=e.target.closest&&e.target.closest('.gl');
+ if(el&&toque&&!abertoAntes){e.preventDefault();mostrar(el);return}
+ if(!el&&!(e.target.closest&&e.target.closest('#tip'))){tip.hidden=true;atual=null}});
+
+/* busca no glossário */
+var q=document.getElementById('gbusca');
+if(q){var cards=[].slice.call(document.querySelectorAll('.gcard')),secs=[].slice.call(document.querySelectorAll('.gsec')),vazio=document.querySelector('.gvazio');
+ function norm(t){return t.toLowerCase().normalize('NFD').replace(/[\\u0300-\\u036f]/g,'')}
+ q.addEventListener('input',function(){var t=norm(q.value.trim()),n=0;
+  cards.forEach(function(c){var ok=!t||norm(c.dataset.q).indexOf(t)>-1;c.hidden=!ok;if(ok)n++});
+  secs.forEach(function(s){s.hidden=!s.querySelector('.gcard:not([hidden])')});vazio.hidden=n>0});
+ if(location.hash){var alvo=document.getElementById(location.hash.slice(1));if(alvo)alvo.classList.add('alvo')}}
+})();
 '''
 
-def unit(m,base=''):
-    chips=' · '.join(m['chips'][:2]) if m['chips'] else ''
+SITEJS+=r'''
+(function(){
+var rj=document.querySelector('select.rj');if(rj)rj.addEventListener('change',function(){location.href=rj.value});
+var cm=document.getElementById('cmp');if(!cm||!window.AV_RACAS)return;
+var R=window.AV_RACAS,sels=[].slice.call(cm.querySelectorAll('select'));
+function esc(t){return String(t).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function ch(l,t){var o=l.filter(function(c){return c[1]===t});return o.length?o.map(function(c){return '<span class="pl '+t+'">'+esc(c[0])+'</span>'}).join(''):'<span class="nada">Nenhum</span>'}
+function desenha(){var esc_=sels.map(function(s){return R[s.value]}).filter(Boolean),out=document.getElementById('cmpout');
+ if(esc_.length<2){out.innerHTML='<p class="fvazio">Escolha pelo menos duas raças para comparar.</p>';return}
+ var rows=[['Vida base',function(r){return ch(r.chips,'n')}],['Bônus',function(r){return ch(r.chips,'g')}],['Penalidades',function(r){return ch(r.chips,'b')}],
+  ['Habilidade racial',function(r){return r.habs.length?r.habs.map(function(h){return '<a class="hab" href="'+r.href+'#'+h[1]+'" data-hp="'+esc(h[2])+'">'+esc(h[0])+'</a>'}).join(', '):'<span class="nada">Nenhuma registrada</span>'}]];
+ var h='<table class="cmpt"><thead><tr><td></td>'+esc_.map(function(r){return '<th scope="col"><a href="'+r.href+'">'+(r.img?'<img src="'+esc(r.img)+'" alt="" referrerpolicy="no-referrer" onerror="this.remove()">':'')+'<b>'+esc(r.nome)+'</b></a></th>'}).join('')+'</tr></thead><tbody>';
+ rows.forEach(function(x){h+='<tr><th scope="row">'+x[0]+'</th>'+esc_.map(function(r){return '<td>'+x[1](r)+'</td>'}).join('')+'</tr>'});
+ out.innerHTML=h+'</tbody></table>';
+ try{history.replaceState(null,'','?r='+sels.map(function(s){return s.value}).filter(Boolean).join(','))}catch(e){}}
+var q=(location.search.match(/[?&]r=([^&]*)/)||[])[1];if(q){q.split(',').forEach(function(v,i){if(sels[i]&&R[v])sels[i].value=v})}
+sels.forEach(function(s){s.addEventListener('change',desenha)});desenha();
+})();
+'''
+
+SITEJS+=r'''
+(function(){
+var t=document.createElement('div');t.id='htip';t.setAttribute('role','tooltip');t.hidden=true;document.body.appendChild(t);var el=null;
+function pos(){var r=el.getBoundingClientRect(),w=t.offsetWidth,h=t.offsetHeight,x=r.left,y=r.bottom+8;
+ if(x+w>innerWidth-12)x=innerWidth-w-12;if(x<8)x=8;if(y+h>innerHeight-8&&r.top-h-8>8)y=r.top-h-8;
+ t.style.left=(x+scrollX)+'px';t.style.top=(y+scrollY)+'px'}
+function abre(e){el=e;t.innerHTML=e.getAttribute('data-hp');t.hidden=false;e.setAttribute('aria-describedby','htip');pos()}
+function fecha(){t.hidden=true;if(el)el.removeAttribute('aria-describedby');el=null}
+document.addEventListener('mouseover',function(e){var a=e.target.closest&&e.target.closest('[data-hp]');if(a&&a!==el)abre(a)});
+document.addEventListener('mouseout',function(e){var a=e.target.closest&&e.target.closest('[data-hp]');if(a&&!(e.relatedTarget&&a.contains(e.relatedTarget)))fecha()});
+document.addEventListener('focusin',function(e){var a=e.target.closest&&e.target.closest('[data-hp]');if(a)abre(a)});
+document.addEventListener('focusout',function(e){if(el&&e.target===el)fecha()});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')fecha()});
+window.addEventListener('scroll',function(){if(el)fecha()},{passive:true});
+})();
+'''
+
+ATRIB={'for':'for','con':'con','des':'des','dex':'des','mag':'mag','ego':'ego','sor':'sor','sorte':'sor'}
+def filtro_dados(m):
+    bons=set();pen=False
+    for c in m['chips']:
+        t=tone(c)
+        if t=='b': pen=True
+        if t=='g':
+            for w in re.findall(r'[A-Za-zÀ-ú]+',c.lower()):
+                if w in ATRIB: bons.add(ATRIB[w])
+    return ' '.join(sorted(bons)),('1' if pen else '0')
+def unit(m,base='',filtro=False):
+    cs=m['chips'][:3] if m['chips'] else []
+    pil=''.join(f'<i class="pl {tone(c)}">{esc(c)}</i>' for c in cs) or '&nbsp;'
     art=(f'<img referrerpolicy="no-referrer" loading="lazy" alt="" src="{esc(m["img"])}" onerror="this.remove()">' if m['img'] else '')
-    return f'<a class="unit" href="{base}{m["href"]}"><div class="art"><span class="ltr">{esc(m["exib"][0])}</span>{art}</div><div class="nm"><b>{esc(m["exib"])}</b><small>{esc(chips) or "&nbsp;"}</small></div></a>'
+    hue=205+sum(map(ord,m['exib']))*7%95
+    dados=''
+    if filtro:
+        b,p=filtro_dados(m)
+        dados=f' data-n="{esc(slug(m["exib"]).replace("-"," "))}" data-b="{b}" data-p="{p}"'
+    return f'<a class="unit" href="{base}{m["href"]}"{dados}><div class="art" style="--h:{hue}"><span class="ltr">{esc(m["exib"][0])}</span>{art}</div><div class="nm"><b>{esc(m["exib"])}</b><small>{pil}</small></div></a>'
 
 def build_group(pasta,paginas,fonte_dir,crumb_nome,crumb_href,on,desc_fmt):
     metas=[]
@@ -265,11 +476,46 @@ def build_group(pasta,paginas,fonte_dir,crumb_nome,crumb_href,on,desc_fmt):
         prev=paginas[i-1] if i>0 else None; nxt=paginas[i+1] if i<len(paginas)-1 else None
         body,meta=render_page(sl,nm,texto,prev,nxt)
         meta.update(slug=sl,exib=nm,href=f'{pasta}/{sl}.html'); metas.append(meta)
-        out=page('../',f'{nm} · Avalon',f'<div class="crumbs"><a href="../{crumb_href}">{esc(crumb_nome)}</a> / {esc(nm)}</div>'+body,on,desc_fmt.format(nm))
+        crumb=f'<div class="crumbs"><a href="../{crumb_href}">{esc(crumb_nome)}</a> / {esc(nm)}</div>'
+        if pasta=='racas':
+            hb=meta.get('habs',[])
+            if hb: extra=''.join(f'<a class="chip a" href="#{i}" data-hp="{esc(p)}">{svg("bow")}{esc(n)}</a>' for n,i,p in hb[:3])
+            else: extra=f'<span class="chip x">{svg("circle-dot")}Sem habilidade racial</span>'
+            body=body.replace('</div><div class="lead">',extra+'</div><div class="lead">',1) if '<div class="chips">' in body else body
+            if not hb: body=body.replace('<div class="pager">','<p class="semhab">Esta raça não tem habilidade racial registrada. Bônus e penalidades estão no topo da página.</p><div class="pager">',1)
+            opts=''.join(f'<option value="{a}.html"{" selected" if a==sl else ""}>{esc(b)}</option>' for a,b in paginas)
+            ant=f'<a class="rn" href="{prev[0]}.html" aria-label="Raça anterior: {esc(prev[1])}">{svg("arrow-left")}</a>' if prev else ''
+            prox=f'<a class="rn" href="{nxt[0]}.html" aria-label="Próxima raça: {esc(nxt[1])}">{svg("arrow-right")}</a>' if nxt else ''
+            crumb=f'<div class="crumbrow">{crumb}<div class="rjump">{ant}<label><span>Trocar de raça</span><select class="rj" aria-label="Ir para outra raça">{opts}</select></label>{prox}<a class="rn cmpl" href="../comparar.html">Comparar</a></div></div>'
+        out=page('../',f'{nm} · Avalon',crumb+body,on,desc_fmt.format(nm))
         open(os.path.join(ROOT,pasta,sl+'.html'),'w',encoding='utf-8').write(out)
     return metas
 
 BASE_PATH='/avalonrpg/'   # endereço do site no GitHub Pages (mude se trocar o nome do repositório)
+
+
+def gerar_busca(paginas_html):
+    """Monta assets/busca-index.js: páginas, títulos internos e termos do glossário (funciona abrindo os arquivos direto do computador)."""
+    itens=[]
+    def limpa(x): return re.sub(r'\s+',' ',_h.unescape(re.sub(r'<[^>]+>','',x))).strip()
+    for rel,secao in paginas_html:
+        t=open(os.path.join(ROOT,rel),encoding='utf-8').read()
+        m=re.search(r'<main>(.*)</main>',t,re.S)
+        if not m: continue
+        corpo=m.group(1)
+        h1=re.search(r'<h1[^>]*>(.*?)</h1>',corpo,re.S)
+        titulo_p=limpa(h1.group(1)) if h1 else limpa(re.search(r'<title>(.*?)</title>',t,re.S).group(1)).replace(' · Avalon','')
+        itens.append({'t':titulo_p,'s':secao,'u':rel})
+        vistos={titulo_p.lower()}
+        for h in ([] if rel=='glossario.html' else re.finditer(r'<h([23])([^>]*)>(.*?)</h\1>',corpo,re.S)):
+            tx=limpa(h.group(3))
+            if not tx or tx.lower() in vistos or tx.lower() in ('índice','positivos','negativos','neutros'): continue
+            vistos.add(tx.lower())
+            ida=re.search(r'id="([^"]+)"',h.group(2))
+            itens.append({'t':tx,'s':f'{secao} › {titulo_p}','u':rel+('#'+ida.group(1) if ida else '')})
+    for k,g in GLOSS.items():
+        itens.append({'t':'['+g['nome']+']','s':'Glossário · '+g['cat'],'u':'glossario.html#'+g['id'],'d':g['plain'][:140]})
+    open(os.path.join(ROOT,'assets','busca-index.js'),'w',encoding='utf-8').write('window.AV_INDEX='+json.dumps(itens,ensure_ascii=False,separators=(',',':'))+';')
 
 def verificar_links():
     """Falha o build se algum link ou imagem local apontar para um arquivo que não existe."""
@@ -287,10 +533,123 @@ def verificar_links():
         for f,u in erros: print('LINK QUEBRADO:',f,'->',u)
         raise SystemExit(f'{len(erros)} link(s) quebrado(s). Nada foi publicado.')
 
+ORDEM_CAT=['Condições Positivas','Condições Negativas','Condições Especiais','Distâncias e alcance']
+
+SITEJS+=r'''
+/* busca no site: Ctrl+K ou / */
+(function(){
+var idx=window.AV_INDEX||[],base=window.AV_BASE||'';
+var btn=document.getElementById('abrir-busca');
+function norm(t){return t.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'')}
+var ov=document.createElement('div');ov.className='bov';ov.hidden=true;
+ov.innerHTML='<div class="bbox" role="dialog" aria-modal="true" aria-label="Buscar no site"><div class="bin"><svg class="ic"><use href="#i-search"/></svg><input id="bq" type="search" placeholder="Buscar raça, habilidade, regra ou termo" autocomplete="off" aria-controls="blista"><kbd>Esc</kbd></div><ul id="blista" role="listbox"></ul><p class="bdica"></p></div>';
+document.body.appendChild(ov);
+var q=ov.querySelector('#bq'),ul=ov.querySelector('#blista'),dica=ov.querySelector('.bdica'),sel=0,res=[],ant=null;
+function pontua(it,ts){var t=norm(it.t),s=norm(it.s||''),d=norm(it.d||''),p=0;
+ for(var i=0;i<ts.length;i++){var w=ts[i],k=t.indexOf(w);
+  if(k===0)p+=6;else if(k>-1)p+=(t.charAt(k-1)===' '||t.charAt(k-1)==='[')?5:3;
+  else if(s.indexOf(w)>-1)p+=1.5;else if(d.indexOf(w)>-1)p+=1;else return 0}
+ if(it.u.indexOf('#')<0)p+=1;
+ return p}
+function marca(){[].forEach.call(ul.children,function(li,i){var on=i===sel;li.classList.toggle('on',on);li.setAttribute('aria-selected',on)});var c=ul.children[sel];if(c){q.setAttribute('aria-activedescendant',c.id);c.scrollIntoView({block:'nearest'})}else q.removeAttribute('aria-activedescendant')}
+function render(){
+ var v=q.value.trim(),ts=norm(v).split(/\s+/).filter(Boolean);
+ if(!ts.length){res=[];ul.innerHTML='';dica.textContent='Digite parte do nome de uma raça, habilidade, regra ou termo.';return}
+ res=idx.map(function(it){return [pontua(it,ts),it]}).filter(function(x){return x[0]>0}).sort(function(a,b){return b[0]-a[0]}).slice(0,12).map(function(x){return x[1]});
+ sel=0;ul.innerHTML='';
+ res.forEach(function(it,i){var li=document.createElement('li');li.id='b'+i;li.setAttribute('role','option');
+  var a=document.createElement('a');a.href=base+it.u;var b=document.createElement('b');b.textContent=it.t;var sm=document.createElement('small');sm.textContent=it.s+(it.d?' — '+it.d:'');a.appendChild(b);a.appendChild(sm);li.appendChild(a);ul.appendChild(li)});
+ dica.textContent=res.length?'':'Nada encontrado para “'+v+'”.';marca()}
+function abrir(){ant=document.activeElement;ov.hidden=false;document.body.classList.add('bopen');q.value='';render();q.focus()}
+function fechar(){ov.hidden=true;document.body.classList.remove('bopen');if(ant&&ant.focus)ant.focus()}
+if(btn)btn.addEventListener('click',abrir);
+ov.addEventListener('mousedown',function(e){if(e.target===ov)fechar()});
+q.addEventListener('input',render);
+document.addEventListener('keydown',function(e){
+ if((e.ctrlKey||e.metaKey)&&e.key&&e.key.toLowerCase()==='k'){e.preventDefault();ov.hidden?abrir():fechar();return}
+ if(e.key==='/'&&ov.hidden&&!/INPUT|TEXTAREA|SELECT/.test((document.activeElement||{}).tagName||'')){e.preventDefault();abrir();return}
+ if(ov.hidden)return;
+ if(e.key==='Escape'){fechar()}
+ else if(e.key==='ArrowDown'){e.preventDefault();if(res.length){sel=(sel+1)%res.length;marca()}}
+ else if(e.key==='ArrowUp'){e.preventDefault();if(res.length){sel=(sel-1+res.length)%res.length;marca()}}
+ else if(e.key==='Enter'&&res[sel]){e.preventDefault();location.href=base+res[sel].u}
+ else if(e.key==='Tab'){e.preventDefault();q.focus()}});
+})();
+
+/* filtro da lista de raças */
+(function(){
+var L=document.getElementById('rl');if(!L)return;
+var cards=[].slice.call(L.querySelectorAll('.unit')),inp=document.getElementById('rf'),fb=document.getElementById('fb'),fz=document.getElementById('fz'),fn=document.getElementById('fn'),fv=document.getElementById('fv');
+var bons={},semPen=false;
+function norm(t){return t.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'')}
+function aplicar(){var t=norm(inp.value.trim()),n=0;
+ cards.forEach(function(c){var ok=!t||c.dataset.n.indexOf(t)>-1;
+  for(var k in bons){if(bons[k]&&(' '+c.dataset.b+' ').indexOf(' '+k+' ')<0)ok=false}
+  if(semPen&&c.dataset.p!=='0')ok=false;
+  c.hidden=!ok;if(ok)n++});
+ var ativo=!!t||semPen||Object.keys(bons).some(function(k){return bons[k]});
+ fz.hidden=!ativo;fv.hidden=n>0;fn.textContent=ativo?n+' de '+cards.length+' raças':''}
+fb.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;
+ if(b.id==='fz'){inp.value='';bons={};semPen=false;[].forEach.call(fb.querySelectorAll('button[aria-pressed]'),function(x){x.setAttribute('aria-pressed','false')});aplicar();return}
+ var on=b.getAttribute('aria-pressed')!=='true';b.setAttribute('aria-pressed',on);
+ if(b.dataset.b)bons[b.dataset.b]=on;else if(b.dataset.p!==undefined)semPen=on;aplicar()});
+inp.addEventListener('input',aplicar);
+})();
+'''
+
+SITEJS+=r'''
+'''
+
+def pagina_glossario(paginas):
+    uso=collections.defaultdict(list)
+    for rel,(nome,href) in paginas.items():
+        f=os.path.join(ROOT,'fonte',rel+'.scribe.txt')
+        if not os.path.exists(f): continue
+        t=re.sub(r'\(https?://[^)]*\)','',open(f,encoding='utf-8').read()); t=re.sub(r'`[^`\n]*`','',t)
+        achados={chave(m.group(1)) for m in re.finditer(r'(?<!!)\[([^\]\n]{2,40})\](?!\()',t)}
+        for k in achados:
+            if k in GLOSS and rel!='sistemas/condicoes': uso[k].append((nome,href))
+    cats=collections.OrderedDict()
+    for k,g in GLOSS.items(): cats.setdefault(g['cat'],[]).append((k,g))
+    ordem=[c for c in ORDEM_CAT if c in cats]+sorted(c for c in cats if c not in ORDEM_CAT and c not in('Específicos de raça',))+[c for c in cats if c=='Específicos de raça']
+    corpo=(f'<div class="ribbon first">Glossário</div><p class="lead2">{len(GLOSS)} termos de jogo explicados. '
+           'Nas páginas, passe o mouse (ou toque) sobre um termo dourado sublinhado para ver a explicação.</p>'
+           '<div class="gbusca"><label for="gbusca">Buscar</label><input id="gbusca" type="search" placeholder="Digite um termo ou parte da explicação" autocomplete="off"></div>'
+           '<p class="gvazio" hidden>Nenhum termo encontrado.</p>')
+    for c in ordem:
+        its=sorted(cats[c],key=lambda x:x[1]['nome'].lower())
+        corpo+=f'<section class="gsec"><h2 class="gcat">{esc(c)}<span>{len(its)}</span></h2><div class="ggrid">'
+        for k,g in its:
+            us=sorted(set(uso.get(k,[])))
+            ush=('<p class="usos"><b>Aparece em:</b> '+', '.join(f'<a href="{h}">{esc(n)}</a>' for n,h in us[:8])+(' …' if len(us)>8 else '')+'</p>') if us else ''
+            fonte_h=''
+            if g['fonte'] not in('extra','sistemas/condicoes','sistemas/combate') and g['fonte'] in paginas:
+                fonte_h=f'<p class="usos"><b>Específico de:</b> <a href="{paginas[g["fonte"]][1]}">{esc(paginas[g["fonte"]][0])}</a></p>'
+            q=(g['nome']+' '+g['plain']).lower()
+            corpo+=(f'<article class="panel gcard" id="{g["id"]}" data-q="{esc(q)}"><h3><span class="kw">[</span>{esc(g["nome"])}<span class="kw">]</span></h3>'
+                    f'<div class="md">{md([g["defin"]])}</div>{fonte_h}{ush}</article>')
+        corpo+='</div></section>'
+    return corpo
+
 def main():
+    carregar_glossario()
     build_sprite(); open(os.path.join(ROOT,'assets','site.js'),'w').write(SITEJS)
     metas=build_group('racas',[(a,b) for a,b in RACAS],'racas','Raças','racas.html','Raças','Raça {} do RPG Avalon')
-    lista=f'<div class="ribbon first">Raças de Avalon</div><p class="lead2">{len(metas)} povos para escolher. Cada página traz bônus, penalidades e a habilidade racial.</p><div class="cards">'+''.join(unit(m) for m in metas)+'</div>'
+
+    import json
+    rd={m['slug']:{'nome':m['exib'],'href':f'racas/{m["slug"]}.html','img':m['img'],'chips':[[c,tone(c)] for c in m['chips']],'habs':[[n,i,p] for n,i,p in m.get('habs',[])]} for m in metas}
+    open(os.path.join(ROOT,'assets','racas-dados.js'),'w',encoding='utf-8').write('window.AV_RACAS='+json.dumps(rd,ensure_ascii=False)+';')
+    def sel(i,pre): return f'<label><span>Raça {i+1}{" (opcional)" if i==2 else ""}</span><select>'+('<option value="">—</option>' if i==2 else '')+''.join(f'<option value="{m["slug"]}"{" selected" if k==pre else ""}>{esc(m["exib"])}</option>' for k,m in enumerate(metas))+'</select></label>'
+    comp=('<div class="ribbon first">Comparar raças</div><p class="lead2">Escolha duas ou três raças para ver vida, bônus, penalidades e habilidade lado a lado.</p>'
+          '<div class="filtro" id="cmp">'+sel(0,0)+sel(1,3)+sel(2,-1)+'</div><div id="cmpout" aria-live="polite"></div><script src="assets/racas-dados.js"></script>')
+    open(os.path.join(ROOT,'comparar.html'),'w',encoding='utf-8').write(page('','Comparar raças · Avalon',comp,'Raças','Compare raças de Avalon lado a lado'))
+    atribs=[('for','For'),('des','Des'),('con','Con'),('mag','Mag'),('ego','Ego'),('sor','Sor')]
+    barra=('<div class="filtro" role="search"><label class="fbusca"><span>Nome</span><input id="rf" type="search" placeholder="Filtrar por nome" autocomplete="off"></label>'
+           '<div class="fbtn" id="fb"><span>Bônus em</span>'+''.join(f'<button type="button" data-b="{a}" aria-pressed="false">{n}</button>' for a,n in atribs)+
+           '<span class="sep"></span><button type="button" data-p="0" aria-pressed="false">Sem penalidade</button><button type="button" id="fz" hidden>Limpar</button></div>'
+           '<p class="fcount" id="fn" aria-live="polite"></p></div>')
+    lista=(f'<div class="ribbon first">Raças de Avalon</div><p class="lead2">{len(metas)} povos para escolher. Cada página traz os bônus, as penalidades e, quando existe, a habilidade racial.</p>'+'<p class="more" style="text-align:left;margin:0 0 14px"><a class="btn" href="comparar.html">Comparar raças</a></p>'+barra+
+           '<div class="cards" id="rl">'+''.join(unit(m,'',True) for m in metas)+'</div><p class="fvazio" id="fv" hidden>Nenhuma raça combina com esse filtro.</p>')
     open(os.path.join(ROOT,'racas.html'),'w',encoding='utf-8').write(page('','Raças · Avalon',lista,'Raças','Todas as raças de Avalon'))
     totais={}
     for k,pasta,nome,ic,desc,pags in SECOES:
@@ -298,13 +657,31 @@ def main():
         totais[k]=len(ms)
         corpo=f'<div class="ribbon first">{esc(nome)}</div><p class="lead2">{esc(desc)}</p><div class="cards wide">'+''.join(unit(m,'../') for m in ms)+'</div>'
         open(os.path.join(ROOT,pasta,'index.html'),'w',encoding='utf-8').write(page('../',f'{nome} · Avalon',corpo,nome,desc))
+    paginas={'racas/'+a:(b,'racas/'+a+'.html') for a,b in RACAS}
+    for k,pasta,nome,ic,desc,pags in SECOES:
+        for sl,n,_ in pags: paginas[f'{k}/{sl}']=(n,f'{pasta}/{sl}.html')
+    open(os.path.join(ROOT,'glossario.html'),'w',encoding='utf-8').write(page('','Glossário · Avalon',pagina_glossario(paginas).replace('href="racas/','href="racas/'),'Glossário','Termos de jogo de Avalon explicados'))
+    def curto(t,n=96):
+        t=re.sub(r'\s+',' ',t).strip()
+        return t if len(t)<=n else t[:n].rsplit(' ',1)[0].rstrip(',;:')+'…'
+    regs=[n for k,pasta,nome,ic,desc,pags in SECOES if k=='mundo' for _,n,_ in pags if n!='Party']
+    leque=''.join(f'<img referrerpolicy="no-referrer" alt="" src="{esc(m["img"])}" onerror="this.remove()">' for m in [x for x in metas if x['img']][:5])
+    sg=GLOSS.get('SANGRAMENTO')
+    decos={
+     'Raças':f'<div class="fan">{leque}</div>',
+     'Origens':'<div class="mini">'+''.join(f'<i>{esc(n)}</i>' for _,n,_ in SECOES[0][5])+'</div>',
+     'Sistemas':'<div class="mini acts"><i><span>◆</span> ação</i><i><span>↺</span> reação</i><i><span>◇</span> ação livre</i></div>',
+     'O mundo':'<div class="mini">'+''.join(f'<i>{esc(r)}</i>' for r in regs[:3])+(f'<i>+{len(regs)-3}</i>' if len(regs)>3 else '')+'</div>',
+     'Glossário':(f'<div class="amostra"><b>[{esc(sg["nome"])}]</b> {esc(curto(sg["plain"]))}</div>' if sg else ''),
+    }
     tiles=[('helmet','Raças','Vinte e três povos, de humanos a slimes.',f'{len(metas)} raças','racas.html')]
     for k,pasta,nome,ic,desc,pags in SECOES:
         tiles.append((ic,nome,desc,f'{len(pags)} páginas',pasta+'/index.html'))
-    tl=''.join(f'<a class="panel tile" href="{h}"><div class="m">{svg(i)}</div><h3>{t}</h3><p>{d}</p><b>{c}</b></a>' for i,t,d,c,h in tiles)
-    home=(f'<div class="banner"><div><h1>AVALON</h1><p>Um mundo partido em volta de Yggdrasil. Aqui estão as regras, os povos e os lugares do nosso RPG.</p></div>'
-          f'<svg class="big"><use href="assets/sprite.svg#crest"/></svg></div><div class="tiles">{tl}</div>'
-          f'<div class="ribbon">Escolha sua raça</div><div class="cards">'+''.join(unit(m) for m in metas[:10])+'</div>'
+    tiles.append(('book','Glossário','Condições, distâncias e outros termos explicados.',f'{len(GLOSS)} termos','glossario.html'))
+    tl=''.join(f'<a class="panel tile" href="{h}"><div class="m">{svg(i)}</div><h3>{t}</h3><p>{d}</p>{decos.get(t,"")}<b>{c}</b></a>' for i,t,d,c,h in tiles)
+    home=(f'<div class="banner"><div><h1>AVALON</h1><blockquote>“O Nexus se partiu. E com ele, a ilusão de que os mundos eram separados.”</blockquote><p>Há noventa anos, a quebra do Nexus distorceu o tempo e o espaço, misturando mundos inteiros. Reinos em ruínas se fundiram para sobreviver, e foi nesse equilíbrio frágil que os demônios voltaram, agora sob um conselho de alto grau, tomando terras e devorando o que restou da ordem. As nações mais poderosas fundaram a Guilda, última linha de defesa contra a extinção.</p></div>'
+          f'<img class="big" src="assets/avalon-icone.webp" alt="Ícone de Avalon"></div><div class="tiles">{tl}</div>'
+          f'<div class="ribbon">Raças do Nexus</div><div class="cards">'+''.join(unit(m) for m in metas[:10])+'</div>'
           f'<p class="more"><a class="btn" href="racas.html">Ver as {len(metas)} raças</a></p>')
     open(os.path.join(ROOT,'index.html'),'w',encoding='utf-8').write(page('','Avalon',home,None,'Livro de regras do RPG Avalon'))
     open(os.path.join(ROOT,'.nojekyll'),'w').write('')
@@ -312,6 +689,10 @@ def main():
     c404=('<div class="banner"><div><h1>404</h1><p>Esta página não existe ou mudou de lugar. Volte ao início ou escolha uma seção no menu.</p>'
           f'<p class="more" style="text-align:left"><a class="btn" href="{BASE_PATH}index.html">Ir para o início</a></p></div></div>')
     open(os.path.join(ROOT,'404.html'),'w',encoding='utf-8').write(page(BASE_PATH,'Página não encontrada · Avalon',c404,None,''))
+    ph=[('index.html','Início'),('racas.html','Raças'),('comparar.html','Raças')]+[(f'racas/{a}.html','Raças') for a,_ in RACAS]+[('glossario.html','Glossário')]
+    for k,pasta,nome,ic,desc,pags in SECOES:
+        ph.append((f'{pasta}/index.html',nome)); ph+=[(f'{pasta}/{sl}.html',nome) for sl,_,_ in pags]
+    gerar_busca(ph)
     verificar_links()
     print('ok',len(metas),'raças',totais)
 main()

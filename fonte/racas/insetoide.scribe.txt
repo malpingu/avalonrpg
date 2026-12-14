@@ -12,8 +12,8 @@ info (
 #Positivos
 Pode escolher um tipo de inseto para o personagem ser baseado na hora de sua criação; cada um concede bônus diferentes além de mudar sua aparência e funcionamento corporal:
 * **Libélula +20% Des e Sor / -20% For e Con / 75 HP** — Asas e Olhos Compostos que permitem visão 360° com detecção perfeita, deixando o personagem completamente imune a ser surpreendido (até mesmo por invisibilidade e ilusões), além de conceder uma precisão gigantesca.
-* **Besouro +20% For e Con / -20% Des e Sor/ 100 HP** — Asas, +10% de Resistência a Dano Fisico.
-* **Louva-Deus +20% For e Des / -20% Mag e Ego — Seus antebraços possuem garras que permitem rolar a ação "Agarrar" com DUPLA vantagem: fincando-as em um indivíduo, ele fica preso ao seu corpo, tendo que vencer um teste de força contra você para se soltar.
+* **Besouro +20% For e Con / -20% Des e Sor/ 100 HP** — Asas, +10% de Resistência a Dano Físico.
+* **Louva-Deus +20% For e Des / -20% Mag e Ego** — Seus antebraços possuem garras que permitem rolar a ação "Agarrar" com DUPLA vantagem: fincando-as em um indivíduo, ele fica preso ao seu corpo, tendo que vencer um teste de força contra você para se soltar.
 * **Abelha +10% Des e Ego / -10% For e Mag / 50 HP** — Absorver néctar de uma flor permite a produção de um mel especial que cura **20% do HP máximo** de quem consumir, podendo manter até **3 méis** no estoque corporal por vez (o mel estraga caso fique fora do corpo). Asas.
 * **Mariposa +10% Mag e Ego / -10% For e Con / 50 HP** —  Suas asas possuem um padrão hipnótico bizarro: seres que a olharem por mais de uma cena devem fazer um teste de EGOvsEGO, caso falhem entram em transe e perdem a razão, obedecendo ordens simples que não coloquem a própria vida em jogo; usar isso custa uma ação por turno de exibição. Um ser que superou o teste fica imune a esta habilidade pelo próximo dia.
 )

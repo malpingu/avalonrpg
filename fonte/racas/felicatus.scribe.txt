@@ -15,9 +15,9 @@ INFO (
 #Positivos
 
 * Felicatus são curiosos e sempre estão buscando novos assuntos para se especializar. A cada 1 nível, **aprenda uma nova perícia** e a cada 5, **aprimore o nível de uma perícia treinada até EXPERT**;
-* Felicatus tem reflexos muito superiores aos de outra raças, portanto **todas as suas ações tem o traço de [PRIORIDADE]**;
+* Felicatus têm reflexos muito superiores aos de outras raças, portanto **todas as suas ações têm o traço de [PRIORIDADE]**;
 * Acostumados a vida de viajantes, Felicatus cobrem o máximo de terreno no menor tempo possível. Eles possuem **VISÃO NOTURNA, DESLOCAMENTO MÉDIO e são capazes de guiar grupos em viagens noturnas, evitando os perigos da noite completamente;**
-* Felicatus são **automaticamente bem sucedidos em ações para manter o equilibrio e escalar**, além de não sofrerem dano em quedas de até **(2xDestreza em metros)**.
+* Felicatus são **automaticamente bem sucedidos em ações para manter o equilíbrio e escalar**, além de não sofrerem dano em quedas de até **(2xDestreza em metros)**.
 
 )
 
@@ -34,8 +34,8 @@ info (
 INFO (
 #NEUTROS
 
-* Felicatus enxergam mais do que deveriam, eles podem enxergar, interagir e causar dano diretamente em **espirítos, EGO! e similares (mesmo que estejam tentando se esconder)** sem a necessidade de fatores externos, mas isso também os torna muito mais vulneráveis a efeitos de possessão ou maldição vinda desses seres, **FALHANDO AUTOMATICAMENTE em testes do tipo**, então as vezes é melhor se fazer de doido;
-* Todo Felicatu desenvolve um vicio passional por **APOSTAS**, um Felicatu **NUNCA NEGA UMA APOSTA QUE TENHA A MINIMA CHANCE DE VENCER**, mas de algum modo eles conseguem virar as apostas ganhas ao seu favor, recebendo o **DOBRO do prêmio apostado**.
+* Felicatus enxergam mais do que deveriam, eles podem enxergar, interagir e causar dano diretamente em **espíritos, EGO! e similares (mesmo que estejam tentando se esconder)** sem a necessidade de fatores externos, mas isso também os torna muito mais vulneráveis a efeitos de possessão ou maldição vinda desses seres, **FALHANDO AUTOMATICAMENTE em testes do tipo**, então as vezes é melhor se fazer de doido;
+* Todo Felicatu desenvolve um vicio passional por **APOSTAS**, um Felicatu **NUNCA NEGA UMA APOSTA QUE TENHA A MÍNIMA CHANCE DE VENCER**, mas de algum modo eles conseguem virar as apostas ganhas ao seu favor, recebendo o **DOBRO do prêmio apostado**.
 
 )
 

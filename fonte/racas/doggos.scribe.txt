@@ -30,7 +30,7 @@ item (
 **Requisitos** Doggo, **UMA AÇÃO[a]** ou **REAÇÃO[R]**
 **Gatilho** Um aliado sofreu um dano que o levaria a 0 de HP ou caiu inconsciente por conta de outro efeito.
 O doggo percorre até **TRIPLO** do seu maior deslocamento para alcançar seu aliado, caso alcance ele então o leva até o local seguro mais próximo, livrando seu aliado e a si mesmo do efeito que ativou esta técnica.
-Sim, na teoria se multiplos aliados caírem você pode resgatar quantos suas ações permitirem
+Sim, na teoria se múltiplos aliados caírem você pode resgatar quantos suas ações permitirem
 -
 
 )
@@ -40,7 +40,7 @@ info (
 #Negativos
 
 * A parte dura de ser tão leal é enfrentar a perda, mesmo com breves interações, Doggos criam uma conexão que deixa toda perda mais difícil. Quando presencia a morte de um aliado (seja player, pet, invocação ou npc) que **não possui afinidade negativa**, o doggo entra em um estado de **LUTO**, sofrendo **DESVANTAGEM em todas as suas rolagens e falhando automaticamente em testes [MENTAIS] por 2 semanas (reais)**;
-* Os instintos primitivos de obediência ainda perduram. Um doggo recebe **DESVANTAGEM em rolagens contra efeitos que tentam controla-los**;
+* Os instintos primitivos de obediência ainda perduram. Um doggo recebe **DESVANTAGEM em rolagens contra efeitos que tentam controlá-los**;
 * Se um doggo está em uma instanciada sem aliado algum, ele sofre **-1 em todas as suas rolagens**.
 
 )

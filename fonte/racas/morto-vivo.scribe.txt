@@ -7,7 +7,7 @@ head (
 
 )
 INFO (
-#Mortos-Vivos tem 3 variações, especifique qual a sua entre:
+#Mortos-Vivos têm 3 variações, especifique qual a sua entre:
 # * Zumbi
 # * Esqueleto
 # * WIP
@@ -42,7 +42,7 @@ item (
 
 -
 
-**Requisitos** Zumbi, ???, Após ínicio do combate
+**Requisitos** Zumbi, ???, Após início do combate
 **Custo** 75 de mana, *UMA AÇÃO [A]*
 **Alcance** DISTÂNCIA PESSOAL
 Seu sangue flui de forma anômala em seus peitos vazios, dotado de uma cor negra do mais puro aspecto da morte. Em um momento de conflito, o zumbi endurece seu sangue em uma **[ARMA CONVENCIONAL]** ou **[ESCUDO]** com rank equivalente ao do personagem, este item possui **ESCALA 3 de SORTE** em **DANO** e **DEFESA**, além de causar dano **BIOLÓGICO ou PROFANO** (O que for mais vantajoso), essa arma perdura até o fim do combate.
@@ -55,7 +55,7 @@ Quando um inimigo sofre **2 golpes críticos** desta arma, o segundo ataque apli
 info (
 
 #Negativos
-* Zumbis são uma corrupção direta do divino, talvez apenas não mais do que demônios, e assim como eles, zumbis são caçados por todos os seres com traços **[DIVINOS]**. Um ser divino que julgar ter condições, enfrentará um zumbi assim que avista-lo, enquanto os fracos relatarão aos mais fortes ou fugirão.
+* Zumbis são uma corrupção direta do divino, talvez apenas não mais do que demônios, e assim como eles, zumbis são caçados por todos os seres com traços **[DIVINOS]**. Um ser divino que julgar ter condições, enfrentará um zumbi assim que avistá-lo, enquanto os fracos relatarão aos mais fortes ou fugirão.
 * Um zumbi é incapaz de usar itens ou magias com o elemento **[DIVINO]**, além de receber **+10% de dano adicional** desse elemento.
 * Embora a dor não seja mais preocupação, a fome é o maior inimigo de um morto. Ao iniciar uma narração, um zumbi tem **10 CENAS** (ou **5** caso em combate) para ingerir carne fresca, do contrário entrará em um estado **[DESCONTROLADO]** até saciar sua fome com ao menos 1kg de carne. Além de socialmente incapaz, neste estado o zumbi também está vulnerável a si mesmo, com cada **Erro Crítico**, aplicando **[DECEPAR]** em um membro aleatório seu.
 
@@ -141,7 +141,7 @@ head (
 )
 INFO (
 #Positivos
-* Sendo um ser incorpóreo, um espectro é **imune a dano fisico** e pode atravessar qualquer coisa que não esteja protegida por um efeito mágico. Seres vivos atravessados por Espectros ganham a condição de **[EXAUSTO]** por três turnos;
+* Sendo um ser incorpóreo, um espectro é **imune a dano físico** e pode atravessar qualquer coisa que não esteja protegida por um efeito mágico. Seres vivos atravessados por Espectros ganham a condição de **[EXAUSTO]** por três turnos;
 * Todas as Habilidades de um Espectro recebem o traço de **[ESPIRITUAL]**, com seu dano, defesa, buffs e debuffs sendo capazes de interagir com seres espirituais;
 * A consciência de um Espectro flutua entre o limiar, permitindo uma rápida **REAÇÃO[R]**. Todo Espectro possui **DUAS REAÇÕES[r][R]** por turno.
 

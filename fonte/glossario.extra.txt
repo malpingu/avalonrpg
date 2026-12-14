@@ -1,0 +1,25 @@
+// GLOSSÁRIO — definições extras
+// O site já monta o glossário sozinho com o que está escrito na página de Condições e em Combate
+// (linhas no formato:  * **[Termo]** — explicação).
+// Para acrescentar ou trocar uma definição, escreva aqui uma linha no formato:
+//     [TERMO] — explicação
+// Para agrupar, use uma linha de título:   ## Nome do grupo
+// Linhas que começam com // são comentários e são ignoradas.
+// Termos abaixo ainda SEM explicação no texto de Avalon (apague o // e complete para ativar):
+
+## Distâncias e alcance
+[DESLOCAMENTO PADRÃO] — Deslocamento funciona como distância: o padrão equivale à Distância Padrão (Atributo × 2 metros), usando Destreza (ou Mag sob voo mágico e similares).
+[DESLOCAMENTO EXTREMO] — Deslocamento funciona como distância: o extremo equivale à Distância Extrema (Atributo × 5 metros).
+
+## Termos de jogo
+// [PRIORIDADE] —
+// [MAGIA] —
+// [CORPO-A-CORPO] —
+// [INDETECTÁVEL] —
+// [DESCONTROLADO] —
+// [FRENESI] —
+// [CARGA DE FRENESI] —
+// [ENERGIA NATURAL] —
+
+## Tipos de dano
+// [VENENO] —

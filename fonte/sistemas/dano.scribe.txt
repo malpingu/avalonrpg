@@ -1,0 +1,39 @@
+title (
+    AVALON - SISTEMA
+)
+head (
+## DANO E ELEMENTOS NO RPG ((+Dano e Elementos))
+-
+Dano reduz seu HP e possui um "elemento", sendo basicamente o seu tipo e o que ele representa em relação a reações elementais, defesa e afinidades, sendo divididos entre Simples e Complexos:
+)
+
+info (
+# Elementos Simples
+
+Sua função é infligir um tipo de dano, sem efeitos secundários, isso não implica em não provocar efeitos de afinidade ou reações elementais por fatores externos.
+
+Eles são:
+
+* Físico
+* Mágico
+* Flamejante
+* Elétrico
+* Geo
+* Congelante
+)
+
+|
+
+rules (
+# Elementos Complexos
+
+Raros e com efeitos secundários, danos complexos são caros de se manter mas raros de se achar resistência.
+
+São eles:
+
+* **[Explosão]** — Inflige o *dobro* de dano final em estruturas e objetos, e 1.3× final em todo o resto.
+* **[Biológico]** — Cada instância de dano biológico infligida drena 5% da estamina do alvo.
+* **[Espiritual]** — Cada instância de dano espiritual infligida drena 5% da mana do alvo.
+* **[Divino]** — Cada instância de dano divino infligido tem 10% de chance de SELAR o uso de habilidades ativas no turno que o dano foi infligido.
+* **[Profano]** — Cada instância de dano profano infligido tem 10% de chance de causar uma condição negativa aleatória no turno que o dano foi infligido.
+)

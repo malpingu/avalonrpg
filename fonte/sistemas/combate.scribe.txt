@@ -72,7 +72,7 @@ Para por um momento e analisa um alvo a qual esteja vendo, obtendo **+1 na próx
 
 Modificadores se referem aos bônus aditivos em rolagens (+1). Toda ação no RPG tem a interferência direta de algum atributo, sendo assim aumentar um atributo inevitavelmente aumentará alguma rolagem sua, com você **recebendo um bônus de +1 em suas rolagens com um atributo a cada 10 pontos investidos nele, incluindo perícias**.
 
-**CA** ou **CLASSE DE ARMADURA** é o valor que um atacante necessita alcançar no D20 para acertar seu golpe, sua CA é igual a **10 + [Nível] + [Mod. de Des] + [Bônus de pericia de Armadura] + [Bônus de pericia de Escudo/Capa]**.
+**CA** ou **CLASSE DE ARMADURA** é o valor que um atacante necessita alcançar no D20 para acertar seu golpe, sua CA é igual a **10 + [Nível] + [Mod. de Des] + [Bônus de perícia de Armadura] + [Bônus de perícia de Escudo/Capa]**.
 
 ![Combate2](https://i.pinimg.com/736x/66/6e/00/666e00c8c7fa9640867cafd67068a631.jpg)
 

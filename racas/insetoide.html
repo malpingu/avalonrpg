@@ -2,27 +2,182 @@
 <title>Insetoide · Avalon</title><meta name="description" content="Raça Insetoide do RPG Avalon">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Marcellus&family=Figtree:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap">
 <link rel="stylesheet" href="../assets/theme.css">
-<script>try{var t=localStorage.getItem('tema')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');document.documentElement.dataset.theme=t}catch(e){}</script></head>
-<body><aside class="rail"><a href="../index.html" aria-label="Início"><svg class="crest"><use href="../assets/sprite.svg#crest"/></svg></a><a class="nv on" href="../racas.html"><span class="m"><svg class="ic"><use href="../assets/sprite.svg#i-helmet"/></svg></span>Raças</a><a class="nv" href="../origens/index.html"><span class="m"><svg class="ic"><use href="../assets/sprite.svg#i-wand"/></svg></span>Origens</a><a class="nv" href="../sistemas/index.html"><span class="m"><svg class="ic"><use href="../assets/sprite.svg#i-swords"/></svg></span>Sistemas</a><a class="nv" href="../mundo/index.html"><span class="m"><svg class="ic"><use href="../assets/sprite.svg#i-map-2"/></svg></span>O mundo</a></aside><button class="theme" id="tema" type="button" aria-label="Alternar tema"><svg class="ic"><use href="../assets/sprite.svg#i-moon"/></svg><span>Tema escuro</span></button>
-<main><div class="crumbs"><a href="../racas.html">Raças</a> / Insetoide</div><section class="hero" id="insetide"><div class="ht"><h1 class="hname">Insetóide</h1><div class="chips"><span class="chip n"><svg class="ic"><use href="../assets/sprite.svg#i-heart"/></svg>HP Base Variável</span><span class="chip n"><svg class="ic"><use href="../assets/sprite.svg#i-circle-dot"/></svg>Variável</span></div><div class="lead"><p>"Bzzzzzzzzzz <em>procede a voar em direção a luz</em>"</p></div></div><div class="portrait"><img referrerpolicy="no-referrer" alt="Arte: Insetóide" src="https://i.imgur.com/NbOKJXR.png" onerror="this.style.display='none'"><span class="plate">Insetóide</span></div></section><div class="cols c3"><div class="panel col g"><h2><svg class="ic"><use href="../assets/sprite.svg#i-circle-plus"/></svg>Positivos</h2><div class="md"><p>Pode escolher um tipo de inseto para o personagem ser baseado na hora de sua criação; cada um concede bônus diferentes além de mudar sua aparência e funcionamento corporal:
-* <strong>Libélula +20% Des e Sor / -20% For e Con / 75 HP</strong> — Asas e Olhos Compostos que permitem visão 360° com detecção perfeita, deixando o personagem completamente imune a ser surpreendido (até mesmo por invisibilidade e ilusões), além de conceder uma precisão gigantesca.
-* <strong>Besouro +20% For e Con / -20% Des e Sor/ 100 HP</strong> — Asas, +10% de Resistência a Dano Fisico.
-* <strong>Louva-Deus +20% For e Des / -20% Mag e Ego — Seus antebraços possuem garras que permitem rolar a ação "Agarrar" com DUPLA vantagem: fincando-as em um indivíduo, ele fica preso ao seu corpo, tendo que vencer um teste de força contra você para se soltar.
-* </strong>Abelha +10% Des e Ego / -10% For e Mag / 50 HP<strong> — Absorver néctar de uma flor permite a produção de um mel especial que cura </strong>20% do HP máximo<strong> de quem consumir, podendo manter até </strong>3 méis<strong> no estoque corporal por vez (o mel estraga caso fique fora do corpo). Asas.
-* </strong>Mariposa +10% Mag e Ego / -10% For e Con / 50 HP** —  Suas asas possuem um padrão hipnótico bizarro: seres que a olharem por mais de uma cena devem fazer um teste de EGOvsEGO, caso falhem entram em transe e perdem a razão, obedecendo ordens simples que não coloquem a própria vida em jogo; usar isso custa uma ação por turno de exibição. Um ser que superou o teste fica imune a esta habilidade pelo próximo dia.</p></div></div><div class="panel col x"><div class="md"><ul>
+<script>try{var t=localStorage.getItem('tema')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');document.documentElement.dataset.theme=t;}catch(e){}</script></head>
+<body><svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><symbol id="i-heart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+  <path d="M19.5 12.572l-7.5 7.428l-7.5 -7.428a5 5 0 1 1 7.5 -6.566a5 5 0 1 1 7.5 6.572" />
+</symbol><symbol id="i-droplet" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+  <path d="M7.502 19.423c2.602 2.105 6.395 2.105 8.996 0c2.602 -2.105 3.262 -5.708 1.566 -8.546l-4.89 -7.26c-.42 -.625 -1.287 -.803 -1.936 -.397a1.376 1.376 0 0 0 -.41 .397l-4.893 7.26c-1.695 2.838 -1.035 6.441 1.567 8.546" />
+</symbol><symbol id="i-bolt" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+  <path d="M13 3l0 7l6 0l-8 11l0 -7l-6 0l8 -11" />
+</symbol><symbol id="i-sword" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+  <path d="M20 4v5l-9 7l-4 4l-3 -3l4 -4l7 -9l5 0" />
+  <path d="M6.5 11.5l6 6" />
+</symbol><symbol id="i-shield" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+  <path d="M12 3a12 12 0 0 0 8.5 3a12 12 0 0 1 -8.5 15a12 12 0 0 1 -8.5 -15a12 12 0 0 0 8.5 -3" />
+</symbol><symbol id="i-book" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+  <path d="M3 19a9 9 0 0 1 9 0a9 9 0 0 1 9 0" />
+  <path d="M3 6a9 9 0 0 1 9 0a9 9 0 0 1 9 0" />
+  <path d="M3 6l0 13" />
+  <path d="M12 6l0 13" />
+  <path d="M21 6l0 13" />
+</symbol><symbol id="i-map-2" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+  <path d="M12 18.5l-3 -1.5l-6 3v-13l6 -3l6 3l6 -3v7.5" />
+  <path d="M9 4v13" />
+  <path d="M15 7v5.5" />
+  <path d="M21.121 20.121a3 3 0 1 0 -4.242 0c.418 .419 1.125 1.045 2.121 1.879c1.051 -.89 1.759 -1.516 2.121 -1.879" />
+  <path d="M19 18v.01" />
+</symbol><symbol id="i-wand" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+  <path d="M6 21l15 -15l-3 -3l-15 15l3 3" />
+  <path d="M15 6l3 3" />
+  <path d="M9 3a2 2 0 0 0 2 2a2 2 0 0 0 -2 2a2 2 0 0 0 -2 -2a2 2 0 0 0 2 -2" />
+  <path d="M19 13a2 2 0 0 0 2 2a2 2 0 0 0 -2 2a2 2 0 0 0 -2 -2a2 2 0 0 0 2 -2" />
+</symbol><symbol id="i-circle-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+  <path d="M3 12a9 9 0 1 0 18 0a9 9 0 0 0 -18 0" />
+  <path d="M9 12h6" />
+  <path d="M12 9v6" />
+</symbol><symbol id="i-circle-minus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+  <path d="M3 12a9 9 0 1 0 18 0a9 9 0 1 0 -18 0" />
+  <path d="M9 12l6 0" />
+</symbol><symbol id="i-circle-dot" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+  <path d="M11 12a1 1 0 1 0 2 0a1 1 0 1 0 -2 0" />
+  <path d="M3 12a9 9 0 1 0 18 0a9 9 0 1 0 -18 0" />
+</symbol><symbol id="i-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+  <path d="M8 12a4 4 0 1 0 8 0a4 4 0 1 0 -8 0" />
+  <path d="M3 12h1m8 -9v1m8 8h1m-9 8v1m-6.4 -15.4l.7 .7m12.1 -.7l-.7 .7m0 11.4l.7 .7m-12.1 -.7l-.7 .7" />
+</symbol><symbol id="i-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+  <path d="M12 3c.132 0 .263 0 .393 0a7.5 7.5 0 0 0 7.92 12.446a9 9 0 1 1 -8.313 -12.454l0 .008" />
+</symbol><symbol id="i-ruler-2" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+  <path d="M17 3l4 4l-14 14l-4 -4l14 -14" />
+  <path d="M16 7l-1.5 -1.5" />
+  <path d="M13 10l-1.5 -1.5" />
+  <path d="M10 13l-1.5 -1.5" />
+  <path d="M7 16l-1.5 -1.5" />
+</symbol><symbol id="i-users" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+  <path d="M5 7a4 4 0 1 0 8 0a4 4 0 1 0 -8 0" />
+  <path d="M3 21v-2a4 4 0 0 1 4 -4h4a4 4 0 0 1 4 4v2" />
+  <path d="M16 3.13a4 4 0 0 1 0 7.75" />
+  <path d="M21 21v-2a4 4 0 0 0 -3 -3.85" />
+</symbol><symbol id="i-compass" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+  <path d="M8 16l2 -6l6 -2l-2 6l-6 2" />
+  <path d="M3 12a9 9 0 1 0 18 0a9 9 0 1 0 -18 0" />
+  <path d="M12 3l0 2" />
+  <path d="M12 19l0 2" />
+  <path d="M3 12l2 0" />
+  <path d="M19 12l2 0" />
+</symbol><symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+  <path d="M5 12l5 5l10 -10" />
+</symbol><symbol id="i-helmet" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+  <path d="M12 4a9 9 0 0 1 5.656 16h-11.312a9 9 0 0 1 5.656 -16" />
+  <path d="M20 9h-8.8a1 1 0 0 0 -.968 1.246c.507 2 1.596 3.418 3.268 4.254c2 1 4.333 1.5 7 1.5" />
+</symbol><symbol id="i-bow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+  <path d="M17 3h4v4" />
+  <path d="M21 3l-15 15" />
+  <path d="M3 18h3v3" />
+  <path d="M16.5 20c1.576 -1.576 2.5 -4.095 2.5 -6.5c0 -4.81 -3.69 -8.5 -8.5 -8.5c-2.415 0 -4.922 .913 -6.5 2.5l12.5 12.5" />
+</symbol><symbol id="i-swords" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+  <path d="M21 3v5l-11 9l-4 4l-3 -3l4 -4l9 -11l5 0" />
+  <path d="M5 13l6 6" />
+  <path d="M14.32 17.32l3.68 3.68l3 -3l-3.365 -3.365" />
+  <path d="M10 5.5l-2 -2.5h-5v5l3 2.5" />
+</symbol><symbol id="i-arrow-left" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+  <path d="M5 12l14 0" />
+  <path d="M5 12l6 6" />
+  <path d="M5 12l6 -6" />
+</symbol><symbol id="i-arrow-right" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+  <path d="M5 12l14 0" />
+  <path d="M13 18l6 -6" />
+  <path d="M13 6l6 6" />
+</symbol><symbol id="i-hourglass" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+  <path d="M6.5 7h11" />
+  <path d="M6.5 17h11" />
+  <path d="M6 20v-2a6 6 0 1 1 12 0v2a1 1 0 0 1 -1 1h-10a1 1 0 0 1 -1 -1" />
+  <path d="M6 4v2a6 6 0 1 0 12 0v-2a1 1 0 0 0 -1 -1h-10a1 1 0 0 0 -1 1" />
+</symbol><symbol id="i-target" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+  <path d="M11 12a1 1 0 1 0 2 0a1 1 0 1 0 -2 0" />
+  <path d="M7 12a5 5 0 1 0 10 0a5 5 0 1 0 -10 0" />
+  <path d="M3 12a9 9 0 1 0 18 0a9 9 0 1 0 -18 0" />
+</symbol><symbol id="i-photo" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+  <path d="M15 8h.01" />
+  <path d="M3 6a3 3 0 0 1 3 -3h12a3 3 0 0 1 3 3v12a3 3 0 0 1 -3 3h-12a3 3 0 0 1 -3 -3v-12" />
+  <path d="M3 16l5 -5c.928 -.893 2.072 -.893 3 0l5 5" />
+  <path d="M14 14l1 -1c.928 -.893 2.072 -.893 3 0l3 3" />
+</symbol><symbol id="i-external-link" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+  <path d="M12 6h-6a2 2 0 0 0 -2 2v10a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-6" />
+  <path d="M11 13l9 -9" />
+  <path d="M15 4h5v5" />
+</symbol><symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+  <path d="M3 12a9 9 0 1 0 18 0a9 9 0 0 0 -18 0" />
+  <path d="M12 7v5l3 3" />
+</symbol><symbol id="i-dice" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+  <path d="M3 5a2 2 0 0 1 2 -2h14a2 2 0 0 1 2 2v14a2 2 0 0 1 -2 2h-14a2 2 0 0 1 -2 -2v-14" />
+  <path d="M8 8.5a.5 .5 0 1 0 1 0a.5 .5 0 1 0 -1 0" fill="currentColor" />
+  <path d="M15 8.5a.5 .5 0 1 0 1 0a.5 .5 0 1 0 -1 0" fill="currentColor" />
+  <path d="M15 15.5a.5 .5 0 1 0 1 0a.5 .5 0 1 0 -1 0" fill="currentColor" />
+  <path d="M8 15.5a.5 .5 0 1 0 1 0a.5 .5 0 1 0 -1 0" fill="currentColor" />
+</symbol><symbol id="i-search" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+  <path d="M3 10a7 7 0 1 0 14 0a7 7 0 1 0 -14 0" />
+  <path d="M21 21l-6 -6" />
+</symbol><symbol id="i-x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+  <path d="M18 6l-12 12" />
+  <path d="M6 6l12 12" />
+</symbol><symbol id="i-palette" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+  <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+  <path d="M12 21a9 9 0 0 1 0 -18c4.97 0 9 3.582 9 8c0 1.06 -.474 2.078 -1.318 2.828c-.844 .75 -1.989 1.172 -3.182 1.172h-2.5a2 2 0 0 0 -1 3.75a1.3 1.3 0 0 1 -1 2.25" />
+  <path d="M7.5 10.5a1 1 0 1 0 2 0a1 1 0 1 0 -2 0" />
+  <path d="M11.5 7.5a1 1 0 1 0 2 0a1 1 0 1 0 -2 0" />
+  <path d="M15.5 10.5a1 1 0 1 0 2 0a1 1 0 1 0 -2 0" />
+</symbol><symbol id="crest" viewBox="0 0 200 200"><g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><circle cx="100" cy="100" r="95" stroke-width="2.6"/><circle cx="100" cy="100" r="87" stroke-width="1"/><path d="M100 172V40"/><path d="M100 40l-5-8 5-10 5 10z" fill="currentColor"/><path d="M100 150C112 144 124 140 138 128"/><path d="M100 126C112 118 122 108 134 94"/><path d="M100 104C110 96 116 84 116 68"/><path d="M100 84C106 76 108 64 104 52"/><path d="M100 168C108 172 120 174 134 172"/><path d="M100 160C106 166 114 172 122 182"/><g fill="currentColor" stroke="none"><circle cx="138" cy="128" r="4.5"/><circle cx="134" cy="94" r="4.5"/><circle cx="116" cy="68" r="4.5"/><circle cx="104" cy="52" r="3.5"/><circle cx="134" cy="172" r="3.5"/></g><g transform="translate(200 0) scale(-1 1)"><path d="M100 150C112 144 124 140 138 128"/><path d="M100 126C112 118 122 108 134 94"/><path d="M100 104C110 96 116 84 116 68"/><path d="M100 84C106 76 108 64 104 52"/><path d="M100 168C108 172 120 174 134 172"/><path d="M100 160C106 166 114 172 122 182"/><g fill="currentColor" stroke="none"><circle cx="138" cy="128" r="4.5"/><circle cx="134" cy="94" r="4.5"/><circle cx="116" cy="68" r="4.5"/><circle cx="104" cy="52" r="3.5"/><circle cx="134" cy="172" r="3.5"/></g></g></g></symbol></svg><aside class="rail"><a href="../index.html" aria-label="Início"><img class="crest" src="../assets/avalon-icone.webp" alt="Avalon"></a><a class="nv on" href="../racas.html"><span class="m"><svg class="ic"><use href="#i-helmet"/></svg></span>Raças</a><a class="nv" href="../origens/index.html"><span class="m"><svg class="ic"><use href="#i-wand"/></svg></span>Origens</a><a class="nv" href="../sistemas/index.html"><span class="m"><svg class="ic"><use href="#i-swords"/></svg></span>Sistemas</a><a class="nv" href="../mundo/index.html"><span class="m"><svg class="ic"><use href="#i-map-2"/></svg></span>O mundo</a><a class="nv" href="../glossario.html"><span class="m"><svg class="ic"><use href="#i-book"/></svg></span>Glossário</a></aside><div class="toolbar"><button class="theme busca-btn" id="abrir-busca" type="button" aria-label="Buscar no site"><svg class="ic"><use href="#i-search"/></svg><span>Buscar</span><kbd>Ctrl K</kbd></button><button class="theme" id="tema" type="button" aria-label="Alternar tema"><svg class="ic"><use href="#i-moon"/></svg><span>Tema escuro</span></button></div>
+<main><div class="crumbrow"><div class="crumbs"><a href="../racas.html">Raças</a> / Insetoide</div><div class="rjump"><a class="rn" href="anjo.html" aria-label="Raça anterior: Anjo"><svg class="ic"><use href="#i-arrow-left"/></svg></a><label><span>Trocar de raça</span><select class="rj" aria-label="Ir para outra raça"><option value="analogo.html">Análogo</option><option value="humano.html">Humano</option><option value="demi-humano.html">Demi-Humano</option><option value="elfo.html">Elfo</option><option value="fada.html">Fada</option><option value="gigante.html">Gigante</option><option value="anao.html">Anão</option><option value="construtos.html">Construtos</option><option value="cog-heads.html">Cog Heads</option><option value="makaianos.html">Makaianos</option><option value="metamorfo.html">Metamorfo</option><option value="goblin.html">Goblin</option><option value="morto-vivo.html">Morto-Vivo</option><option value="hexe.html">Hexe</option><option value="kobold.html">Kobold</option><option value="anjo.html">Anjo</option><option value="insetoide.html" selected>Insetoide</option><option value="lobisomem.html">Lobisomem</option><option value="rakshasa.html">Rakshasa</option><option value="demonios.html">Demônios</option><option value="doggos.html">Doggos</option><option value="slime.html">Slime</option><option value="felicatus.html">Felicatus</option><option value="duende-polar.html">Duende Polar</option></select></label><a class="rn" href="lobisomem.html" aria-label="Próxima raça: Lobisomem"><svg class="ic"><use href="#i-arrow-right"/></svg></a><a class="rn cmpl" href="../comparar.html">Comparar</a></div></div><section class="hero" id="insetoide"><div class="ht"><h1 class="hname">Insetóide</h1><div class="chips"><span class="chip n"><svg class="ic"><use href="#i-heart"/></svg>HP Base Variável</span><span class="chip n"><svg class="ic"><use href="#i-circle-dot"/></svg>Variável</span><span class="chip x"><svg class="ic"><use href="#i-circle-dot"/></svg>Sem habilidade racial</span></div><div class="lead"><p>"Bzzzzzzzzzz <em>procede a voar em direção a luz</em>"</p></div></div><div class="portrait"><img referrerpolicy="no-referrer" alt="Arte: Insetóide" src="https://i.imgur.com/NbOKJXR.png" onerror="this.style.display='none'"><span class="plate">Insetóide</span></div></section><div class="cols c3"><div class="panel col g"><h2><svg class="ic"><use href="#i-circle-plus"/></svg>Positivos</h2><div class="md"><p>Pode escolher um tipo de inseto para o personagem ser baseado na hora de sua criação; cada um concede bônus diferentes além de mudar sua aparência e funcionamento corporal:</p>
+<ul>
+<li><strong>Libélula +20% Des e Sor / -20% For e Con / 75 HP</strong> — Asas e Olhos Compostos que permitem visão 360° com detecção perfeita, deixando o personagem completamente imune a ser surpreendido (até mesmo por invisibilidade e ilusões), além de conceder uma precisão gigantesca.</li>
+<li><strong>Besouro +20% For e Con / -20% Des e Sor/ 100 HP</strong> — Asas, +10% de Resistência a Dano Físico.</li>
+<li><strong>Louva-Deus +20% For e Des / -20% Mag e Ego</strong> — Seus antebraços possuem garras que permitem rolar a ação "Agarrar" com DUPLA vantagem: fincando-as em um indivíduo, ele fica preso ao seu corpo, tendo que vencer um teste de força contra você para se soltar.</li>
+<li><strong>Abelha +10% Des e Ego / -10% For e Mag / 50 HP</strong> — Absorver néctar de uma flor permite a produção de um mel especial que cura <strong>20% do HP máximo</strong> de quem consumir, podendo manter até <strong>3 méis</strong> no estoque corporal por vez (o mel estraga caso fique fora do corpo). Asas.</li>
+<li><strong>Mariposa +10% Mag e Ego / -10% For e Con / 50 HP</strong> —  Suas asas possuem um padrão hipnótico bizarro: seres que a olharem por mais de uma cena devem fazer um teste de EGOvsEGO, caso falhem entram em transe e perdem a razão, obedecendo ordens simples que não coloquem a própria vida em jogo; usar isso custa uma ação por turno de exibição. Um ser que superou o teste fica imune a esta habilidade pelo próximo dia.</li>
+</ul></div></div><div class="panel col x"><div class="md"><ul>
 <li><strong>Formiga +10% Con e Ego / -10% Des e Mag / 75 HP</strong> — Tem acesso à ação "Ajudar", utilizável em qualquer aliado em distância Corpo-a-Corpo, dando apoio moral e aumentando o dano dele em <strong>20% até o final da próxima cena</strong>.</li>
 <li><strong>Vespa +10% For e Con / -10% Mag e Sor / 75 HP</strong> — Asas. Ao entrar em combate, defina um inimigo como alvo, você só pode atacar aquele indivíduo e precisa exaurir toda sua movimentação para se aproximar dele em todos os turnos, mas em troca o dano final de ações de ataque contra o alvo é aumentado em <strong>1.5x</strong>. Possui um ferrão reutilizável que aplica dano com escala 3 em FORÇA, além de um veneno que dura 3 turnos, causando <strong>5% da vida máxima</strong> do alvo como <span class="kw">[DANO BIOLÓGICO]</span> no começo de cada turno dele. Inimigos envenenados ficam imunes ao veneno por 3 turnos após o fim dele.</li>
 <li>Todos os Insetóides possuem um <strong>exoesqueleto</strong> que concede redução de <strong>10% de todos os tipos de dano</strong>; pode ejetar o exoesqueleto como defesa contra um golpe. Se regenera após cinco turnos caso seja quebrado ou ejetado.</li>
 <li>Todo Insetóide tem a capacidade de sofrer <strong>metamorfose</strong> e ultrapassar para uma forma superior, adquirindo características cada vez mais evoluídas baseadas em outra raça, conseguindo adquirir um traço positivo dessa raça. Para isso, precisa obter experiência suficiente vencendo um combate letal contra um indivíduo daquela raça <strong>3 vezes</strong>, comendo o corpo do derrotado em cada uma dessas vezes. Ao atingir os requisitos, precisará pausar por algumas horas de RPG para se prender em um casulo e sofrer a metamorfose após consumir os três corpos.</li>
-</ul></div></div><div class="panel col b"><h2><svg class="ic"><use href="../assets/sprite.svg#i-circle-minus"/></svg>Negativos</h2><div class="md"><ul>
+</ul></div></div><div class="panel col b"><h2><svg class="ic"><use href="#i-circle-minus"/></svg>Negativos</h2><div class="md"><ul>
 <li>Outras raças costumam ter certo receio de interagir com Insetóides devido à sua aparência e estilo de vida; por isso, toda troca ou compra com um indivíduo que não seja Insetóide custa <strong>50% a mais</strong>, ou itens vendidos por <strong>50% a menos</strong>.</li>
 <li>O corpo de todo Insetóide é extremamente ineficiente em gasto energético, devem comer após todo combate ou situação física intensa para se manterem íntegros. Caso não consigam comer, ficam letárgicos, perdendo <strong>50% dos atributos totais</strong> até comerem.</li>
 <li>Por padrão, ainda possuem certos instintos bestiais primitivos, sendo o principal a necessidade de seguir luzes fortes (não ocorre com o sol) independente do que aconteça, sendo atraídos por tochas à noite, magias de fogo e similares, andando de forma descontrolada até essas fontes de luz. Caso sofra dano de uma fonte de luz (como literalmente andar até uma bola de fogo), pode ignorar aquela fonte por um dia.</li>
-</ul></div></div><div class="panel col n"><h2><svg class="ic"><use href="../assets/sprite.svg#i-circle-dot"/></svg>Neutros</h2><div class="md"><ul>
+</ul></div></div><div class="panel col n"><h2><svg class="ic"><use href="#i-circle-dot"/></svg>Neutros</h2><div class="md"><ul>
 <li>Conseguem falar com todos os insetos, normais ou místicos, que obedecerão seus comandos, mas exigem recompensa após terminarem suas ações, sendo comida a mais apropriada.</li>
 <li>Conseguem comer coisas baseadas em celulose e plantas, como grama e afins, mas são extremamente propícios a cair em contramedidas das próprias plantas contra insetos (veneno de eucalipto, ardência de pimenta e afins), recebendo desvantagem em testes para resistir a esses efeitos.</li>
 </ul></div></div></div><section class="panel prose md"><h3>EXEMPLOS DE INSETÓIDES:</h3>
 <p><img referrerpolicy="no-referrer" loading="lazy" alt="Insetóide" src="https://i.imgur.com/LNe6PIC.png" />
 <img referrerpolicy="no-referrer" loading="lazy" alt="Insetóide" src="https://i.imgur.com/A1A1dbn.png" />
 <img referrerpolicy="no-referrer" loading="lazy" alt="Insetóide" src="https://i.imgur.com/CdsvoLZ.png" />
-<img referrerpolicy="no-referrer" loading="lazy" alt="Insetóide" src="https://i.imgur.com/AS3CT7W.png" /></p></section><div class="pager"><a class="panel" href="anjo.html"><svg class="ic"><use href="../assets/sprite.svg#i-arrow-left"/></svg><span><small>Anterior</small>Anjo</span></a><a class="panel nx" href="lobisomem.html"><span><small>Próxima</small>Lobisomem</span><svg class="ic"><use href="../assets/sprite.svg#i-arrow-right"/></svg></a></div></main><script src="../assets/site.js"></script></body></html>
+<img referrerpolicy="no-referrer" loading="lazy" alt="Insetóide" src="https://i.imgur.com/AS3CT7W.png" /></p></section><p class="semhab">Esta raça não tem habilidade racial registrada. Bônus e penalidades estão no topo da página.</p><div class="pager"><a class="panel" href="anjo.html"><svg class="ic"><use href="#i-arrow-left"/></svg><span><small>Anterior</small>Anjo</span></a><a class="panel nx" href="lobisomem.html"><span><small>Próxima</small>Lobisomem</span><svg class="ic"><use href="#i-arrow-right"/></svg></a></div></main><script>window.AV_BASE="../"</script><script src="../assets/busca-index.js"></script><script src="../assets/site.js"></script></body></html>

@@ -1,0 +1,96 @@
+title (
+    RAÇAS DE AVALON
+)
+
+head (
+## Duendes Polares - 50 HP Base
+###+20% Des e +10% Ego
+#-30% Mag
+
+_Duendes Polares chegaram ao Nexus junto à região de Antory, já sendo seres desligados do Natal pelo infortúnio que aconteceu com Noel em seu reino natal. Apesar de ainda manterem suas tradições, as circunstâncias os obrigaram a criar uma organização própria chamada de B. Corp. (até hoje não se sabe o que o B quer dizer)._
+
+|
+![Capa](https://i.pinimg.com/736x/48/ef/dc/48efdcf08b591c52f26a574bb66a51a2.jpg)
+)
+
+INFO (
+#Positivos
+
+**The Gunslinger**
+
+* _Ao perder a força da magia natalina em seus seres, graças à morte de Noel, os Duendes tiveram que se virar no bioma hostil dos polos, levando-os a aprender a usar armas e a passar esse estilo de geração em geração, dando a eles a perícia de armas no nível [Expert]._
+* _Viver usando armas também lhes concedeu uma habilidade natural da espécie, um surto de adrenalina que os permite fazer um:_
+
+)
+
+item (
+# Festival de Balas
+## HABILIDADE 1
+-
+;MUNDANO,TECNOLOGIA,BALÍSTICA
+-
+**Custos**
+
+* 3 ações
+* 50% da Stamina máxima
+* A arma usada neste surto fica incapacitada para uso pelo resto do combate.
+
+_O duende polar utiliza sua arma com o máximo de poderio balístico que consegue, descarregando seu pente em um único turno, partindo para um tudo ou nada._
+-
+)
+
+|
+
+INFO (
+#Negativos
+
+**Receptáculos Vazios**
+
+* _A ausência de seu criador transformou a todos em cascas vazias, tornando-os suscetíveis a possessões, além de terem sempre desvantagem em qualquer teste envolvendo magia ou o sobrenatural que não possa ser feito com seu físico (observação ou estudos sobre magia não entram neste caso, por serem algo teórico). A limitação não para aí: Duendes NÃO PODEM ter origem Sobrenatural ou de Artefato, dadas as suas naturezas místicas._
+
+)
+
+INFO (
+#Neutros
+
+**Caixas de Munições Resolvem Qualquer Problema.**
+
+* _Por padrão, todo Duende Polar tem bem menos mana que a maioria dos seres (sendo ÷3 da mana total); em contrapartida, sua estamina total é dobrada. O Duende só pode ter skills voltadas a ações físicas sem muito teor sobrenatural, com uma pequena exceção._
+
+)
+
+/
+
+item (
+# Caixa de Munições
+## ACESSÓRIO
+-
+;ACESSÓRIO
+-
+**Slots** 3
+
+**Habilidade 1: Dimensional Bag**
+
+**Custo** 1 ação para puxar a maleta; 1 reação para puxar a arma ou trocá-la.
+
+_Com o último resquício de magia, os Duendes usaram tecnomagia para simular o saco de presentes do Papai Noel em formato de uma maleta. Esta pode guardar todas as suas armas, além de possuir um arsenal "infinito" de munições; porém, elas precisam de um tempo para voltar._
+
+**Habilidade 1: Balas! Balas! Balas!**
+
+_A principal capacidade da maleta é recarregar as munições de sua party. As balas são infinitas, mas a quantidade que se pode tirar é limitada, podendo recarregar todas as munições da party com uma ação. Uma vez feito, as balas convencionais acabam e é preciso esperar o fim do combate e realizar um descanso longo para que elas voltem. Caso não faça, restam as reservas; elas causam metade do multiplicador de dano da arma._
+-
+)
+
+=
+
+#EXEMPLOS DE DUENDES POLARES:
+
+![Duende Polar](https://i.pinimg.com/736x/64/75/9f/64759f04dd5be3b38bf99a4f3cc8cd59.jpg)
+
+![Duende Polar](https://i.pinimg.com/736x/96/24/2e/96242e255edab131f5d4faf5d1d12d12.jpg)
+
+|
+
+![Duende Polar](https://i.pinimg.com/1200x/fe/2e/b3/fe2eb37c447576422267884c95808429.jpg)
+
+![Duende Polar](https://i.pinimg.com/736x/d7/f0/30/d7f0309e21a8ab709118f9a8859aa2f6.jpg)

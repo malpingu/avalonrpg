@@ -14,8 +14,8 @@ head (
 INFO (
 #Positivos
 
-* Kobolds receberam a benção do deus viajante, se tornando capazes de sobreviver passivamente a qualquer ambiente. Você se torna **IMUNE A EFEITOS AMBIENTAIS NATURAIS**, desde o calor e cinzas de um vulcão até o vácuo do espaço.
-* Um Kobold só é visto ao se revelar ou se a criatura desejar ver Kobolds. Até tomar **QUALQUER AÇÃO** direcionada a um ou mais seres, você é **[INDETECTÁVEL]** para eles. Aqueles que veêm o Kobold pela primeira vez se tornam imunes a isso;
+* Kobolds receberam a bênção do deus viajante, se tornando capazes de sobreviver passivamente a qualquer ambiente. Você se torna **IMUNE A EFEITOS AMBIENTAIS NATURAIS**, desde o calor e cinzas de um vulcão até o vácuo do espaço.
+* Um Kobold só é visto ao se revelar ou se a criatura desejar ver Kobolds. Até tomar **QUALQUER AÇÃO** direcionada a um ou mais seres, você é **[INDETECTÁVEL]** para eles. Aqueles que veem o Kobold pela primeira vez se tornam imunes a isso;
 * Toda linhagem Kobold aprendeu a seguinte técnica:
 
 )
@@ -30,7 +30,7 @@ item (
 **Requisitos** Você está em uma dimensão afetada por Espaço, Tempo e Matéria.
 **Custo**  *UMA AÇÃO[A]* ou *UMA REAÇÃO*[R] ou *1 Minuto*
 **Alcance** DISTÂNCIA EXTREMA/DIMENSIONAL
-Seus ancestrais foram treinados por aquela conhecida como Salteadora Dimensional, a primeira das mensageiras de Grigori. Com uma ação [a] você pode abrir um portal entre dois pontos que você possa ver em até distância EXTREMA, em qualquer angulo que desejar, ou se concentrar por 1 minuto para abrir um portal em qualquer lugar ou dimensão que você já tenha visitado por pelo menos 12 horas, Ooooou com uma reação[r] você pode abrir um portal para uma dimensão ou tempo aleatório.
+Seus ancestrais foram treinados por aquela conhecida como Salteadora Dimensional, a primeira das mensageiras de Grigori. Com uma ação [a] você pode abrir um portal entre dois pontos que você possa ver em até distância EXTREMA, em qualquer ângulo que desejar, ou se concentrar por 1 minuto para abrir um portal em qualquer lugar ou dimensão que você já tenha visitado por pelo menos 12 horas, Ooooou com uma reação[r] você pode abrir um portal para uma dimensão ou tempo aleatório.
 Seu portal é incapaz de ser criado dentro de seres ou de fechar com um deles passando.
 -
 
@@ -49,9 +49,9 @@ info (
 INFO (
 #NEUTROS
 
-* Um Kobold assume os aspectos do dragão ao qual sua linhagem serve, assumindo as características fisicas do mesmo (cor de escamas, chifres e etc) e possuindo uma **VANTAGEM e uma DESVANTAGEM ELEMENTAL passivamente**, de acordo com o elemento que o dragão representa. Essa vantagem/desvantagem se acumula com as de seu equipamento, podendo fornecer um **aumento de até 1,5X total em ambas**;
+* Um Kobold assume os aspectos do dragão ao qual sua linhagem serve, assumindo as características físicas do mesmo (cor de escamas, chifres e etc) e possuindo uma **VANTAGEM e uma DESVANTAGEM ELEMENTAL passivamente**, de acordo com o elemento que o dragão representa. Essa vantagem/desvantagem se acumula com as de seu equipamento, podendo fornecer um **aumento de até 1,5X total em ambas**;
 * Toda linhagem de Kobold é subordinada a um dragão, cheque com o ADM responsável quem são os inimigos e aliados desse dragão;
-* Sua forma fisíca revela seu mestre, seu corpo se adaptou para se parecer com ele (cor de escama, chifres etc).
+* Sua forma física revela seu mestre, seu corpo se adaptou para se parecer com ele (cor de escama, chifres etc).
 )
 
 =

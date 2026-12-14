@@ -78,7 +78,7 @@ item (
 -
 ;SOBRENATURAL,ABENÇOADO
 -
-Um Abençoado deve se portar como a figura de destaque aonde vá. As seguintes ações rendem **[Destaque]** *(consulte o ADM para confirmar eligibilidade)*:
+Um Abençoado deve se portar como a figura de destaque onde vá. As seguintes ações rendem **[Destaque]** *(consulte o ADM para confirmar elegibilidade)*:
 
 * Cumprir missões estando em **Destaque** (1 ponto)
 * Obter **itens únicos** por mérito próprio (1 ponto)
@@ -124,7 +124,7 @@ item (
 head (
 ## 👁️ EGO!
 -
-"Uma força misteriosa projeta o seu EU interior em energia espiritual, um reflexo puro da sua alma, tomando uma forma física semi-abstrata e por vezes bizarra."
+"Uma força misteriosa projeta o seu EU interior em energia espiritual, um reflexo puro da sua alma, tomando uma forma física semiabstrata e por vezes bizarra."
 ####Requisitos: 350 palavras
 |
 ![EGO](https://i.pinimg.com/1200x/e4/83/40/e483404e555c49a0b7ed18b92800d5a2.jpg)
@@ -141,11 +141,11 @@ item (
 ;SOBRENATURAL,EGO,ESPIRITUAL
 -
 **Alcance** DISTÂNCIA PADRÃO
-Um `EGO!` toma forma física semi-abstrata — pode ser humanoide, animal semi-mecânico ou mesmo uma gosma. Apenas seres com **Energia Espiritual** ou efeitos similares podem interagir com ele, porém o `EGO!` pode interagir livremente com quaisquer seres. Seres capazes de usar magias o enxergam.
+Um `EGO!` toma forma física semiabstrata — pode ser humanoide, animal semimecânico ou mesmo uma gosma. Apenas seres com **Energia Espiritual** ou efeitos similares podem interagir com ele, porém o `EGO!` pode interagir livremente com quaisquer seres. Seres capazes de usar magias o enxergam.
 
 **Características Básicas**
 * Você **compartilha vida e ações** com seu `EGO!`. Todo dano a ele é repassado a você e vice-versa.
-* Pode manifestá-lo a vontade em **[DISTÂNCIA PADRÃO]**, usando-o como um **segundo conjurador** para suas habilidades.
+* Pode manifestá-lo à vontade em **[DISTÂNCIA PADRÃO]**, usando-o como um **segundo conjurador** para suas habilidades.
 * Possui **reserva de mana própria** igual à metade da sua mana total, recarregável ao ser chamado de volta.
 -
 )
@@ -239,7 +239,7 @@ item (
 -
 ;SOBRENATURAL,REENCARNADO
 -
-Talvez você goste da ideia de ser um héroi reencarnado ou talvez decida ignorar completamente a sua missão, seja como for, todo Reencarnado possui acesso ao **[HUD]**, uma tela sobreposta à sua visão que fornece:
+Talvez você goste da ideia de ser um herói reencarnado ou talvez decida ignorar completamente a sua missão, seja como for, todo Reencarnado possui acesso ao **[HUD]**, uma tela sobreposta à sua visão que fornece:
 
 * **Inventário infinito e portátil**
 * **Tela de informações** com redistribuição de **ATRIBUTOS** uma vez por missão, apenas fora de combate
@@ -274,7 +274,7 @@ item (
 **Requisitos** Um alvo incapacitado, um alvo que possui 5% ou menos de vida ou um alvo que possui vida igual ou menor que o seu maior dano fixo.
 Um Carniceiro não pode apenas matar, cada morte é um tributo, um espetáculo para seu vício doentio.
 Todo dano padrão de um Carniceiro é **[INCAPACITANTE]** (não letal) e possui o traço **[ESPIRITUAL]** quando estiver de frente para um inimigo que não sofra dano padrão.
-Executar um inimigo **ceifa a sua Alma imortal**, a armazenando em uma dimensão pessoal dentro do Carniceiro. Almas só são contabilizadas se pertencentes a **Seres Senscientes ou Relevantes para a Narrativa**.
+Executar um inimigo **ceifa a sua Alma imortal**, a armazenando em uma dimensão pessoal dentro do Carniceiro. Almas só são contabilizadas se pertencentes a **Seres Sencientes ou Relevantes para a Narrativa**.
 O Carniceiro pode consumir uma alma para utilizar um dos seguintes efeitos:
 * Você recebe 5% do XP necessário para subir de nível ou 10% caso a alma seja de um **Ser Relevante**;
 * Você concede a si mesmo 50% de regeneração de vida por 3 turnos. Não acumulável;
@@ -282,7 +282,7 @@ O Carniceiro pode consumir uma alma para utilizar um dos seguintes efeitos:
 * Você absorve as memórias daquele ser;
 * Você simplesmente consome a alma, sem vantagem alguma além do sadismo.
 
-Um carniceiro deve manter controle rigido sobre o número de almas armazenadas e consumidas.
+Um carniceiro deve manter controle rígido sobre o número de almas armazenadas e consumidas.
 
 **10 almas** ???
 **50 almas** ???
@@ -303,7 +303,7 @@ head (
 note (
 ##SOBRE O MANANCIAL
 )
-Um Manancial é um mortal nascido com uma reserva de mana colossal. quando ele morrer essa mana será distribuída de volta ao universo, mas enquanto sua vida perdurar, ela é sua para gastar.
+Um Manancial é um mortal nascido com uma reserva de mana colossal. Quando ele morrer essa mana será distribuída de volta ao universo, mas enquanto sua vida perdurar, ela é sua para gastar.
 item (
 #OVERFLOW
 ## SOBRENATURAL
@@ -311,7 +311,7 @@ item (
 ;SOBRENATURAL,MÁGICO
 -
 Embora VIRTUALMENTE infinita, Abraxas não deixaria sua mana ser gasta sem limites. Mananciais possuem **ESCALA 20 EM MANA**, são imunes a condição de **[QUEIMAÇÃO ARCANA]** e não morrem quando sua mana "chega a 0", sendo apenas um lembrete de descanso pra eles.
-Outra característica notável de um manancial é sua capacidade de contornar qualquer requisito material ou fisico de uma **MAGIA**, com um pouco mais de mana ao conjurar, isso também permite a eles conjurar magias apenas com a mente, sem a necessidade de sigilos ou **focos de magia** para se valerem da **ESCALA 3** que eles fornecem.
+Outra característica notável de um manancial é sua capacidade de contornar qualquer requisito material ou físico de uma **MAGIA**, com um pouco mais de mana ao conjurar, isso também permite a eles conjurar magias apenas com a mente, sem a necessidade de sigilos ou **focos de magia** para se valerem da **ESCALA 3** que eles fornecem.
 -
 )
 |
@@ -348,7 +348,7 @@ item (
 ;SOBRENATURAL,NATURAL, ARTIFICIAL
 -
 Você tem o fragmento do corpo de um kaiju fundido ao seu corpo, uma bomba de energia primal e radioativa que modifica o funcionamento biológico e energético do seu corpo, concedendo os seguintes efeitos
-* Você tem 1.5x a altura padrão de um individuo da sua raça, dentes, garras, cauda ou similar se manifestam em você, lhe garantindo uma **ARMA NATURAL** da qual pode usar sua perícia de **ATAQUE DESARMADO**, além de escamas duras, couro ou pêlo que agem como uma **ARMADURA COMPLETA**;
+* Você tem 1.5x a altura padrão de um individuo da sua raça, dentes, garras, cauda ou similar se manifestam em você, lhe garantindo uma **ARMA NATURAL** da qual pode usar sua perícia de **ATAQUE DESARMADO**, além de escamas duras, couro ou pelo que agem como uma **ARMADURA COMPLETA**;
 * Mesmo quando não deveria, você é capaz de utilizar qualquer tipo de energia (a qual tenha acesso) no uso de suas habilidades, sem limitações;
 -
 )
@@ -391,7 +391,7 @@ São pré-requisitos para um personagem formular uma tese:
 * Ter utilizado **ao menos 10 vezes com sucesso**, magias com o mesmo traço da magia que será desenvolvida;
 * Ter aprendido ao menos uma **[MAGIA]** nova após sua ultima formação;
 
-Se sua tese for aprovada e sua magia for válidada, você desenvolverá a mesma como uma **HABILIDADE DE LVL 2** caso esteja se especializando, ou como uma **HABILIDADE DE LVL 3** caso esteja se tornando mestre. Se desejar, você poderá fornecer uma cópia **LVL 1** da magia desenvolvida para ficar a venda na loja da Guilda, ganhando uma porcentagem em cima de toda compra.
+Se sua tese for aprovada e sua magia for validada, você desenvolverá a mesma como uma **HABILIDADE DE LVL 2** caso esteja se especializando, ou como uma **HABILIDADE DE LVL 3** caso esteja se tornando mestre. Se desejar, você poderá fornecer uma cópia **LVL 1** da magia desenvolvida para ficar a venda na loja da Guilda, ganhando uma porcentagem em cima de toda compra.
 -
 )
 =

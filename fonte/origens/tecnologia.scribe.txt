@@ -192,7 +192,7 @@ O simbionte se separa do corpo do usuário e assume sua **forma de besta**, atua
 head (
 ## 💼 TRABALHADOR
 -
-"Você tem uma ferramenta para fazer seu trabalho, mas por algum motivo você está fazendo uma missão pra guilda ao invés do seu trabalho."
+"Você tem uma ferramenta para fazer seu trabalho, mas por algum motivo você está fazendo uma missão pra guilda em vez do seu trabalho."
 |
 ![Trabalhador](https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/5d0257a7-3486-47d1-9695-64179c3f1d58/ddzm3qx-8d71f8fa-4959-4459-a066-b5ec2076f943.gif?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiIvZi81ZDAyNTdhNy0zNDg2LTQ3ZDEtOTY5NS02NDE3OWMzZjFkNTgvZGR6bTNxeC04ZDcxZjhmYS00OTU5LTQ0NTktYTA2Ni1iNWVjMjA3NmY5NDMuZ2lmIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.mYdfcXr-6LiABM-zpdpyeU3mR_Ev35-pk-FZ9kl7ATA)
 )
@@ -217,4 +217,4 @@ Ao concluir uma missão, recebe **+25% sobre o valor total da recompensa**. Alé
 =
 #Patch Notes:
 ##* 24/06/2026:
-* Essa página foi criada e a mecanica de tecnologia foram levemente reworkadas
+* Essa página foi criada e a mecânica de tecnologia foram levemente reworkadas
