@@ -1,4 +1,21 @@
 (function(){
+var e=document.getElementById('estilo');
+if(e){function ex(){e.querySelector('span').textContent='Estilo: '+(document.documentElement.dataset.ui==='grimorio'?'Grimório':'Retro')}
+ex();e.addEventListener('click',function(){var d=document.documentElement.dataset.ui==='grimorio'?'retro':'grimorio';document.documentElement.dataset.ui=d;try{localStorage.setItem('ui',d)}catch(x){}ex()});}
+/* fundos dinâmicos */
+var BGS={a:{light:['d',4],dark:['n',4]},b:{light:['p',5],dark:['v',4]},e:{light:['o',5],dark:['r',4]},f:{light:['m',4],dark:['t',4]},c:{light:['cd',5],dark:['cn',5]}};
+var bgBase=(window.AV_BASE||'');var bgCur=null;
+function bgBuild(){var k=document.body.dataset.bg||'a';var th=document.documentElement.dataset.theme==='dark'?'dark':'light';var sc=BGS[k][th];var key=k+th;if(bgCur&&bgCur.key===key)return;
+var w=document.createElement('div');w.id='bgfx';w.setAttribute('aria-hidden','true');w.dataset.scene=key;
+for(var i=1;i<=sc[1];i++){var l=document.createElement('div');l.className='bgl';l.dataset.i=i;l.style.backgroundImage='url('+bgBase+'assets/bg/'+sc[0]+'-'+i+'.png)';l.style.setProperty('--k',(i*0.9).toFixed(2));l.style.setProperty('--a',(5+i*5)+'px');l.style.setProperty('--d',(14+i*7)+'s');w.appendChild(l)}
+w.style.opacity=0;document.body.insertBefore(w,document.body.firstChild);
+requestAnimationFrame(function(){requestAnimationFrame(function(){w.style.opacity=1})});
+var old=bgCur&&bgCur.el;bgCur={key:key,el:w};if(old){old.style.opacity=0;setTimeout(function(){old.remove()},700)}}
+bgBuild();
+(function(){var t=document.getElementById('tema');if(t)t.addEventListener('click',function(){setTimeout(bgBuild,0)});
+var rm=matchMedia('(prefers-reduced-motion: reduce)').matches||matchMedia('(max-width:900px),(pointer:coarse)').matches;if(rm)return;var tk=false;
+addEventListener('scroll',function(){if(tk)return;tk=true;requestAnimationFrame(function(){document.documentElement.style.setProperty('--sy',Math.min(scrollY,700));tk=false})},{passive:true})})();
+
 var b=document.getElementById('tema');
 if(b){var u=b.querySelector('use');var base=u.getAttribute('href').split('#')[0];
 function ax(){var d=document.documentElement.dataset.theme==='dark';u.setAttribute('href',base+'#i-'+(d?'sun':'moon'));b.querySelector('span').textContent=d?'Tema claro':'Tema escuro'}

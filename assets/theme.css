@@ -340,3 +340,281 @@ main{max-width:1240px}
 #htip .hr b{color:var(--ink)}
 #htip p{margin:7px 0 0}
 .cmpt a.hab{cursor:help}
+
+/* ===== ESTILO RETRO (alternável) ===== */
+@font-face{font-family:'Pixelify Sans';font-weight:700;src:url(ui/pixelify-sans-latin-700-normal.woff2) format('woff2');unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;font-display:swap}
+@font-face{font-family:'Pixelify Sans';font-weight:700;src:url(ui/pixelify-sans-latin-ext-700-normal.woff2) format('woff2');unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C0,U+2113,U+2C60-2C7F,U+A720-A7FF;font-display:swap}
+@font-face{font-family:'Avalon Pixel';src:url(ui/avalon-pixel.ttf) format('truetype');font-display:swap}
+html[data-ui=retro]{--bg:#cfdde1;--panel:#eef6f8;--panel2:#dbe9ed;--ink:#14262c;--muted:#53717a;--navy:#1d343c;--navy2:#2e7b8c;--gold:#2e7b8c;--gold2:#1f5c6a;--g1:46,123,140;--g2:31,92,106;--crimson:#c2365a;--teal:#2e7b8c;--good:#1f7a45;--bad:#c2365a;--neu:#2e6f95;--lat:rgba(46,123,140,.07);--on-navy:#e4f4f7;--hcol:#1d343c;--hline:#eef6f8;--hsh:rgba(20,38,44,.35)}
+html[data-ui=retro][data-theme=dark]{--bg:#0e171b;--panel:#18262c;--panel2:#213640;--ink:#e4f4f7;--muted:#8fb0b8;--navy:#111d22;--navy2:#2f5560;--gold:#9fe0ea;--gold2:#d4f5fa;--g1:159,224,234;--g2:212,245,250;--crimson:#ff7d9a;--teal:#9fe0ea;--good:#8fe0a0;--bad:#ff8aa0;--neu:#9ec8ff;--lat:rgba(159,224,234,.05);--hcol:#d4f5fa;--hsh:rgba(0,0,0,.55)}
+html[data-ui=retro][data-theme=dark]{--hline:#081216}
+html[data-ui=retro] body{background-image:linear-gradient(var(--lat) 2px,transparent 2px),linear-gradient(90deg,var(--lat) 2px,transparent 2px);background-size:32px 32px;background-position:0 0}
+html[data-ui=retro] h1,html[data-ui=retro] h2,html[data-ui=retro] h3,html[data-ui=retro] .ribbon,html[data-ui=retro] .hero .hname,html[data-ui=retro] .banner h1,html[data-ui=retro] .tile h3,html[data-ui=retro] .unit .nm b,html[data-ui=retro] .cmpt thead b,html[data-ui=retro] #htip .hn{font-family:'Pixelify Sans','Avalon Pixel',monospace!important;font-weight:700;letter-spacing:.01em;color:var(--hcol);-webkit-text-stroke:.14em var(--hline);paint-order:stroke fill;text-shadow:0 .09em 0 var(--hsh)}
+html[data-ui=retro] h1{font-size:64px;line-height:1.15}
+html[data-ui=retro] h2{font-size:32px;line-height:1.25}
+html[data-ui=retro] h3{font-size:32px;line-height:1.25}
+html[data-ui=retro] .hero .hname{font-size:64px}
+html[data-ui=retro] .banner h1{font-size:80px}
+html[data-ui=retro] .ribbon{font-size:32px}
+html[data-ui=retro] .unit .nm b{font-size:32px;line-height:1.1}
+html[data-ui=retro] .tile h3{font-size:32px}
+html[data-ui=retro] .cmpt thead b{font-size:32px}
+html[data-ui=retro] #htip .hn{font-size:32px;line-height:1.1}
+@media(max-width:900px){html[data-ui=retro] h1{font-size:48px}
+html[data-ui=retro] .hero .hname{font-size:48px}
+html[data-ui=retro] .banner h1{font-size:48px}
+html[data-ui=retro] h2,html[data-ui=retro] h3,html[data-ui=retro] .ribbon{font-size:32px}
+html[data-ui=retro] .unit .nm b{font-size:32px}}
+html[data-ui=retro] .panel,html[data-ui=retro] .tile,html[data-ui=retro] .filtro,html[data-ui=retro] .skill,html[data-ui=retro] .col,html[data-ui=retro] .unit,html[data-ui=retro] .banner,html[data-ui=retro] .ribbon,html[data-ui=retro] .portrait,html[data-ui=retro] .theme,html[data-ui=retro] .btn,html[data-ui=retro] .rn,html[data-ui=retro] .fbtn button,html[data-ui=retro] #tip,html[data-ui=retro] #htip,html[data-ui=retro] .bbox,html[data-ui=retro] .skins,html[data-ui=retro] .cmpt{clip-path:none!important}
+html[data-ui=retro] .panel::before,html[data-ui=retro] .panel::after,html[data-ui=retro] .banner::before,html[data-ui=retro] .banner::after,html[data-ui=retro] .unit::before,html[data-ui=retro] .unit::after{display:none!important}
+html[data-ui=retro] .panel,html[data-ui=retro] .filtro,html[data-ui=retro] .banner,html[data-ui=retro] .portrait,html[data-ui=retro] .cmpt,html[data-ui=retro] #htip,html[data-ui=retro] #tip,html[data-ui=retro] .bbox,html[data-ui=retro] .skins,html[data-ui=retro] .unit{border:12px solid transparent;border-image:url(ui/pl-panel-light.png) 4 / 12px stretch;background:var(--panel);background-clip:padding-box;image-rendering:pixelated;border-radius:0}
+html[data-ui=retro][data-theme=dark] .panel,html[data-ui=retro][data-theme=dark] .filtro,html[data-ui=retro][data-theme=dark] .banner,html[data-ui=retro][data-theme=dark] .portrait,html[data-ui=retro][data-theme=dark] .cmpt,html[data-ui=retro][data-theme=dark] #htip,html[data-ui=retro][data-theme=dark] #tip,html[data-ui=retro][data-theme=dark] .bbox,html[data-ui=retro][data-theme=dark] .skins,html[data-ui=retro][data-theme=dark] .unit{border-image:url(ui/pl-panel.png) 4 / 12px stretch}
+html[data-ui=retro] .panel{padding:6px 10px}
+html[data-ui=retro] .filtro{padding:2px 8px}
+html[data-ui=retro] .banner{background:var(--navy);padding:14px 22px;border-image-width:15px;border-width:15px}
+html[data-ui=retro] .banner h1,html[data-ui=retro] .banner p,html[data-ui=retro] .banner blockquote{color:#e4f4f7;--hcol:#d4f5fa;--hline:#081216}
+html[data-ui=retro] .banner blockquote{border-left-color:#9fe0ea;color:#bfe9f0}
+html[data-ui=retro] .unit{background:var(--navy);padding:0;overflow:hidden}
+html[data-ui=retro] .unit .art{margin:0}
+html[data-ui=retro] .unit .nm{padding:8px 8px 8px;color:#e4f4f7}
+html[data-ui=retro] .unit .nm b{--hcol:#d4f5fa;--hline:#081216;--hsh:rgba(0,0,0,.5)}
+html[data-ui=retro] .ribbon{background:var(--navy);border:12px solid transparent;border-image:url(ui/pl-panel.png) 4 / 12px stretch;--hcol:#d4f5fa;--hline:#081216;padding:2px 22px;margin:30px 0 14px;background-clip:padding-box;image-rendering:pixelated;clip-path:none}
+html[data-ui=retro] .ribbon.first{margin-top:44px}
+html[data-ui=retro] .portrait{padding:0;background:var(--navy)}
+html[data-ui=retro] .theme,html[data-ui=retro] .btn,html[data-ui=retro] .rn,html[data-ui=retro] .fbtn button,html[data-ui=retro] .cmpl,html[data-ui=retro] #fz{border:9px solid transparent!important;border-image:url(ui/pl-btn.png) 3 / 9px stretch!important;background:var(--navy)!important;background-clip:padding-box!important;color:#d4f5fa!important;border-radius:0!important;padding:4px 10px!important;min-height:36px;display:inline-flex;align-items:center;justify-content:center;font-weight:700;image-rendering:pixelated;line-height:1.1}
+html[data-ui=retro] .theme:hover,html[data-ui=retro] .btn:hover,html[data-ui=retro] .rn:hover,html[data-ui=retro] .fbtn button:hover{border-image-source:url(ui/pl-btn-on.png)!important;background:var(--navy2)!important}
+html[data-ui=retro] .fbtn button[aria-pressed=true]{border-image-source:url(ui/pl-btn-on.png)!important;background:#2f8f9f!important;color:#fff!important}
+html[data-ui=retro] .btn{padding:8px 22px!important;min-height:46px}
+html[data-ui=retro] .chip{border-radius:0;border:3px solid #081216;clip-path:none!important;font-weight:800}
+html[data-ui=retro] .chip.n{background:#254552;color:#d4f5fa}
+html[data-ui=retro] .chip.g{background:#1f6d45;color:#e8ffef}
+html[data-ui=retro] .chip.b{background:#8f2a48;color:#ffe8ee}
+html[data-ui=retro] .chip.a{background:#2c4f7a;color:#e4f1ff;border-style:solid}
+html[data-ui=retro] .chip.x{background:#33444b;color:#c9dde2;border-style:solid}
+html[data-ui=retro] .pl{border-radius:0}
+html[data-ui=retro] select,html[data-ui=retro] .fbusca input,html[data-ui=retro] #cmp select,html[data-ui=retro] .rjump select{border:3px solid #081216;box-shadow:inset 0 0 0 3px var(--gold);border-radius:0;background:var(--panel);color:var(--ink);padding:6px 12px}
+html[data-ui=retro] .rail{background:#0f1a1f;border-right:0;box-shadow:inset -3px 0 0 #081216,inset -6px 0 0 #9fe0ea,inset -9px 0 0 #081216}
+html[data-ui=retro] .nv{color:#d4f5fa}
+html[data-ui=retro] .nv span.m{border-radius:0;border:3px solid #081216;background:#254552;box-shadow:inset 0 0 0 3px #9fe0ea;color:#d4f5fa}
+html[data-ui=retro] .nv.on span.m{background:#9fe0ea;color:#081216;box-shadow:inset 0 0 0 3px #d4f5fa}
+html[data-ui=retro] .nv.on{background:rgba(159,224,234,.12)!important}
+html[data-ui=retro] .rail img.crest{border-radius:0;border:4px solid #081216;box-shadow:0 0 0 4px #9fe0ea,0 0 0 8px #081216}
+html[data-ui=retro] .semhab,html[data-ui=retro] .amostra{border-radius:0}
+html[data-ui=retro] .kw{background:rgba(var(--g1),.18);border-radius:0}
+html[data-ui=retro] .hero.variant{border-top:3px dotted var(--gold)}
+html[data-ui=retro] .crumbs a{color:var(--navy2)}
+html[data-ui=retro][data-theme=dark] .crumbs a{color:var(--gold2)}
+@media(max-width:900px){html[data-ui=retro] .panel,html[data-ui=retro] .filtro,html[data-ui=retro] .cmpt,html[data-ui=retro] .unit{border-width:9px;border-image-width:9px}
+html[data-ui=retro] .banner{border-width:12px;border-image-width:12px}
+html[data-ui=retro] .ribbon{border-width:9px;border-image-width:9px;padding:2px 12px}
+html[data-ui=retro] .toolbar{position:static!important;justify-content:flex-end;padding:10px 14px 0}
+html[data-ui=retro] main{padding-top:6px!important}
+html[data-ui=retro] .cmpt{font-size:13.5px}
+html[data-ui=retro] .cmpt th,html[data-ui=retro] .cmpt td{padding:8px 5px}
+html[data-ui=retro] .cmpt tbody th{width:64px;font-size:12px}
+html[data-ui=retro] .cmpt thead img{width:44px;height:44px}
+html[data-ui=retro] .cmpt .pl{font-size:12px;padding:2px 6px}
+html[data-ui=retro] .cmpt thead b{font-size:16px}
+html[data-ui=retro] .rjump{flex-wrap:wrap}
+html[data-ui=retro] .rjump label span{display:none}
+html[data-ui=retro] .rjump .cmpl{display:none}
+html[data-ui=retro] .chips .chip,html[data-ui=retro] .chip{font-size:14.5px!important;padding:2px 10px 2px 8px!important;margin:0 6px 8px 0}}
+html[data-ui=retro] .hero .chip.n,html[data-ui=retro] .chips .chip.n{background:#254552;color:#d4f5fa;border-color:#081216}
+html[data-ui=retro] h1{font-size:60px}
+html[data-ui=retro] .hero .hname{font-size:56px}
+html[data-ui=retro] .banner h1{font-size:68px}
+html[data-ui=retro] h2,html[data-ui=retro] h3,html[data-ui=retro] .ribbon,html[data-ui=retro] .unit .nm b,html[data-ui=retro] .tile h3,html[data-ui=retro] .cmpt thead b,html[data-ui=retro] #htip .hn{font-size:26px}
+html[data-ui=retro] .unit .nm b{font-size:22px}
+html[data-ui=retro] .tile h3{font-size:30px}
+@media(max-width:900px){html[data-ui=retro] h1,html[data-ui=retro] .hero .hname,html[data-ui=retro] .banner h1{font-size:40px}
+html[data-ui=retro] h2,html[data-ui=retro] h3,html[data-ui=retro] .ribbon,html[data-ui=retro] .tile h3{font-size:24px}
+html[data-ui=retro] .cmpt thead b{font-size:15px}}
+@media(max-width:900px){html[data-ui=retro] main h1,html[data-ui=retro] .hero h1,html[data-ui=retro] .hero .hname{font-size:44px!important;line-height:1.1}}
+html[data-ui=retro]{--bg:#008080;--panel:#fbfaf7;--panel2:#d4d0c8;--ink:#000;--muted:#404040;--navy:#000080;--navy2:#000080;--gold:#000080;--gold2:#000080;--g1:0,0,128;--g2:0,0,128;--crimson:#a00000;--teal:#006060;--good:#006000;--bad:#a00000;--neu:#000080;--lat:transparent;--on-navy:#fff;--hcol:#000;--hline:transparent;--hsh:transparent;--win:#d4d0c8;--sfx:}
+html[data-ui=retro][data-theme=dark]{--bg:#003a3a;--panel:#1c1b20;--panel2:#3a3840;--ink:#f0eee8;--muted:#b8b4ac;--navy:#00005a;--navy2:#5a5ad0;--gold:#a8b4ff;--gold2:#c8d0ff;--g1:168,180,255;--g2:200,208,255;--crimson:#ff8a8a;--teal:#7fd0d0;--good:#90e090;--bad:#ff8a8a;--neu:#a8b4ff;--hcol:#f0eee8;--win:#3a3840;--sfx:-dk}
+html[data-ui=retro] body{background:var(--bg);background-image:none;font-family:'Figtree',system-ui,sans-serif}
+html[data-ui=retro] h1,html[data-ui=retro] h2,html[data-ui=retro] h3,html[data-ui=retro] .hero .hname,html[data-ui=retro] .banner h1,html[data-ui=retro] .tile h3,html[data-ui=retro] .unit .nm b,html[data-ui=retro] .cmpt thead b,html[data-ui=retro] #htip .hn{-webkit-text-stroke:0;text-shadow:none;color:var(--ink);font-family:'Pixelify Sans',monospace!important;font-weight:700}
+html[data-ui=retro] h1,html[data-ui=retro] .hero .hname,html[data-ui=retro] .banner h1{font-size:44px}
+html[data-ui=retro] h2,html[data-ui=retro] h3,html[data-ui=retro] .tile h3{font-size:24px}
+html[data-ui=retro] .unit .nm b{font-size:20px}
+html[data-ui=retro] main{background:var(--win);border:6px solid transparent;border-image:url(ui/rt-win.png) 3 fill / 6px stretch;image-rendering:pixelated;margin:16px 16px 28px 0;padding:34px 40px 56px;max-width:none}
+html[data-ui=retro][data-theme=dark] main{border-image-source:url(ui/rt-win-dk.png)}
+html[data-ui=retro] .rail{background:var(--win);border:6px solid transparent;border-image:url(ui/rt-win.png) 3 fill / 6px stretch;image-rendering:pixelated;box-shadow:none;margin:16px 0 16px 16px;height:calc(100vh - 32px);box-sizing:border-box;top:16px;color:var(--ink)}
+html[data-ui=retro][data-theme=dark] .rail{border-image-source:url(ui/rt-win-dk.png)}
+html[data-ui=retro] .rail img.crest{border:0;box-shadow:none;border-radius:0;outline:2px solid #404040}
+html[data-ui=retro] .nv{color:var(--ink);background:transparent!important;border-radius:0}
+html[data-ui=retro] .nv span.m{border:0;border-radius:0;background:transparent;box-shadow:none;color:var(--ink)}
+html[data-ui=retro] .nv.on{background:var(--navy)!important;color:#fff}
+html[data-ui=retro] .nv.on span.m{background:transparent;color:#fff;box-shadow:none}
+html[data-ui=retro] .nv:hover{outline:1px dotted var(--ink);outline-offset:-3px}
+html[data-ui=retro] .panel,html[data-ui=retro] .filtro,html[data-ui=retro] .cmpt,html[data-ui=retro] #htip,html[data-ui=retro] #tip,html[data-ui=retro] .bbox,html[data-ui=retro] .skins{border:6px solid transparent;border-image:url(ui/rt-sunk.png) 2 fill / 6px stretch;background:var(--panel);background-clip:padding-box;padding:4px 10px}
+html[data-ui=retro] .panel,html[data-ui=retro] .filtro,html[data-ui=retro] .cmpt,html[data-ui=retro] #htip,html[data-ui=retro] #tip,html[data-ui=retro] .bbox,html[data-ui=retro] .skins,html[data-ui=retro] .banner,html[data-ui=retro] .unit,html[data-ui=retro] .tile,html[data-ui=retro] .portrait,html[data-ui=retro] .ribbon{image-rendering:pixelated}
+html[data-ui=retro][data-theme=dark] .panel,html[data-ui=retro][data-theme=dark] .filtro,html[data-ui=retro][data-theme=dark] .cmpt,html[data-ui=retro][data-theme=dark] #htip,html[data-ui=retro][data-theme=dark] #tip,html[data-ui=retro][data-theme=dark] .bbox,html[data-ui=retro][data-theme=dark] .skins{border-image-source:url(ui/rt-sunk-dk.png)}
+html[data-ui=retro] .banner,html[data-ui=retro] .unit,html[data-ui=retro] .tile{border:6px solid transparent;border-image:url(ui/rt-win.png) 3 fill / 6px stretch;background:var(--win);background-clip:padding-box;padding:6px 10px}
+html[data-ui=retro][data-theme=dark] .banner,html[data-ui=retro][data-theme=dark] .unit,html[data-ui=retro][data-theme=dark] .tile{border-image-source:url(ui/rt-win-dk.png)}
+html[data-ui=retro] .banner h1,html[data-ui=retro] .banner p,html[data-ui=retro] .banner blockquote{color:var(--ink);--hcol:var(--ink)}
+html[data-ui=retro] .banner blockquote{border-left-color:var(--navy2)}
+html[data-ui=retro] .unit{padding:0;overflow:hidden}
+html[data-ui=retro] .unit .nm{padding:8px;color:var(--ink)}
+html[data-ui=retro] .unit .nm b{color:var(--ink);--hcol:var(--ink)}
+html[data-ui=retro] .portrait{border:6px solid transparent;border-image:url(ui/rt-sunk.png) 2 fill / 6px stretch;background:var(--panel);padding:0}
+html[data-ui=retro][data-theme=dark] .portrait{border-image-source:url(ui/rt-sunk-dk.png)}
+html[data-ui=retro] .tile .m{background:var(--navy);color:#fff;border:0;border-radius:0}
+html[data-ui=retro] .ribbon{background:var(--navy);color:#fff;border:6px solid transparent;border-image:url(ui/rt-win.png) 3 fill / 6px stretch;background-clip:padding-box;padding:2px 12px;margin:30px 0 14px;--hcol:#fff;clip-path:none}
+html[data-ui=retro] .ribbon,html[data-ui=retro] .ribbon *{color:#fff!important;font-size:22px}
+html[data-ui=retro] .ribbon::before,html[data-ui=retro] .ribbon::after{display:none}
+html[data-ui=retro] .ribbon.first{margin-top:44px}
+html[data-ui=retro] .theme,html[data-ui=retro] .btn,html[data-ui=retro] .rn,html[data-ui=retro] .fbtn button,html[data-ui=retro] .cmpl,html[data-ui=retro] #fz{border:6px solid transparent!important;border-image:url(ui/rt-btn.png) 3 fill / 6px stretch!important;background:var(--win)!important;background-clip:padding-box!important;color:var(--ink)!important;border-radius:0!important;padding:2px 12px!important;min-height:34px;font-weight:600;image-rendering:pixelated}
+html[data-ui=retro][data-theme=dark] .theme,html[data-ui=retro][data-theme=dark] .btn,html[data-ui=retro][data-theme=dark] .rn,html[data-ui=retro][data-theme=dark] .fbtn button,html[data-ui=retro][data-theme=dark] .cmpl{border-image-source:url(ui/rt-btn-dk.png)!important}
+html[data-ui=retro] .theme:hover,html[data-ui=retro] .btn:hover,html[data-ui=retro] .rn:hover,html[data-ui=retro] .fbtn button:hover{background:var(--win)!important;outline:1px dotted var(--ink);outline-offset:-5px}
+html[data-ui=retro] .theme:active,html[data-ui=retro] .btn:active,html[data-ui=retro] .rn:active,html[data-ui=retro] .fbtn button:active,html[data-ui=retro] .fbtn button[aria-pressed=true]{border-image-source:url(ui/rt-btn-on.png)!important;padding:4px 10px 0 14px!important}
+html[data-ui=retro][data-theme=dark] .fbtn button[aria-pressed=true],html[data-ui=retro][data-theme=dark] .theme:active{border-image-source:url(ui/rt-btn-on-dk.png)!important}
+html[data-ui=retro] .btn{padding:4px 22px!important;min-height:42px}
+html[data-ui=retro] .theme span,html[data-ui=retro] .btn,html[data-ui=retro] .theme svg{color:var(--ink)}
+html[data-ui=retro] .chip,html[data-ui=retro] .unit .pl,html[data-ui=retro] .cmpt .pl{border:2px solid;border-color:#fff #404040 #404040 #fff;border-radius:0;font-weight:700;clip-path:none}
+html[data-ui=retro] .chip.n,html[data-ui=retro] .hero .chip.n,html[data-ui=retro] .chips .chip.n,html[data-ui=retro] .unit .nm small .pl.n,html[data-ui=retro] .cmpt .pl.n{background:#d4d0c8!important;color:#000!important}
+html[data-ui=retro] .chip.g,html[data-ui=retro] .unit .nm small .pl.g,html[data-ui=retro] .cmpt .pl.g{background:#c0f0c0!important;color:#004000!important}
+html[data-ui=retro] .chip.b,html[data-ui=retro] .unit .nm small .pl.b,html[data-ui=retro] .cmpt .pl.b{background:#f4c0c0!important;color:#600000!important}
+html[data-ui=retro] .chip.a{background:#c8d0ff!important;color:#000040!important}
+html[data-ui=retro] .chip.x{background:#e0e0e0!important;color:#404040!important}
+html[data-ui=retro][data-theme=dark] .chip.n,html[data-ui=retro][data-theme=dark] .unit .nm small .pl.n{background:#3a3840!important;color:#f0eee8!important}
+html[data-ui=retro] select,html[data-ui=retro] .fbusca input,html[data-ui=retro] #cmp select,html[data-ui=retro] .rjump select{border:4px solid transparent;border-image:url(ui/rt-sunk.png) 2 / 4px stretch;border-radius:0;background:var(--panel);color:var(--ink);box-shadow:none;padding:4px 8px;image-rendering:pixelated}
+html[data-ui=retro][data-theme=dark] select,html[data-ui=retro][data-theme=dark] .fbusca input{border-image-source:url(ui/rt-sunk-dk.png)}
+html[data-ui=retro] .crumbs a,html[data-ui=retro] a{color:#0000cc}
+html[data-ui=retro][data-theme=dark] .crumbs a,html[data-ui=retro][data-theme=dark] a{color:#a8b4ff}
+html[data-ui=retro] .nv,html[data-ui=retro] .unit,html[data-ui=retro] .tile,html[data-ui=retro] .btn,html[data-ui=retro] .rn,html[data-ui=retro] .theme,html[data-ui=retro] .chip.a{text-decoration:none}
+html[data-ui=retro] .kw{background:rgba(0,0,128,.12);border-radius:0}
+@media(max-width:900px){html[data-ui=retro] main{margin:10px;padding:18px 14px 36px;border-width:4px;border-image-width:4px}
+html[data-ui=retro] .rail{height:auto;margin:10px 10px 0;border-width:4px;border-image-width:4px;flex-direction:row;top:0;z-index:30}
+html[data-ui=retro] .panel,html[data-ui=retro] .filtro,html[data-ui=retro] .cmpt,html[data-ui=retro] .banner,html[data-ui=retro] .unit,html[data-ui=retro] .tile,html[data-ui=retro] .portrait{border-width:4px;border-image-width:4px}
+html[data-ui=retro] .ribbon{border-width:4px;border-image-width:4px}
+html[data-ui=retro] .ribbon,html[data-ui=retro] .ribbon *{font-size:18px}
+html[data-ui=retro] h1,html[data-ui=retro] .hero .hname,html[data-ui=retro] .banner h1{font-size:34px!important}
+html[data-ui=retro] .nv.on{color:#fff}}
+html[data-ui=retro] .portrait{clip-path:none!important}
+html[data-ui=retro] .portrait::before,html[data-ui=retro] .portrait::after{display:none!important}
+html[data-ui=retro] .portrait .plate{background:var(--navy)!important;color:#fff!important;clip-path:none!important;border-radius:0;font-family:'Pixelify Sans',monospace;font-size:16px;padding:2px 10px}
+html[data-ui=retro] .panel svg{color:inherit}
+html[data-ui=retro] .rail{max-width:100%}
+@media(max-width:900px){html[data-ui=retro] .rail{width:auto;margin:10px 10px 0}}
+html[data-ui=retro] .skill .m{background:var(--navy)!important;color:#fff!important;border:0;border-radius:0}
+html[data-ui=retro] .stat .ic{color:var(--navy2)}
+/* ===== ESTILO GRIMÓRIO (alternável) ===== */
+@font-face{font-family:'Caslon Antique';src:url(ui/caslon-antique.woff2) format('woff2');font-display:swap}
+@font-face{font-family:'Morris Roman';src:url(ui/morris-roman.woff2) format('woff2');font-display:swap}
+html[data-ui=grimorio]{--fh:'Morris Roman';--bg:#dcc59f;--panel:#ecdbb6;--panel2:#e0c89c;--ink:#3c1f14;--muted:#6e5240;--navy:#3c1f14;--navy2:#6b4a30;--gold:#8a7a45;--gold2:#5f5a22;--g1:138,122,69;--g2:95,90,34;--crimson:#7a003d;--teal:#4b6a2b;--good:#3f6b1f;--bad:#8a1f3c;--neu:#5a3f7a;--lat:rgba(60,31,20,.04);--on-navy:#f1e3c0;--hcol:#3c1f14}
+html[data-ui=grimorio][data-theme=dark]{--bg:#2a1b13;--panel:#3a261b;--panel2:#46301f;--ink:#f0dfbc;--muted:#c0a884;--navy:#1d110b;--navy2:#6b4a30;--gold:#b3a05a;--gold2:#dccb86;--g1:179,160,90;--g2:220,203,134;--crimson:#e58aa0;--teal:#a6c97a;--good:#b0d982;--bad:#f09aaa;--neu:#c9b3f0;--lat:rgba(240,223,188,.03);--hcol:#e8d9a8}
+html[data-ui=grimorio]{background:var(--bg)}
+html[data-ui=grimorio] body{background:var(--bg);font-family:'Caslon Antique','Figtree',Georgia,serif;font-size:20px}
+html[data-ui=grimorio] body::after{content:"";position:fixed;inset:0;z-index:60;pointer-events:none;border:22px solid transparent;border-image:url(ui/fa-page.png) 64 / 22px stretch}
+@media(max-width:900px){html[data-ui=grimorio] body::after{border-width:12px;border-image-width:12px}}
+html[data-ui=grimorio] h1,html[data-ui=grimorio] h2,html[data-ui=grimorio] h3,html[data-ui=grimorio] .ribbon,html[data-ui=grimorio] .hero .hname,html[data-ui=grimorio] .banner h1,html[data-ui=grimorio] .tile h3,html[data-ui=grimorio] .unit .nm b,html[data-ui=grimorio] .cmpt thead b,html[data-ui=grimorio] #htip .hn{font-family:'Morris Roman',Georgia,serif!important;font-weight:400;letter-spacing:.02em;color:var(--hcol)}
+html[data-ui=grimorio] .nv,html[data-ui=grimorio] .crumbs,html[data-ui=grimorio] .crumbs a,html[data-ui=grimorio] .theme,html[data-ui=grimorio] .btn,html[data-ui=grimorio] .rn,html[data-ui=grimorio] .fbtn button,html[data-ui=grimorio] .cmpl,html[data-ui=grimorio] #fz,html[data-ui=grimorio] .chip,html[data-ui=grimorio] .pl,html[data-ui=grimorio] .toc,html[data-ui=grimorio] .toolbar,html[data-ui=grimorio] select,html[data-ui=grimorio] input,html[data-ui=grimorio] .mini,html[data-ui=grimorio] .more,html[data-ui=grimorio] .ltr{font-family:'Caslon Antique',Georgia,serif!important}
+html[data-ui=grimorio] .nv{font-size:17px;letter-spacing:.04em}
+html[data-ui=grimorio] h1{font-size:52px}
+html[data-ui=grimorio] .hero .hname{font-size:58px}
+html[data-ui=grimorio] .banner h1{font-size:60px}
+html[data-ui=grimorio] h2,html[data-ui=grimorio] h3{font-size:30px}
+html[data-ui=grimorio] .ribbon{font-size:25px}
+html[data-ui=grimorio] .unit .nm b{font-size:22px}
+html[data-ui=grimorio] .tile h3{font-size:25px}
+html[data-ui=grimorio] .cmpt thead b{font-size:19px}
+html[data-ui=grimorio] #htip .hn{font-size:22px}
+html[data-ui=grimorio] .panel,html[data-ui=grimorio] .tile,html[data-ui=grimorio] .filtro,html[data-ui=grimorio] .skill,html[data-ui=grimorio] .col,html[data-ui=grimorio] .unit,html[data-ui=grimorio] .banner,html[data-ui=grimorio] .ribbon,html[data-ui=grimorio] .portrait,html[data-ui=grimorio] .theme,html[data-ui=grimorio] .btn,html[data-ui=grimorio] .rn,html[data-ui=grimorio] .fbtn button,html[data-ui=grimorio] #tip,html[data-ui=grimorio] #htip,html[data-ui=grimorio] .bbox,html[data-ui=grimorio] .skins,html[data-ui=grimorio] .cmpt{clip-path:none!important}
+html[data-ui=grimorio] .panel::before,html[data-ui=grimorio] .panel::after,html[data-ui=grimorio] .banner::before,html[data-ui=grimorio] .banner::after,html[data-ui=grimorio] .unit::before,html[data-ui=grimorio] .unit::after,html[data-ui=grimorio] .portrait::before,html[data-ui=grimorio] .portrait::after{display:none!important}
+html[data-ui=grimorio] .panel,html[data-ui=grimorio] .tile,html[data-ui=grimorio] .filtro,html[data-ui=grimorio] .banner,html[data-ui=grimorio] .cmpt,html[data-ui=grimorio] #htip,html[data-ui=grimorio] #tip,html[data-ui=grimorio] .bbox,html[data-ui=grimorio] .skins,html[data-ui=grimorio] .unit,html[data-ui=grimorio] .portrait{border:18px solid transparent;border-image:url(ui/fa-panel.png) 34 / 18px stretch;border-radius:0;background:var(--panel);background-clip:padding-box;box-shadow:none}
+html[data-ui=grimorio] .unit,html[data-ui=grimorio] .portrait{background:var(--panel2);background-clip:padding-box;padding:0;overflow:hidden;border-width:14px;border-image-width:14px}
+html[data-ui=grimorio] .panel{padding:6px 14px}
+html[data-ui=grimorio] .filtro{padding:2px 10px}
+html[data-ui=grimorio] .banner{padding:10px 20px}
+html[data-ui=grimorio] .tile{padding:6px 10px}
+html[data-ui=grimorio] .banner h1,html[data-ui=grimorio] .banner p,html[data-ui=grimorio] .banner blockquote{color:var(--ink)}
+html[data-ui=grimorio] .banner h1{color:var(--hcol)}
+html[data-ui=grimorio] .ribbon{background:none;border:0;border-style:solid;border-width:0 54px;border-image:url(ui/fa-plate.png) 0 90 fill / 0 54px stretch;padding:12px 0 14px;margin:34px 0 16px;display:inline-block;line-height:1.1;min-height:60px}
+html[data-ui=grimorio] .ribbon.first{margin-top:46px}
+html[data-ui=grimorio] .ribbon,html[data-ui=grimorio] .ribbon *{color:#f1e3c0!important;--hcol:#f1e3c0}
+html[data-ui=grimorio] .theme,html[data-ui=grimorio] .btn,html[data-ui=grimorio] .rn,html[data-ui=grimorio] .fbtn button,html[data-ui=grimorio] .cmpl,html[data-ui=grimorio] #fz{border:0!important;border-style:solid!important;border-width:0 14px!important;border-image:url(ui/fa-btn.png) 0 14 fill / 0 14px stretch!important;background:none!important;color:#f1e3c0!important;border-radius:0!important;padding:9px 6px!important;min-height:42px;display:inline-flex;align-items:center;justify-content:center;gap:8px;font-size:17px;letter-spacing:.03em;box-shadow:none!important;cursor:pointer}
+html[data-ui=grimorio] .theme:hover,html[data-ui=grimorio] .btn:hover,html[data-ui=grimorio] .rn:hover,html[data-ui=grimorio] .fbtn button:hover,html[data-ui=grimorio] .cmpl:hover,html[data-ui=grimorio] #fz:hover,html[data-ui=grimorio] .fbtn button[aria-pressed=true]{border-image-source:url(ui/fa-btn-h.png)!important;color:#3c1f14!important;background:none!important}
+html[data-ui=grimorio] .btn{padding:13px 10px!important;min-height:54px;font-size:19px}
+html[data-ui=grimorio] select,html[data-ui=grimorio] .fbusca input,html[data-ui=grimorio] #cmp select,html[data-ui=grimorio] .rjump select{border:3px solid #3c1f14;border-radius:0;background:var(--panel);color:var(--ink);padding:6px 12px;box-shadow:inset 0 0 0 2px var(--gold)}
+html[data-ui=grimorio] .chip{font-weight:400;border-radius:4px}
+html[data-ui=grimorio] .unit .pl,html[data-ui=grimorio] .cmpt .pl{border:1.5px solid rgba(60,31,20,.55);border-radius:3px}
+html[data-ui=grimorio] .unit .nm small .pl.n,html[data-ui=grimorio] .cmpt .pl.n{background:rgba(var(--g1),.25)!important;color:var(--ink)!important}
+html[data-ui=grimorio] .unit .nm small .pl.g,html[data-ui=grimorio] .cmpt .pl.g{background:rgba(80,130,50,.25)!important;color:var(--good)!important}
+html[data-ui=grimorio] .unit .nm small .pl.b,html[data-ui=grimorio] .cmpt .pl.b{background:rgba(160,40,70,.2)!important;color:var(--bad)!important}
+html[data-ui=grimorio] .rail{background:#2a170f;border-right:0;box-shadow:inset -4px 0 0 #1d110b,inset -8px 0 0 #8a7a45,inset -12px 0 0 #1d110b;color:#f1e3c0;padding-top:34px}
+html[data-ui=grimorio] .nv{color:#f1e3c0;opacity:.85}
+html[data-ui=grimorio] .nv.on{opacity:1;background:rgba(138,122,69,.22)!important}
+html[data-ui=grimorio] .nv span.m{border-radius:6px;transform:rotate(45deg);width:44px;height:44px;margin:6px 0;background:#4a2d1c;border:2px solid #b3a05a;color:#f1e3c0}
+html[data-ui=grimorio] .nv span.m .ic,html[data-ui=grimorio] .nv span.m svg{transform:rotate(-45deg)}
+html[data-ui=grimorio] .nv.on span.m{background:#b3a05a;color:#2a170f}
+html[data-ui=grimorio] .rail img.crest{border-radius:50%;box-shadow:0 0 0 3px #b3a05a,0 0 0 6px #1d110b,0 0 0 8px #8a7a45}
+html[data-ui=grimorio] .crumbs a{color:var(--navy2);border-bottom-color:var(--gold)}
+html[data-ui=grimorio][data-theme=dark] .crumbs a{color:var(--gold2)}
+html[data-ui=grimorio] .hero.variant{border-top:4px double var(--gold)}
+@media(min-width:901px){html[data-ui=grimorio] .rjump{margin-top:50px}
+html[data-ui=grimorio] .rjump label span{display:none}}
+html[data-ui=grimorio] main{padding-right:62px;padding-left:46px}
+@media(max-width:900px){html[data-ui=grimorio] h1,html[data-ui=grimorio] .hero .hname,html[data-ui=grimorio] .banner h1,html[data-ui=grimorio] main h1{font-size:38px!important}
+html[data-ui=grimorio] h2,html[data-ui=grimorio] h3{font-size:24px}
+html[data-ui=grimorio] .ribbon{font-size:20px}
+html[data-ui=grimorio] .tile h3{font-size:21px}
+html[data-ui=grimorio] .panel,html[data-ui=grimorio] .tile,html[data-ui=grimorio] .filtro,html[data-ui=grimorio] .banner,html[data-ui=grimorio] .cmpt,html[data-ui=grimorio] #htip,html[data-ui=grimorio] #tip,html[data-ui=grimorio] .bbox,html[data-ui=grimorio] .skins{border-width:12px;border-image-width:12px}
+html[data-ui=grimorio] .unit,html[data-ui=grimorio] .portrait{border-width:10px;border-image-width:10px}
+html[data-ui=grimorio] .ribbon{border-width:0 40px;border-image-width:0 40px;padding:8px 0 10px}
+html[data-ui=grimorio] .theme,html[data-ui=grimorio] .btn,html[data-ui=grimorio] .rn,html[data-ui=grimorio] .fbtn button{min-height:38px;font-size:14px}
+html[data-ui=grimorio] .toolbar{position:static!important;justify-content:flex-end;padding:10px 14px 0}
+html[data-ui=grimorio] main{padding:14px 20px 40px!important}
+html[data-ui=grimorio] .cmpt{font-size:13.5px}
+html[data-ui=grimorio] .cmpt th,html[data-ui=grimorio] .cmpt td{padding:8px 5px}
+html[data-ui=grimorio] .cmpt tbody th{width:64px;font-size:12px}
+html[data-ui=grimorio] .cmpt thead img{width:44px;height:44px}
+html[data-ui=grimorio] .cmpt .pl{font-size:12px;padding:2px 6px}
+html[data-ui=grimorio] .cmpt thead b{font-size:15px}
+html[data-ui=grimorio] .rjump{flex-wrap:wrap}
+html[data-ui=grimorio] .rjump label span{display:none}
+html[data-ui=grimorio] .rjump .cmpl{display:none}
+html[data-ui=grimorio] .chips .chip,html[data-ui=grimorio] .chip{font-size:14.5px!important;padding:2px 10px 2px 8px!important;margin:0 6px 8px 0}}
+html[data-ui=grimorio] .hero .chip.n,html[data-ui=grimorio] .chips .chip.n{color:#f1e3c0}
+#estilo{white-space:nowrap}
+
+/* ===================== FUNDOS DINÂMICOS ===================== */
+html{background:var(--bg)}
+body{background:transparent!important;background-image:none!important}
+#bgfx{position:fixed;inset:0;z-index:-1;overflow:hidden;transition:opacity .7s ease;pointer-events:none;background:#0b1020}
+.bgl{position:absolute;inset:-6%;background-size:cover;background-position:center bottom;background-repeat:no-repeat;image-rendering:pixelated;translate:0 calc(var(--sy,0)*var(--k,0)*-.06px);animation:bgsway var(--d,20s) ease-in-out infinite alternate}
+.bgl[data-i="1"]{animation:none;translate:none;inset:0}
+@keyframes bgsway{from{transform:translate3d(calc(var(--a)*-1),0,0)}to{transform:translate3d(var(--a),0,0)}}
+@media(prefers-reduced-motion:reduce){.bgl{animation:none!important;translate:none!important}}
+/* painéis sobre o cenário */
+main{background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(3px);-webkit-backdrop-filter:blur(3px);border:2px solid color-mix(in srgb,var(--gold) 70%,transparent);margin:18px 18px 28px 0;padding-left:44px;padding-right:44px;box-shadow:0 10px 40px rgba(0,0,0,.28)}
+[data-theme=dark] main{background:color-mix(in srgb,var(--bg) 84%,transparent)}
+.rail{background:color-mix(in srgb,var(--navy) 90%,transparent);backdrop-filter:blur(3px)}
+@media(max-width:900px){main{margin:10px;padding:64px 16px 36px}.rail{margin:0}}
+main{background:linear-gradient(180deg,color-mix(in srgb,var(--bg) 52%,transparent) 0,color-mix(in srgb,var(--bg) 78%,transparent) 340px,color-mix(in srgb,var(--bg) 80%,transparent) 100%);backdrop-filter:blur(1.5px);-webkit-backdrop-filter:blur(1.5px)}
+[data-theme=dark] main{background:linear-gradient(180deg,color-mix(in srgb,var(--bg) 42%,transparent) 0,color-mix(in srgb,var(--bg) 72%,transparent) 340px,color-mix(in srgb,var(--bg) 76%,transparent) 100%)}
+body[data-bg=c] main{background:linear-gradient(180deg,color-mix(in srgb,var(--bg) 34%,transparent) 0,color-mix(in srgb,var(--bg) 62%,transparent) 340px,color-mix(in srgb,var(--bg) 66%,transparent) 100%)}
+.rail{background:color-mix(in srgb,var(--navy) 76%,transparent)}
+h1,.hero .hname{text-shadow:0 2px 10px color-mix(in srgb,var(--bg) 80%,transparent),0 0 2px color-mix(in srgb,var(--bg) 60%,transparent)}
+.crumbrow,.crumbs{text-shadow:0 1px 6px color-mix(in srgb,var(--bg) 85%,transparent)}
+/* desempenho em celular: sem blur de fundo, sem parallax na rolagem, camadas promovidas à GPU */
+.bgl{will-change:transform;backface-visibility:hidden}
+@media(max-width:900px),(pointer:coarse){
+main,.rail{backdrop-filter:none!important;-webkit-backdrop-filter:none!important}
+main{background:linear-gradient(180deg,color-mix(in srgb,var(--bg) 70%,transparent) 0,color-mix(in srgb,var(--bg) 84%,transparent) 300px,color-mix(in srgb,var(--bg) 86%,transparent) 100%)}
+[data-theme=dark] main{background:linear-gradient(180deg,color-mix(in srgb,var(--bg) 62%,transparent) 0,color-mix(in srgb,var(--bg) 80%,transparent) 300px,color-mix(in srgb,var(--bg) 82%,transparent) 100%)}
+body[data-bg=c] main{background:linear-gradient(180deg,color-mix(in srgb,var(--bg) 56%,transparent) 0,color-mix(in srgb,var(--bg) 74%,transparent) 300px,color-mix(in srgb,var(--bg) 76%,transparent) 100%)}
+.rail{background:color-mix(in srgb,var(--navy) 94%,transparent)}
+.bgl{inset:-3%;translate:none!important}
+.bgl[data-i="1"]{inset:0}
+}
+/* bordas do painel central por estilo */
+html[data-ui=retro] main{border:3px solid #fff;border-right-color:#404040;border-bottom-color:#404040;outline:2px solid #000;outline-offset:-1px;box-shadow:none}
+html[data-ui=grimorio] main{border:6px double #8a7a45;margin:18px 28px 28px 0}
+html[data-ui=grimorio][data-theme=dark] main{border-color:#b3a05a}
+html[data-ui=grimorio] main{padding-left:46px;padding-right:46px}
+@media(max-width:900px){html[data-ui=grimorio] main{margin:10px;padding:56px 16px 36px!important;border-width:4px}}
+html[data-ui=retro] body[data-bg] main{background:color-mix(in srgb,var(--bg) 80%,transparent);backdrop-filter:none}
+html[data-ui=grimorio] body[data-bg] main{background:color-mix(in srgb,var(--bg) 84%,transparent);backdrop-filter:none}
+html[data-ui=grimorio][data-theme=dark] body[data-bg] main{background:color-mix(in srgb,var(--bg) 82%,transparent)}
+html[data-ui=retro] h1,html[data-ui=retro] .hero .hname,html[data-ui=grimorio] .crumbs{text-shadow:none}

@@ -357,20 +357,54 @@ def nav(base,on):
     items=[('Raças','helmet',base+'racas.html')]+[(n,ic,base+k+'/index.html') for k,_,n,ic,_,_ in SECOES]+[('Glossário','book',base+'glossario.html')]
     a=''.join(f'<a class="nv{" on" if n==on else ""}" href="{h}"><span class="m">{svg(i)}</span>{n}</a>' for n,i,h in items)
     return f'<aside class="rail"><a href="{base}index.html" aria-label="Início"><img class="crest" src="{base}assets/avalon-icone.webp" alt="Avalon"></a>{a}</aside>'
-def page(base,title,body,on=None,desc=''):
+
+# Cenários de fundo: a = céu (dia/noite), b = céu poente/crepúsculo, c = cyberpunk
+BG_TECH={'analogo','construtos','cog-heads'}
+# a=dia/noite azul, b=rosa/roxo, e=laranja/carmesim, f=menta/turquesa, c=cyberpunk
+BG_RACA={'humano':'a','demi-humano':'a','elfo':'a','anjo':'a','gigante':'a','anao':'a','doggos':'a','felicatus':'a',
+ 'fada':'f','duende-polar':'f','insetoide':'f','slime':'f','metamorfo':'f',
+ 'demonios':'b','hexe':'b','morto-vivo':'b','makaianos':'b',
+ 'rakshasa':'e','lobisomem':'e','kobold':'e','goblin':'e'}
+BG_PAG={('origens','artefatos'):'e',('origens','tecnologia'):'c',('origens','sobrenatural'):'b',('origens','mundano'):'a',
+ ('sistemas','combate'):'e',('sistemas','dano'):'b',('sistemas','armas'):'a',('sistemas','modificadores'):'f',('sistemas','condicoes'):'b',('sistemas','missoes'):'a',('sistemas','afinidade'):'f',
+ ('mundo','avalon'):'a',('mundo','antory'):'f',('mundo','the-great-divide'):'e',('mundo','terrarium'):'c',('sistemas','party'):'b'}
+BG_PASTA={'racas':'a','origens':'b','sistemas':'f','mundo':'e'}
+def cena(pasta,sl=None):
+    if pasta=='racas' and sl in BG_TECH: return 'c'
+    if pasta=='racas' and sl: return BG_RACA.get(sl,'a')
+    if sl and (pasta,sl) in BG_PAG: return BG_PAG[(pasta,sl)]
+    return BG_PASTA.get(pasta,'a')
+def page(base,title,body,on=None,desc='',bg='a'):
     h=f'''<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex, nofollow">
 <title>{esc(title)}</title><meta name="description" content="{esc(desc)}">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Marcellus&family=Figtree:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap">
 <link rel="stylesheet" href="{base}assets/theme.css">
-<script>try{{var t=localStorage.getItem('tema')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');document.documentElement.dataset.theme=t;}}catch(e){{}}</script></head>
-<body>{nav(base,on)}<div class="toolbar"><button class="theme busca-btn" id="abrir-busca" type="button" aria-label="Buscar no site"><svg class="ic"><use href="{base}assets/sprite.svg#i-search"/></svg><span>Buscar</span><kbd>Ctrl K</kbd></button><button class="theme" id="tema" type="button" aria-label="Alternar tema"><svg class="ic"><use href="{base}assets/sprite.svg#i-moon"/></svg><span>Tema escuro</span></button></div>
+<script>try{{var t=localStorage.getItem('tema')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');document.documentElement.dataset.theme=t;document.documentElement.dataset.ui=localStorage.getItem('ui')||'retro';}}catch(e){{document.documentElement.dataset.ui='retro'}}</script></head>
+<body data-bg="{bg}">{nav(base,on)}<div class="toolbar"><button class="theme busca-btn" id="abrir-busca" type="button" aria-label="Buscar no site"><svg class="ic"><use href="{base}assets/sprite.svg#i-search"/></svg><span>Buscar</span><kbd>Ctrl K</kbd></button><button class="theme" id="tema" type="button" aria-label="Alternar tema"><svg class="ic"><use href="{base}assets/sprite.svg#i-moon"/></svg><span>Tema escuro</span></button><button class="theme" id="estilo" type="button" aria-label="Alternar estilo visual"><svg class="ic"><use href="{base}assets/sprite.svg#i-swords"/></svg><span>Estilo</span></button></div>
 <main>{body}</main><script>window.AV_BASE="{base}"</script><script src="{base}assets/busca-index.js"></script><script src="{base}assets/site.js"></script></body></html>'''
     h=h.replace('@@BASE@@',base)
     h=h.replace('href="'+base+'assets/sprite.svg#','href="#')
     spr=open(os.path.join(ROOT,'assets','sprite.svg'),encoding='utf-8').read().replace('<svg xmlns="http://www.w3.org/2000/svg">','<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">',1)
-    return h.replace('<body>','<body>'+spr,1)
+    return re.sub(r'(<body[^>]*>)',lambda m:m.group(1)+spr,h,count=1)
 
 SITEJS='''(function(){
+var e=document.getElementById('estilo');
+if(e){function ex(){e.querySelector('span').textContent='Estilo: '+(document.documentElement.dataset.ui==='grimorio'?'Grimório':'Retro')}
+ex();e.addEventListener('click',function(){var d=document.documentElement.dataset.ui==='grimorio'?'retro':'grimorio';document.documentElement.dataset.ui=d;try{localStorage.setItem('ui',d)}catch(x){}ex()});}
+/* fundos dinâmicos */
+var BGS={a:{light:['d',4],dark:['n',4]},b:{light:['p',5],dark:['v',4]},e:{light:['o',5],dark:['r',4]},f:{light:['m',4],dark:['t',4]},c:{light:['cd',5],dark:['cn',5]}};
+var bgBase=(window.AV_BASE||'');var bgCur=null;
+function bgBuild(){var k=document.body.dataset.bg||'a';var th=document.documentElement.dataset.theme==='dark'?'dark':'light';var sc=BGS[k][th];var key=k+th;if(bgCur&&bgCur.key===key)return;
+var w=document.createElement('div');w.id='bgfx';w.setAttribute('aria-hidden','true');w.dataset.scene=key;
+for(var i=1;i<=sc[1];i++){var l=document.createElement('div');l.className='bgl';l.dataset.i=i;l.style.backgroundImage='url('+bgBase+'assets/bg/'+sc[0]+'-'+i+'.png)';l.style.setProperty('--k',(i*0.9).toFixed(2));l.style.setProperty('--a',(5+i*5)+'px');l.style.setProperty('--d',(14+i*7)+'s');w.appendChild(l)}
+w.style.opacity=0;document.body.insertBefore(w,document.body.firstChild);
+requestAnimationFrame(function(){requestAnimationFrame(function(){w.style.opacity=1})});
+var old=bgCur&&bgCur.el;bgCur={key:key,el:w};if(old){old.style.opacity=0;setTimeout(function(){old.remove()},700)}}
+bgBuild();
+(function(){var t=document.getElementById('tema');if(t)t.addEventListener('click',function(){setTimeout(bgBuild,0)});
+var rm=matchMedia('(prefers-reduced-motion: reduce)').matches||matchMedia('(max-width:900px),(pointer:coarse)').matches;if(rm)return;var tk=false;
+addEventListener('scroll',function(){if(tk)return;tk=true;requestAnimationFrame(function(){document.documentElement.style.setProperty('--sy',Math.min(scrollY,700));tk=false})},{passive:true})})();
+
 var b=document.getElementById('tema');
 if(b){var u=b.querySelector('use');var base=u.getAttribute('href').split('#')[0];
 function ax(){var d=document.documentElement.dataset.theme==='dark';u.setAttribute('href',base+'#i-'+(d?'sun':'moon'));b.querySelector('span').textContent=d?'Tema claro':'Tema escuro'}
@@ -487,7 +521,7 @@ def build_group(pasta,paginas,fonte_dir,crumb_nome,crumb_href,on,desc_fmt):
             ant=f'<a class="rn" href="{prev[0]}.html" aria-label="Raça anterior: {esc(prev[1])}">{svg("arrow-left")}</a>' if prev else ''
             prox=f'<a class="rn" href="{nxt[0]}.html" aria-label="Próxima raça: {esc(nxt[1])}">{svg("arrow-right")}</a>' if nxt else ''
             crumb=f'<div class="crumbrow">{crumb}<div class="rjump">{ant}<label><span>Trocar de raça</span><select class="rj" aria-label="Ir para outra raça">{opts}</select></label>{prox}<a class="rn cmpl" href="../comparar.html">Comparar</a></div></div>'
-        out=page('../',f'{nm} · Avalon',crumb+body,on,desc_fmt.format(nm))
+        out=page('../',f'{nm} · Avalon',crumb+body,on,desc_fmt.format(nm),bg=cena(pasta,sl))
         open(os.path.join(ROOT,pasta,sl+'.html'),'w',encoding='utf-8').write(out)
     return metas
 
@@ -656,7 +690,7 @@ def main():
         ms=build_group(pasta,[(a,b) for a,b,_ in pags],k,nome,f'{pasta}/index.html',nome,'{} · Avalon')
         totais[k]=len(ms)
         corpo=f'<div class="ribbon first">{esc(nome)}</div><p class="lead2">{esc(desc)}</p><div class="cards wide">'+''.join(unit(m,'../') for m in ms)+'</div>'
-        open(os.path.join(ROOT,pasta,'index.html'),'w',encoding='utf-8').write(page('../',f'{nome} · Avalon',corpo,nome,desc))
+        open(os.path.join(ROOT,pasta,'index.html'),'w',encoding='utf-8').write(page('../',f'{nome} · Avalon',corpo,nome,desc,bg=cena(pasta)))
     paginas={'racas/'+a:(b,'racas/'+a+'.html') for a,b in RACAS}
     for k,pasta,nome,ic,desc,pags in SECOES:
         for sl,n,_ in pags: paginas[f'{k}/{sl}']=(n,f'{pasta}/{sl}.html')
@@ -688,7 +722,7 @@ def main():
     # página 404 amigável (o GitHub Pages usa o arquivo 404.html na raiz)
     c404=('<div class="banner"><div><h1>404</h1><p>Esta página não existe ou mudou de lugar. Volte ao início ou escolha uma seção no menu.</p>'
           f'<p class="more" style="text-align:left"><a class="btn" href="{BASE_PATH}index.html">Ir para o início</a></p></div></div>')
-    open(os.path.join(ROOT,'404.html'),'w',encoding='utf-8').write(page(BASE_PATH,'Página não encontrada · Avalon',c404,None,''))
+    open(os.path.join(ROOT,'404.html'),'w',encoding='utf-8').write(page(BASE_PATH,'Página não encontrada · Avalon',c404,None,'',bg='b'))
     ph=[('index.html','Início'),('racas.html','Raças'),('comparar.html','Raças')]+[(f'racas/{a}.html','Raças') for a,_ in RACAS]+[('glossario.html','Glossário')]
     for k,pasta,nome,ic,desc,pags in SECOES:
         ph.append((f'{pasta}/index.html',nome)); ph+=[(f'{pasta}/{sl}.html',nome) for sl,_,_ in pags]
