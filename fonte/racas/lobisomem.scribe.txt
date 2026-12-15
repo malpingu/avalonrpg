@@ -3,7 +3,7 @@ title (
 )
 
 head (
-# LOBISOMEM- Hp Base 100
+## LOBISOMEM - 100 HP Base
 ###+10% em FOR, DEX e CON
 #-15% SOR e EGO
 "Uma maldição acorda a fera dentro de você, te fazendo se sentir COMO UM MONSTRO (Você é isso mesmo)"

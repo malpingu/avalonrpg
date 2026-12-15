@@ -5,7 +5,7 @@ title (
     RAÇAS DE AVALON
 )
 head (
-# DOGGOS - Hp Base 50
+## DOGGOS - 50 HP Base
 ###+10% EGO e DES
 #-10% For e Mag
 "Diferentes de Demi-Humanos, Doggos nunca foram humanos, evoluindo para humanoides a partir de experimentos genéticos em cães domésticos."

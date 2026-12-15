@@ -656,3 +656,202 @@ html[data-ui=retro][data-theme=light] .crumbs a{border-bottom-color:#fff}
 html[data-ui=retro][data-theme=light] .catn a{-webkit-text-stroke:0}
 html[data-ui=grimorio][data-theme=light] .unit .art .ltr{color:#f3e2b0;border-color:#f3e2b0;background:rgba(20,8,30,.35)}
 html[data-ui=grimorio][data-theme=light] .md th,html[data-ui=grimorio][data-theme=light] .toc summary,html[data-ui=grimorio][data-theme=light] .toc summary em{color:#f3e2b0}
+
+/* ===== ESTILO PLATINUM (alternável) ===== */
+/* ===================== VERSÃO PLATINUM (fonte pixel recortada da imagem) ===================== */
+html[data-ui=platinum]{--bg:#cfdde1;--panel:#eef6f8;--panel2:#dbe9ed;--ink:#14262c;--muted:#53717a;--navy:#1d343c;--navy2:#2e7b8c;--gold:#2e7b8c;--gold2:#1f5c6a;--g1:46,123,140;--g2:31,92,106;--crimson:#c2365a;--teal:#2e7b8c;--good:#1f7a45;--bad:#c2365a;--neu:#2e6f95;--lat:rgba(46,123,140,.07);--on-navy:#e4f4f7;--hcol:#1d343c;--hline:#eef6f8;--hsh:rgba(20,38,44,.35)}
+html[data-ui=platinum][data-theme=dark]{--bg:#0e171b;--panel:#18262c;--panel2:#213640;--ink:#e4f4f7;--muted:#8fb0b8;--navy:#111d22;--navy2:#2f5560;--gold:#9fe0ea;--gold2:#d4f5fa;--g1:159,224,234;--g2:212,245,250;--crimson:#ff7d9a;--teal:#9fe0ea;--good:#8fe0a0;--bad:#ff8aa0;--neu:#9ec8ff;--lat:rgba(159,224,234,.05);--hcol:#d4f5fa;--hsh:rgba(0,0,0,.55)}
+html[data-ui=platinum][data-theme=dark]{--hline:#081216}
+html[data-ui=platinum] body{background-image:linear-gradient(var(--lat) 2px,transparent 2px),linear-gradient(90deg,var(--lat) 2px,transparent 2px);background-size:32px 32px;background-position:0 0}
+/* fonte pixel nos títulos */
+html[data-ui=platinum] h1,html[data-ui=platinum] h2,html[data-ui=platinum] h3,html[data-ui=platinum] .ribbon,html[data-ui=platinum] .hero .hname,html[data-ui=platinum] .banner h1,html[data-ui=platinum] .tile h3,html[data-ui=platinum] .unit .nm b,html[data-ui=platinum] .cmpt thead b,html[data-ui=platinum] #htip .hn{font-family:'Pixelify Sans','Avalon Pixel',monospace!important;font-weight:700;letter-spacing:.01em;color:var(--hcol);-webkit-text-stroke:.14em var(--hline);paint-order:stroke fill;text-shadow:0 .09em 0 var(--hsh)}
+html[data-ui=platinum] h1{font-size:64px;line-height:1.15}
+html[data-ui=platinum] h2{font-size:32px;line-height:1.25}
+html[data-ui=platinum] h3{font-size:32px;line-height:1.25}
+html[data-ui=platinum] .hero .hname{font-size:64px}
+html[data-ui=platinum] .banner h1{font-size:80px}
+html[data-ui=platinum] .ribbon{font-size:32px}
+html[data-ui=platinum] .unit .nm b{font-size:32px;line-height:1.1}
+html[data-ui=platinum] .tile h3{font-size:32px}
+html[data-ui=platinum] .cmpt thead b{font-size:32px}
+html[data-ui=platinum] #htip .hn{font-size:32px;line-height:1.1}
+@media(max-width:900px){html[data-ui=platinum] h1{font-size:48px}
+html[data-ui=platinum] .hero .hname{font-size:48px}
+html[data-ui=platinum] .banner h1{font-size:48px}
+html[data-ui=platinum] h2,html[data-ui=platinum] h3,html[data-ui=platinum] .ribbon{font-size:32px}
+html[data-ui=platinum] .unit .nm b{font-size:32px}}
+/* molduras em pixel art */
+html[data-ui=platinum] .panel,html[data-ui=platinum] .tile,html[data-ui=platinum] .filtro,html[data-ui=platinum] .skill,html[data-ui=platinum] .col,html[data-ui=platinum] .unit,html[data-ui=platinum] .banner,html[data-ui=platinum] .ribbon,html[data-ui=platinum] .portrait,html[data-ui=platinum] .theme,html[data-ui=platinum] .btn,html[data-ui=platinum] .rn,html[data-ui=platinum] .fbtn button,html[data-ui=platinum] #tip,html[data-ui=platinum] #htip,html[data-ui=platinum] .bbox,html[data-ui=platinum] .skins,html[data-ui=platinum] .cmpt{clip-path:none!important}
+html[data-ui=platinum] .panel::before,html[data-ui=platinum] .panel::after,html[data-ui=platinum] .banner::before,html[data-ui=platinum] .banner::after,html[data-ui=platinum] .unit::before,html[data-ui=platinum] .unit::after{display:none!important}
+html[data-ui=platinum] .panel,html[data-ui=platinum] .filtro,html[data-ui=platinum] .banner,html[data-ui=platinum] .portrait,html[data-ui=platinum] .cmpt,html[data-ui=platinum] #htip,html[data-ui=platinum] #tip,html[data-ui=platinum] .bbox,html[data-ui=platinum] .skins,html[data-ui=platinum] .unit{border:12px solid transparent;border-image:url(ui/pl-panel-light.png) 4 / 12px stretch;background:var(--panel);background-clip:padding-box;image-rendering:pixelated;border-radius:0}
+html[data-ui=platinum][data-theme=dark] .panel,html[data-ui=platinum][data-theme=dark] .filtro,html[data-ui=platinum][data-theme=dark] .banner,html[data-ui=platinum][data-theme=dark] .portrait,html[data-ui=platinum][data-theme=dark] .cmpt,html[data-ui=platinum][data-theme=dark] #htip,html[data-ui=platinum][data-theme=dark] #tip,html[data-ui=platinum][data-theme=dark] .bbox,html[data-ui=platinum][data-theme=dark] .skins,html[data-ui=platinum][data-theme=dark] .unit{border-image:url(ui/pl-panel.png) 4 / 12px stretch}
+html[data-ui=platinum] .panel{padding:6px 10px}
+html[data-ui=platinum] .filtro{padding:2px 8px}
+html[data-ui=platinum] .banner{background:var(--navy);padding:14px 22px;border-image-width:15px;border-width:15px}
+html[data-ui=platinum] .banner h1,html[data-ui=platinum] .banner p,html[data-ui=platinum] .banner blockquote{color:#e4f4f7;--hcol:#d4f5fa;--hline:#081216}
+html[data-ui=platinum] .banner blockquote{border-left-color:#9fe0ea;color:#bfe9f0}
+html[data-ui=platinum] .unit{background:var(--navy);padding:0;overflow:hidden}
+html[data-ui=platinum] .unit .art{margin:0}
+html[data-ui=platinum] .unit .nm{padding:8px 8px 8px;color:#e4f4f7}
+html[data-ui=platinum] .unit .nm b{--hcol:#d4f5fa;--hline:#081216;--hsh:rgba(0,0,0,.5)}
+html[data-ui=platinum] .ribbon{background:var(--navy);border:12px solid transparent;border-image:url(ui/pl-panel.png) 4 / 12px stretch;--hcol:#d4f5fa;--hline:#081216;padding:2px 22px;margin:30px 0 14px;background-clip:padding-box;image-rendering:pixelated;clip-path:none}
+html[data-ui=platinum] .ribbon.first{margin-top:44px}
+html[data-ui=platinum] .portrait{padding:0;background:var(--navy)}
+html[data-ui=platinum] .theme,html[data-ui=platinum] .btn,html[data-ui=platinum] .rn,html[data-ui=platinum] .fbtn button,html[data-ui=platinum] .cmpl,html[data-ui=platinum] #fz{border:9px solid transparent!important;border-image:url(ui/pl-btn.png) 3 / 9px stretch!important;background:var(--navy)!important;background-clip:padding-box!important;color:#d4f5fa!important;border-radius:0!important;padding:4px 10px!important;min-height:36px;display:inline-flex;align-items:center;justify-content:center;font-weight:700;image-rendering:pixelated;line-height:1.1}
+html[data-ui=platinum] .theme:hover,html[data-ui=platinum] .btn:hover,html[data-ui=platinum] .rn:hover,html[data-ui=platinum] .fbtn button:hover{border-image-source:url(ui/pl-btn-on.png)!important;background:var(--navy2)!important}
+html[data-ui=platinum] .fbtn button[aria-pressed=true]{border-image-source:url(ui/pl-btn-on.png)!important;background:#2f8f9f!important;color:#fff!important}
+html[data-ui=platinum] .btn{padding:8px 22px!important;min-height:46px}
+html[data-ui=platinum] .chip{border-radius:0;border:3px solid #081216;clip-path:none!important;font-weight:800}
+html[data-ui=platinum] .chip.n{background:#254552;color:#d4f5fa}
+html[data-ui=platinum] .chip.g{background:#1f6d45;color:#e8ffef}
+html[data-ui=platinum] .chip.b{background:#8f2a48;color:#ffe8ee}
+html[data-ui=platinum] .chip.a{background:#2c4f7a;color:#e4f1ff;border-style:solid}
+html[data-ui=platinum] .chip.x{background:#33444b;color:#c9dde2;border-style:solid}
+html[data-ui=platinum] .pl{border-radius:0}
+html[data-ui=platinum] select,html[data-ui=platinum] .fbusca input,html[data-ui=platinum] #cmp select,html[data-ui=platinum] .rjump select{border:3px solid #081216;box-shadow:inset 0 0 0 3px var(--gold);border-radius:0;background:var(--panel);color:var(--ink);padding:6px 12px}
+html[data-ui=platinum] .rail{background:#0f1a1f;border-right:0;box-shadow:inset -3px 0 0 #081216,inset -6px 0 0 #9fe0ea,inset -9px 0 0 #081216}
+html[data-ui=platinum] .nv{color:#d4f5fa}
+html[data-ui=platinum] .nv span.m{border-radius:0;border:3px solid #081216;background:#254552;box-shadow:inset 0 0 0 3px #9fe0ea;color:#d4f5fa}
+html[data-ui=platinum] .nv.on span.m{background:#9fe0ea;color:#081216;box-shadow:inset 0 0 0 3px #d4f5fa}
+html[data-ui=platinum] .nv.on{background:rgba(159,224,234,.12)!important}
+html[data-ui=platinum] .rail img.crest{border-radius:0;border:4px solid #081216;box-shadow:0 0 0 4px #9fe0ea,0 0 0 8px #081216}
+html[data-ui=platinum] .semhab,html[data-ui=platinum] .amostra{border-radius:0}
+html[data-ui=platinum] .kw{background:rgba(var(--g1),.18);border-radius:0}
+html[data-ui=platinum] .hero.variant{border-top:3px dotted var(--gold)}
+html[data-ui=platinum] .crumbs a{color:var(--navy2)}
+html[data-ui=platinum][data-theme=dark] .crumbs a{color:var(--gold2)}
+@media(max-width:900px){html[data-ui=platinum] .panel,html[data-ui=platinum] .filtro,html[data-ui=platinum] .cmpt,html[data-ui=platinum] .unit{border-width:9px;border-image-width:9px}
+html[data-ui=platinum] .banner{border-width:12px;border-image-width:12px}
+html[data-ui=platinum] .ribbon{border-width:9px;border-image-width:9px;padding:2px 12px}
+html[data-ui=platinum] .toolbar{position:static!important;justify-content:flex-end;padding:10px 14px 0}
+html[data-ui=platinum] main{padding-top:6px!important}
+html[data-ui=platinum] .cmpt{font-size:13.5px}
+html[data-ui=platinum] .cmpt th,html[data-ui=platinum] .cmpt td{padding:8px 5px}
+html[data-ui=platinum] .cmpt tbody th{width:64px;font-size:12px}
+html[data-ui=platinum] .cmpt thead img{width:44px;height:44px}
+html[data-ui=platinum] .cmpt .pl{font-size:12px;padding:2px 6px}
+html[data-ui=platinum] .cmpt thead b{font-size:16px}
+html[data-ui=platinum] .rjump{flex-wrap:wrap}
+html[data-ui=platinum] .rjump label span{display:none}
+html[data-ui=platinum] .rjump .cmpl{display:none}
+html[data-ui=platinum] .chips .chip,html[data-ui=platinum] .chip{font-size:14.5px!important;padding:2px 10px 2px 8px!important;margin:0 6px 8px 0}}
+html[data-ui=platinum] .hero .chip.n,html[data-ui=platinum] .chips .chip.n{background:#254552;color:#d4f5fa;border-color:#081216}
+html[data-ui=platinum] h1{font-size:60px}
+html[data-ui=platinum] .hero .hname{font-size:56px}
+html[data-ui=platinum] .banner h1{font-size:68px}
+html[data-ui=platinum] h2,html[data-ui=platinum] h3,html[data-ui=platinum] .ribbon,html[data-ui=platinum] .unit .nm b,html[data-ui=platinum] .tile h3,html[data-ui=platinum] .cmpt thead b,html[data-ui=platinum] #htip .hn{font-size:26px}
+html[data-ui=platinum] .unit .nm b{font-size:22px}
+html[data-ui=platinum] .tile h3{font-size:30px}
+@media(max-width:900px){html[data-ui=platinum] h1,html[data-ui=platinum] .hero .hname,html[data-ui=platinum] .banner h1{font-size:40px}
+html[data-ui=platinum] h2,html[data-ui=platinum] h3,html[data-ui=platinum] .ribbon,html[data-ui=platinum] .tile h3{font-size:24px}
+html[data-ui=platinum] .cmpt thead b{font-size:15px}}
+@media(max-width:900px){html[data-ui=platinum] main h1,html[data-ui=platinum] .hero h1,html[data-ui=platinum] .hero .hname{font-size:44px!important;line-height:1.1}}
+
+/* ===== ESTILO ASTRO (alternável) ===== */
+/* ===================== VERSÃO ASTRO (Astrology UI: céu noturno, ouro e pergaminho) ===================== */
+@font-face{font-family:'Cinzel';font-weight:500;src:url(ui/cinzel.woff2) format('woff2');font-display:swap}
+@font-face{font-family:'Alegreya SC';font-weight:700;src:url(ui/alegreya-sc.woff2) format('woff2');font-display:swap}
+html[data-ui=astro]{--fh:'Cinzel';--bg:#ebe1c3;--panel:#fbf5e3;--panel2:#f1e6c6;--ink:#1d1a38;--muted:#645d7c;--navy:#1b1844;--navy2:#3b3585;--gold:#a8821f;--gold2:#7a5c12;--g1:168,130,31;--g2:122,92,18;--crimson:#a8324a;--teal:#2f6f8f;--good:#2f6f4a;--bad:#a8324a;--neu:#4a3f9a;--lat:rgba(168,130,31,.05);--on-navy:#f3e8c4;--hcol:#1b1844}
+html[data-ui=astro][data-theme=dark]{--bg:#05060f;--panel:#0b0d24;--panel2:#12153a;--ink:#efe6cf;--muted:#aaa6c4;--navy:#080a1f;--navy2:#2a2a70;--gold:#d8b659;--gold2:#f3dd95;--g1:216,182,89;--g2:243,221,149;--crimson:#ff9f8e;--teal:#8fd0e6;--good:#9be0ad;--bad:#ff9f8e;--neu:#b7b0ff;--lat:rgba(216,182,89,.03);--hcol:#f3dd95}
+html[data-ui=astro]{background:var(--bg)}
+html[data-ui=astro] body{background:none;background-image:none}
+html[data-ui=astro] body::before,html[data-ui=astro] body::after{content:"";position:fixed;pointer-events:none;z-index:-1}
+html[data-ui=astro] body::before{inset:0;background:url(ui/as-stars1.webp) center/cover,url(ui/as-stars2.webp) center/cover;opacity:0}
+html[data-ui=astro][data-theme=dark] body::before{opacity:1}
+html[data-ui=astro] body::after{width:min(112vh,980px);aspect-ratio:1;right:-14vh;bottom:-22vh;background:url(ui/as-wheel.webp) center/contain no-repeat;opacity:.22;animation:astroGira 240s linear infinite}
+html[data-ui=astro][data-theme=dark] body::after{opacity:.30}
+@keyframes astroGira{to{transform:rotate(360deg)}}
+@media(max-width:900px),(pointer:coarse),(prefers-reduced-motion:reduce){html[data-ui=astro] body::after{animation:none;width:150vw;right:-60vw;bottom:-14vh;opacity:.16}}
+/* títulos */
+html[data-ui=astro] h1,html[data-ui=astro] h2,html[data-ui=astro] h3,html[data-ui=astro] .ribbon,html[data-ui=astro] .hero .hname,html[data-ui=astro] .banner h1,html[data-ui=astro] .tile h3,html[data-ui=astro] .unit .nm b,html[data-ui=astro] .cmpt thead b,html[data-ui=astro] #htip .hn{font-family:'Cinzel',Georgia,serif!important;font-weight:500;letter-spacing:.04em;color:var(--hcol)}
+html[data-ui=astro] .nv{font-family:'Alegreya SC',Georgia,serif;font-weight:700;font-size:16px;letter-spacing:.03em}
+html[data-ui=astro] .crumbs,html[data-ui=astro] .crumbs a{font-family:'Alegreya SC',Georgia,serif;font-weight:700;letter-spacing:.03em}
+html[data-ui=astro] h1{font-size:54px}
+html[data-ui=astro] .hero .hname{font-size:60px;letter-spacing:.06em}
+html[data-ui=astro] .banner h1{font-size:62px}
+html[data-ui=astro] h2,html[data-ui=astro] h3{font-size:28px}
+html[data-ui=astro] .ribbon{font-size:26px}
+html[data-ui=astro] .unit .nm b{font-size:21px;letter-spacing:.02em}
+html[data-ui=astro] .tile h3{font-size:24px}
+html[data-ui=astro] .cmpt thead b{font-size:19px}
+html[data-ui=astro] #htip .hn{font-size:22px}
+/* moldura: sem recorte, borda do pack */
+html[data-ui=astro] .panel,html[data-ui=astro] .tile,html[data-ui=astro] .filtro,html[data-ui=astro] .skill,html[data-ui=astro] .col,html[data-ui=astro] .unit,html[data-ui=astro] .banner,html[data-ui=astro] .ribbon,html[data-ui=astro] .portrait,html[data-ui=astro] .theme,html[data-ui=astro] .btn,html[data-ui=astro] .rn,html[data-ui=astro] .fbtn button,html[data-ui=astro] #tip,html[data-ui=astro] #htip,html[data-ui=astro] .bbox,html[data-ui=astro] .skins,html[data-ui=astro] .cmpt{clip-path:none!important}
+html[data-ui=astro] .panel::before,html[data-ui=astro] .panel::after,html[data-ui=astro] .banner::before,html[data-ui=astro] .banner::after,html[data-ui=astro] .unit::before,html[data-ui=astro] .unit::after,html[data-ui=astro] .portrait::before,html[data-ui=astro] .portrait::after{display:none!important}
+/* claro: pergaminho com filete duplo dourado */
+html[data-ui=astro] .panel,html[data-ui=astro] .tile,html[data-ui=astro] .filtro,html[data-ui=astro] .banner,html[data-ui=astro] .cmpt,html[data-ui=astro] #htip,html[data-ui=astro] #tip,html[data-ui=astro] .bbox,html[data-ui=astro] .skins{background:var(--panel);border:2px solid var(--gold);border-radius:16px;box-shadow:inset 0 0 0 5px var(--panel),inset 0 0 0 6.5px rgba(var(--g1),.55)}
+html[data-ui=astro] .unit,html[data-ui=astro] .portrait{background:var(--panel2);border:2px solid var(--gold);border-radius:16px;box-shadow:inset 0 0 0 4px var(--panel2),inset 0 0 0 5.5px rgba(var(--g1),.5);overflow:hidden}
+html[data-ui=astro] .panel{padding:20px 28px}
+html[data-ui=astro] .filtro{padding:12px 20px}
+html[data-ui=astro] .banner{padding:26px 34px}
+/* escuro: fundo de céu, filete dourado; a moldura raiada do pack fica só no banner */
+html[data-ui=astro][data-theme=dark] .panel,html[data-ui=astro][data-theme=dark] .tile,html[data-ui=astro][data-theme=dark] .filtro,html[data-ui=astro][data-theme=dark] .cmpt,html[data-ui=astro][data-theme=dark] #htip,html[data-ui=astro][data-theme=dark] #tip,html[data-ui=astro][data-theme=dark] .bbox,html[data-ui=astro][data-theme=dark] .skins{background:rgba(5,6,18,.84);box-shadow:inset 0 0 0 5px rgba(5,6,18,.84),inset 0 0 0 6.5px rgba(var(--g1),.45)}
+html[data-ui=astro][data-theme=dark] .unit,html[data-ui=astro][data-theme=dark] .portrait{background:rgba(8,9,28,.92);box-shadow:inset 0 0 0 4px rgba(8,9,28,.92),inset 0 0 0 5.5px rgba(var(--g1),.4)}
+html[data-ui=astro][data-theme=dark] .banner{border:16px solid transparent;border-image:url(ui/as-frame.png) 32 / 16px stretch;border-radius:0;box-shadow:none;background:rgba(3,4,12,.9);background-clip:padding-box;padding:14px 22px}
+/* faixa de título: pergaminho */
+html[data-ui=astro] .ribbon{background:none;border:0;border-image:url(ui/as-scroll.png) 0 96 fill / 0 60px stretch;border-style:solid;border-width:0 60px;padding:14px 4px 16px;margin:34px 0 16px;--hcol:#2a2210;color:#2a2210;min-height:62px;display:inline-block;line-height:1.1}
+html[data-ui=astro] .ribbon.first{margin-top:46px}
+html[data-ui=astro] .ribbon,html[data-ui=astro] .ribbon *{color:#2a2210!important}
+/* botões: barra escura com estrelas; ouro ao passar */
+html[data-ui=astro] .theme,html[data-ui=astro] .btn,html[data-ui=astro] .rn,html[data-ui=astro] .fbtn button,html[data-ui=astro] .cmpl,html[data-ui=astro] #fz{border:0!important;border-style:solid!important;border-width:0 22px!important;border-image:url(ui/as-btn.png) 0 44 fill / 0 22px stretch!important;background:none!important;color:#f3dd95!important;border-radius:0!important;padding:8px 2px!important;min-height:40px;display:inline-flex;align-items:center;justify-content:center;gap:8px;font-family:'Alegreya SC',Georgia,serif;font-weight:700;letter-spacing:.03em;font-size:16px;box-shadow:none!important;cursor:pointer}
+html[data-ui=astro] .theme:hover,html[data-ui=astro] .btn:hover,html[data-ui=astro] .rn:hover,html[data-ui=astro] .fbtn button:hover,html[data-ui=astro] .cmpl:hover,html[data-ui=astro] #fz:hover{border-image-source:url(ui/as-btn-h.png)!important;color:#1d1608!important;background:none!important}
+html[data-ui=astro] .fbtn button[aria-pressed=true]{border-image-source:url(ui/as-btn-h.png)!important;color:#1d1608!important;background:none!important}
+html[data-ui=astro] .btn{padding:14px 10px!important;min-height:54px;font-size:18px}
+/* chips e campos */
+html[data-ui=astro] .chip{font-weight:700}
+html[data-ui=astro] .unit .pl,html[data-ui=astro] .cmpt .pl{border:1.5px solid rgba(var(--g1),.6)}
+html[data-ui=astro] .unit .nm small .pl.n,html[data-ui=astro] .cmpt .pl.n{background:rgba(var(--g1),.16)!important;color:var(--ink)!important}
+html[data-ui=astro] .unit .nm small .pl.g,html[data-ui=astro] .cmpt .pl.g{background:rgba(70,150,100,.2)!important;color:var(--good)!important}
+html[data-ui=astro] .unit .nm small .pl.b,html[data-ui=astro] .cmpt .pl.b{background:rgba(190,60,80,.18)!important;color:var(--bad)!important}
+html[data-ui=astro] select,html[data-ui=astro] .fbusca input,html[data-ui=astro] #cmp select,html[data-ui=astro] .rjump select{border:2px solid var(--gold);border-radius:99px;background:var(--panel);color:var(--ink);padding:7px 16px;box-shadow:inset 0 0 0 3px var(--panel),inset 0 0 0 4px rgba(var(--g1),.45)}
+/* barra lateral: céu fixo, filete dourado */
+html[data-ui=astro] .rail{background:#070920 url(ui/as-stars2.webp) center/cover;border-right:2px solid var(--gold);box-shadow:inset -6px 0 0 #070920,inset -7.5px 0 0 rgba(216,182,89,.5);color:#efe6cf}
+html[data-ui=astro] .nv{color:#efe6cf;opacity:.82}
+html[data-ui=astro] .nv.on{opacity:1;background:linear-gradient(90deg,transparent,rgba(216,182,89,.16),transparent)!important}
+html[data-ui=astro] .nv span.m{background:#0e1030;border:1.5px solid #d8b659;color:#f3dd95}
+html[data-ui=astro] .nv.on span.m{background:#d8b659;color:#1a1530;box-shadow:0 0 18px rgba(243,221,149,.55)}
+html[data-ui=astro] .rail img.crest{border-radius:50%;box-shadow:0 0 0 2px #d8b659,0 0 0 6px #070920,0 0 0 7.5px rgba(216,182,89,.5)}
+html[data-ui=astro] .crumbs a{color:var(--navy2);border-bottom-color:var(--gold)}
+html[data-ui=astro][data-theme=dark] .crumbs a{color:var(--gold2)}
+html[data-ui=astro] .banner h1,html[data-ui=astro] .banner p,html[data-ui=astro] .banner blockquote{color:var(--ink)}
+html[data-ui=astro] .banner h1{color:var(--hcol)}
+html[data-ui=astro] .hero.variant{border-top:3px double var(--gold)}
+html[data-ui=astro][data-theme=dark] .unit .nm,html[data-ui=astro][data-theme=dark] .unit .nm b{color:var(--gold2)}
+html[data-ui=astro] .kw{background:rgba(var(--g1),.16)}
+@media(min-width:901px){html[data-ui=astro] .rjump{margin-top:50px}
+html[data-ui=astro] .rjump label span{display:none}
+html[data-ui=astro] .rjump .rn,html[data-ui=astro] .rjump .cmpl{border-width:0 16px!important;border-image-width:0 16px!important;font-size:14px}}
+@media(max-width:900px){html[data-ui=astro] h1,html[data-ui=astro] .hero .hname,html[data-ui=astro] .banner h1,html[data-ui=astro] main h1{font-size:38px!important}
+html[data-ui=astro] h2,html[data-ui=astro] h3{font-size:23px}
+html[data-ui=astro] .ribbon{font-size:21px}
+html[data-ui=astro] .tile h3{font-size:21px}
+html[data-ui=astro][data-theme=dark] .banner{border-width:12px;border-image-width:12px;padding:10px 14px}
+html[data-ui=astro] .ribbon{border-width:0 40px;border-image-width:0 40px;padding:10px 2px 12px}
+html[data-ui=astro] .theme,html[data-ui=astro] .btn,html[data-ui=astro] .rn,html[data-ui=astro] .fbtn button{border-width:0 20px!important;border-image-width:0 20px!important;min-height:40px;font-size:14px}
+html[data-ui=astro] .toolbar{position:static!important;justify-content:flex-end;padding:10px 14px 0}
+html[data-ui=astro] main{padding-top:6px!important}
+html[data-ui=astro] .cmpt{font-size:13.5px}
+html[data-ui=astro] .cmpt th,html[data-ui=astro] .cmpt td{padding:8px 5px}
+html[data-ui=astro] .cmpt tbody th{width:64px;font-size:12px}
+html[data-ui=astro] .cmpt thead img{width:44px;height:44px}
+html[data-ui=astro] .cmpt .pl{font-size:12px;padding:2px 6px}
+html[data-ui=astro] .cmpt thead b{font-size:15px}
+html[data-ui=astro] .rjump{flex-wrap:wrap}
+html[data-ui=astro] .rjump label span{display:none}
+html[data-ui=astro] .rjump .cmpl{display:none}
+html[data-ui=astro] .chips .chip,html[data-ui=astro] .chip{font-size:14.5px!important;padding:2px 10px 2px 8px!important;margin:0 6px 8px 0}}
+
+/* painel central e cenário por estilo (Platinum e Astro) */
+html[data-ui=platinum] main{border:12px solid transparent;border-image:url(ui/pl-panel-light.png) 4 / 12px stretch;background-clip:padding-box;image-rendering:pixelated;box-shadow:none;outline:0}
+html[data-ui=platinum][data-theme=dark] main{border-image-source:url(ui/pl-panel.png)}
+html[data-ui=platinum] body[data-bg] main{background:color-mix(in srgb,var(--bg) 82%,transparent);backdrop-filter:none}
+html[data-ui=platinum] h1,html[data-ui=platinum] .hero .hname{text-shadow:0 .09em 0 var(--hsh)}
+html[data-ui=astro] #bgfx{display:none}
+html[data-ui=astro] main{border:2px solid var(--gold);border-radius:18px;box-shadow:inset 0 0 0 5px color-mix(in srgb,var(--bg) 90%,transparent),inset 0 0 0 6.5px rgba(var(--g1),.5);backdrop-filter:none}
+html[data-ui=astro] body[data-bg] main{background:color-mix(in srgb,var(--bg) 90%,transparent)}
+html[data-ui=astro][data-theme=dark] body[data-bg] main{background:color-mix(in srgb,var(--bg) 78%,transparent)}
+html[data-ui=astro] h1,html[data-ui=astro] .hero .hname,html[data-ui=astro] .crumbrow,html[data-ui=astro] .crumbs{text-shadow:none}
+@media(min-width:901px){html[data-ui=platinum] .banner>div:first-child{max-width:560px}}
+html[data-ui=platinum][data-theme=light] .md th,html[data-ui=platinum][data-theme=light] .toc summary,html[data-ui=platinum][data-theme=light] .toc summary em{color:#d4f5fa}
+html[data-ui=astro][data-theme=light] .md th,html[data-ui=astro][data-theme=light] .toc summary,html[data-ui=astro][data-theme=light] .toc summary em{color:#f3dd95}
+@media(max-width:900px){html[data-ui=astro] .nv{font-size:11px;letter-spacing:0;line-height:1.15;text-align:center;min-width:0}html[data-ui=astro] .nv span.m{width:44px;height:44px}}

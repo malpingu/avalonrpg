@@ -2,7 +2,7 @@ title (
     RAÇAS DE AVALON
 )
 head (
-# Fadas - Hp Base ??
+## Fadas - ?? HP Base
 "Seres feéricos de outro mundo, as fadas criaram raízes no Nexus pela alta concentração mágica, embora muitos as enxerguem como produtos ou material."
 
 )

@@ -2,7 +2,7 @@ title (
     RAÇAS DE AVALON
 )
 head (
-# GIGANTES - Hp Base 100
+## GIGANTES - 100 HP Base
 ###+50% For e Con
 #-50% Sor e Des
 "São seres enormes que se vangloriam se sua força e de seu tamanho, sendo as suas maiores qualidades, podendo chegar a até 30 metros de altura. Dizem que os gigantes guardavam a antiga Yggdrasil ao lado dos elfos, dever esse que foi extinto com a ruptura do Nexus, assim como a Yggdrasil."

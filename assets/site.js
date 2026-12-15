@@ -1,7 +1,7 @@
 (function(){
 var e=document.getElementById('estilo');
-if(e){function ex(){e.querySelector('span').textContent='Estilo: '+(document.documentElement.dataset.ui==='grimorio'?'Grimório':'Retro')}
-ex();e.addEventListener('click',function(){var d=document.documentElement.dataset.ui==='grimorio'?'retro':'grimorio';document.documentElement.dataset.ui=d;avSet('ui',d);ex()});}
+if(e){var ES=['retro','grimorio','platinum','astro'],EN={retro:'Retro',grimorio:'Grimório',platinum:'Platinum',astro:'Astro'};function ex(){e.querySelector('span').textContent='Estilo: '+(EN[document.documentElement.dataset.ui]||'Retro')}
+ex();e.addEventListener('click',function(){var i=ES.indexOf(document.documentElement.dataset.ui);var d=ES[(i+1)%ES.length];document.documentElement.dataset.ui=d;avSet('ui',d);ex()});}
 /* fundos dinâmicos */
 var BGS={a:{light:['d',4],dark:['n',4]},b:{light:['p',5],dark:['v',4]},e:{light:['o',5],dark:['r',4]},f:{light:['m',4],dark:['t',4]},c:{light:['cd',5],dark:['cn',5]}};
 var bgBase=(window.AV_BASE||'');var bgCur=null;

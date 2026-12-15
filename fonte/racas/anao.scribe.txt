@@ -2,7 +2,7 @@ title (
     RAÇAS DE AVALON
 )
 head (
-# ANÕES - Hp Base 100
+## ANÕES - 100 HP Base
 ###+10% For e Con
 #-20% Mag
 "A Terra forjou a raça enânica do interior dos vulcões, com determinação inabalável, mentes inventivas e principalmente CORPOS ROBUSTOS, os Anões escavaram seu reinado a partir da rocha-mãe neste novo mundo."

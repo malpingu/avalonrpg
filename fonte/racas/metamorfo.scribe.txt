@@ -2,7 +2,7 @@ title (
     RAÇAS DE AVALON
 )
 head (
-# METAMORFO - Hp Base 50
+## METAMORFO - 50 HP Base
 
 ###+10% DES e CON
 #-10% EGO
