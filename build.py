@@ -355,7 +355,7 @@ def render_page(slug_, nome, texto, prev, nxt):
 # ---------- página ----------
 def nav(base,on):
     items=[('Raças','helmet',base+'racas.html')]+[(n,ic,base+k+'/index.html') for k,_,n,ic,_,_ in SECOES]+[('Criar ficha','check',base+'ficha/index.html'),('Glossário','book',base+'glossario.html'),('Novidades','bell',base+'novidades.html')]
-    a=''.join(f'<a class="nv{" on" if n==on else ""}" href="{h}"><span class="m">{svg(i)}</span>{n}</a>' for n,i,h in items)
+    a=''.join(f'<a class="nv{" on" if n==on else ""}" href="{h}"><span class="m" data-i="{i}">{svg(i)}</span>{n}</a>' for n,i,h in items)
     return f'<aside class="rail"><a href="{base}index.html" aria-label="Início"><img class="crest" src="{base}assets/avalon-icone.webp" alt="Avalon"></a>{a}</aside>'
 
 # Cenários de fundo: a = céu (dia/noite), b = céu poente/crepúsculo, c = cyberpunk
@@ -378,7 +378,7 @@ VERSAO=datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=-3))).st
 def page(base,title,body,on=None,desc='',bg='a'):
     h=f'''<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex, nofollow"><link rel="manifest" href="{base}manifest.webmanifest"><meta name="theme-color" content="#0f1a1f"><link rel="icon" href="{base}assets/icons/icon-192.png"><link rel="apple-touch-icon" href="{base}assets/icons/apple-touch-icon.png"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Avalon">
 <title>{esc(title)}</title><meta name="description" content="{esc(desc)}">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Marcellus&family=Figtree:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Kalam:wght@700&family=Patrick+Hand&family=Lora:wght@400;500;600&family=Inter:wght@450;500;600&family=Montserrat:wght@600;700&family=Marcellus&family=Figtree:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap">
 <link rel="stylesheet" href="{base}assets/theme.css">
 <script>(function(){{var D=document.documentElement;function rn(){{try{{var n=window.name||'';return n.indexOf('AV:')===0?JSON.parse(n.slice(3)):{{}}}}catch(e){{return {{}}}}}}window.avGet=function(k){{var v=null;try{{v=localStorage.getItem(k)}}catch(e){{}}return v||rn()[k]||null}};window.avSet=function(k,v){{try{{localStorage.setItem(k,v)}}catch(e){{}}var o=rn();o[k]=v;try{{window.name='AV:'+JSON.stringify(o)}}catch(e){{}}}};var P=function(k){{var m=location.search.match(new RegExp('[?&]'+k+'=([a-z]+)'));return m?m[1]:null}};var m=P('tema')||avGet('tema');m=(m==='light'||m==='dark')?m:'auto';var t=m==='auto'?(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'):m,u=P('ui')||avGet('ui')||'retro';D.dataset.theme=t;D.dataset.mode=m;D.dataset.ui=u;avSet('tema',m);avSet('ui',u)}})()</script></head>
 <body data-bg="{bg}">{nav(base,on)}<div class="toolbar"><button class="theme busca-btn" id="abrir-busca" type="button" aria-label="Buscar no site"><svg class="ic"><use href="{base}assets/sprite.svg#i-search"/></svg><span>Buscar</span><kbd>Ctrl K</kbd></button><button class="theme" id="tema" type="button" aria-label="Alternar tema"><svg class="ic"><use href="{base}assets/sprite.svg#i-moon"/></svg><span>Tema escuro</span></button><button class="theme" id="estilo" type="button" aria-label="Alternar estilo visual"><svg class="ic"><use href="{base}assets/sprite.svg#i-swords"/></svg><span>Estilo</span></button><button class="theme" id="imprimir" type="button" aria-label="Imprimir esta página"><svg class="ic"><use href="{base}assets/sprite.svg#i-printer"/></svg><span>Imprimir</span></button><button class="theme" id="instalar" type="button" hidden aria-label="Instalar o app"><svg class="ic"><use href="{base}assets/sprite.svg#i-download"/></svg><span>Instalar app</span></button></div>
@@ -390,7 +390,7 @@ def page(base,title,body,on=None,desc='',bg='a'):
 
 SITEJS='''(function(){
 var e=document.getElementById('estilo');
-if(e){var ES=['retro','grimorio','platinum','astro'],EN={retro:'Retro',grimorio:'Grimório',platinum:'Platinum',astro:'Astro'};function ex(){e.querySelector('span').textContent='Estilo: '+(EN[document.documentElement.dataset.ui]||'Retro')}
+if(e){var ES=['retro','grimorio','platinum','astro','glass','draw','leaf'],EN={retro:'Retro',grimorio:'Grimório',platinum:'Platinum',astro:'Astro',glass:'Glass',draw:'Desenho',leaf:'Folha'};function ex(){e.querySelector('span').textContent='Estilo: '+(EN[document.documentElement.dataset.ui]||'Retro')}
 ex();e.addEventListener('click',function(){var i=ES.indexOf(document.documentElement.dataset.ui);var d=ES[(i+1)%ES.length];document.documentElement.dataset.ui=d;avSet('ui',d);ex()});}
 /* fundos dinâmicos */
 var BGS={a:{light:['d',4],dark:['n',4]},b:{light:['p',5],dark:['v',4]},e:{light:['o',5],dark:['r',4]},f:{light:['m',4],dark:['t',4]},c:{light:['cd',5],dark:['cn',5]}};
@@ -713,6 +713,10 @@ setInterval(checar,20*60*1000);
 
 
 NOVIDADES=[
+ ('16/12/2026','Estilos Glass, Desenho e Folha',[
+  'Estilo Folha: molduras de madeira com contorno de tinta, folhas nos cantos, placas de título, lateral em casca de árvore e verdes de floresta, nos modos claro e escuro.',
+  'Estilo Desenho: traço à mão, com cantos irregulares, contorno de tinta, papel creme, sombra de caderno e títulos de marca-texto, nos modos claro e escuro.',
+  'Estilo Glass: vidro fosco com painéis translúcidos, bordas finas, botões em pílula e fundo em degradê aurora, nos modos claro e escuro.']),
  ('15/12/2026','App, busca com filtros e impressão',[
   'O site pode ser instalado como app, no celular e no computador, e abre mesmo sem internet depois da primeira visita.',
   'Quando uma versão nova do site é publicada, aparece um aviso para atualizar.',
@@ -883,7 +887,7 @@ def main():
     tiles.append(('check','Criar ficha','Modelo para copiar, campos explicados e formulário que monta a ficha.','modelo + formulário','ficha/index.html'))
     tiles.append(('book','Glossário','Condições, distâncias e outros termos explicados.',f'{len(GLOSS)} termos','glossario.html'))
     tiles.append(('bell','Novidades','O que mudou no site e como instalar o app no celular.','versão '+VERSAO,'novidades.html'))
-    tl=''.join(f'<a class="panel tile" href="{h}"><div class="m">{svg(i)}</div><h3>{t}</h3><p>{d}</p>{decos.get(t,"")}<b>{c}</b></a>' for i,t,d,c,h in tiles)
+    tl=''.join(f'<a class="panel tile" href="{h}"><div class="m" data-i="{i}">{svg(i)}</div><h3>{t}</h3><p>{d}</p>{decos.get(t,"")}<b>{c}</b></a>' for i,t,d,c,h in tiles)
     home=(f'<div class="banner"><div><h1>AVALON</h1><blockquote>“O Nexus se partiu. E com ele, a ilusão de que os mundos eram separados.”</blockquote><p>Há noventa anos, a quebra do Nexus distorceu o tempo e o espaço, misturando mundos inteiros. Reinos em ruínas se fundiram para sobreviver, e foi nesse equilíbrio frágil que os demônios voltaram, agora sob um conselho de alto grau, tomando terras e devorando o que restou da ordem. As nações mais poderosas fundaram a Guilda, última linha de defesa contra a extinção.</p></div>'
           f'<img class="big" src="assets/avalon-icone.webp" alt="Ícone de Avalon"></div><div class="tiles">{tl}</div>'
           f'<div class="ribbon">Raças do Nexus</div><div class="cards">'+''.join(unit(m) for m in metas[:10])+'</div>'
