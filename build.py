@@ -2,7 +2,7 @@
 """Gera o site de Avalon a partir do texto original do Scribe (pasta fonte/).
 Uso: python3 build.py
 """
-import re, os, html, json, glob, collections
+import re, os, html, json, glob, collections, datetime
 import markdown
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
@@ -36,7 +36,7 @@ for _s in SECOES:
 
 # ---------- ícones ----------
 ICONS = ['heart','droplet','bolt','sword','shield','book','map-2','wand','circle-plus','circle-minus','circle-dot','sun','moon',
-         'ruler-2','users','compass','check','helmet','bow','swords','arrow-left','arrow-right','hourglass','target','photo','external-link','clock','dice','search','x','palette']
+         'ruler-2','users','compass','check','helmet','bow','swords','arrow-left','arrow-right','hourglass','target','photo','external-link','clock','dice','search','x','palette','printer','bell','download']
 def build_sprite():
     d='/tmp/icons/node_modules/@tabler/icons/icons/outline/'
     s='<svg xmlns="http://www.w3.org/2000/svg">'
@@ -354,7 +354,7 @@ def render_page(slug_, nome, texto, prev, nxt):
 
 # ---------- página ----------
 def nav(base,on):
-    items=[('Raças','helmet',base+'racas.html')]+[(n,ic,base+k+'/index.html') for k,_,n,ic,_,_ in SECOES]+[('Criar ficha','check',base+'ficha/index.html'),('Glossário','book',base+'glossario.html')]
+    items=[('Raças','helmet',base+'racas.html')]+[(n,ic,base+k+'/index.html') for k,_,n,ic,_,_ in SECOES]+[('Criar ficha','check',base+'ficha/index.html'),('Glossário','book',base+'glossario.html'),('Novidades','bell',base+'novidades.html')]
     a=''.join(f'<a class="nv{" on" if n==on else ""}" href="{h}"><span class="m">{svg(i)}</span>{n}</a>' for n,i,h in items)
     return f'<aside class="rail"><a href="{base}index.html" aria-label="Início"><img class="crest" src="{base}assets/avalon-icone.webp" alt="Avalon"></a>{a}</aside>'
 
@@ -374,14 +374,15 @@ def cena(pasta,sl=None):
     if pasta=='racas' and sl: return BG_RACA.get(sl,'a')
     if sl and (pasta,sl) in BG_PAG: return BG_PAG[(pasta,sl)]
     return BG_PASTA.get(pasta,'a')
+VERSAO=datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=-3))).strftime('%Y%m%d.%H%M')
 def page(base,title,body,on=None,desc='',bg='a'):
-    h=f'''<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex, nofollow">
+    h=f'''<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex, nofollow"><link rel="manifest" href="{base}manifest.webmanifest"><meta name="theme-color" content="#0f1a1f"><link rel="icon" href="{base}assets/icons/icon-192.png"><link rel="apple-touch-icon" href="{base}assets/icons/apple-touch-icon.png"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Avalon">
 <title>{esc(title)}</title><meta name="description" content="{esc(desc)}">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Marcellus&family=Figtree:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap">
 <link rel="stylesheet" href="{base}assets/theme.css">
 <script>(function(){{var D=document.documentElement;function rn(){{try{{var n=window.name||'';return n.indexOf('AV:')===0?JSON.parse(n.slice(3)):{{}}}}catch(e){{return {{}}}}}}window.avGet=function(k){{var v=null;try{{v=localStorage.getItem(k)}}catch(e){{}}return v||rn()[k]||null}};window.avSet=function(k,v){{try{{localStorage.setItem(k,v)}}catch(e){{}}var o=rn();o[k]=v;try{{window.name='AV:'+JSON.stringify(o)}}catch(e){{}}}};var P=function(k){{var m=location.search.match(new RegExp('[?&]'+k+'=([a-z]+)'));return m?m[1]:null}};var m=P('tema')||avGet('tema');m=(m==='light'||m==='dark')?m:'auto';var t=m==='auto'?(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'):m,u=P('ui')||avGet('ui')||'retro';D.dataset.theme=t;D.dataset.mode=m;D.dataset.ui=u;avSet('tema',m);avSet('ui',u)}})()</script></head>
-<body data-bg="{bg}">{nav(base,on)}<div class="toolbar"><button class="theme busca-btn" id="abrir-busca" type="button" aria-label="Buscar no site"><svg class="ic"><use href="{base}assets/sprite.svg#i-search"/></svg><span>Buscar</span><kbd>Ctrl K</kbd></button><button class="theme" id="tema" type="button" aria-label="Alternar tema"><svg class="ic"><use href="{base}assets/sprite.svg#i-moon"/></svg><span>Tema escuro</span></button><button class="theme" id="estilo" type="button" aria-label="Alternar estilo visual"><svg class="ic"><use href="{base}assets/sprite.svg#i-swords"/></svg><span>Estilo</span></button></div>
-<main>{body}</main><script>window.AV_BASE="{base}"</script><script src="{base}assets/busca-index.js"></script><script src="{base}assets/site.js"></script></body></html>'''
+<body data-bg="{bg}">{nav(base,on)}<div class="toolbar"><button class="theme busca-btn" id="abrir-busca" type="button" aria-label="Buscar no site"><svg class="ic"><use href="{base}assets/sprite.svg#i-search"/></svg><span>Buscar</span><kbd>Ctrl K</kbd></button><button class="theme" id="tema" type="button" aria-label="Alternar tema"><svg class="ic"><use href="{base}assets/sprite.svg#i-moon"/></svg><span>Tema escuro</span></button><button class="theme" id="estilo" type="button" aria-label="Alternar estilo visual"><svg class="ic"><use href="{base}assets/sprite.svg#i-swords"/></svg><span>Estilo</span></button><button class="theme" id="imprimir" type="button" aria-label="Imprimir esta página"><svg class="ic"><use href="{base}assets/sprite.svg#i-printer"/></svg><span>Imprimir</span></button><button class="theme" id="instalar" type="button" hidden aria-label="Instalar o app"><svg class="ic"><use href="{base}assets/sprite.svg#i-download"/></svg><span>Instalar app</span></button></div>
+<main>{body}</main><script>window.AV_BASE="{base}";window.AV_VERSAO="{VERSAO}"</script><script src="{base}assets/busca-index.js"></script><script src="{base}assets/site.js"></script></body></html>'''
     h=h.replace('@@BASE@@',base)
     h=h.replace('href="'+base+'assets/sprite.svg#','href="#')
     spr=open(os.path.join(ROOT,'assets','sprite.svg'),encoding='utf-8').read().replace('<svg xmlns="http://www.w3.org/2000/svg">','<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">',1)
@@ -607,7 +608,7 @@ var idx=window.AV_INDEX||[],base=window.AV_BASE||'';
 var btn=document.getElementById('abrir-busca');
 function norm(t){return t.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'')}
 var ov=document.createElement('div');ov.className='bov';ov.hidden=true;
-ov.innerHTML='<div class="bbox" role="dialog" aria-modal="true" aria-label="Buscar no site"><div class="bin"><svg class="ic"><use href="#i-search"/></svg><input id="bq" type="search" placeholder="Buscar raça, habilidade, regra ou termo" autocomplete="off" aria-controls="blista"><kbd>Esc</kbd></div><ul id="blista" role="listbox"></ul><p class="bdica"></p></div>';
+ov.innerHTML='<div class="bbox" role="dialog" aria-modal="true" aria-label="Buscar no site"><div class="bin"><svg class="ic"><use href="#i-search"/></svg><input id="bq" type="search" placeholder="Buscar raça, habilidade, regra ou termo" autocomplete="off" aria-controls="blista"><kbd>Esc</kbd></div><div class="bf" id="bf" role="group" aria-label="Filtrar por área"><button type="button" data-k="" aria-pressed="true">Tudo</button><button type="button" data-k="racas" aria-pressed="false">Raças</button><button type="button" data-k="origens" aria-pressed="false">Origens</button><button type="button" data-k="sistemas" aria-pressed="false">Sistemas</button><button type="button" data-k="mundo" aria-pressed="false">O mundo</button><button type="button" data-k="glossario" aria-pressed="false">Glossário</button><button type="button" data-p="1" aria-pressed="false" title="Mostrar só páginas inteiras, sem seções">Só páginas</button></div><ul id="blista" role="listbox"></ul><p class="bdica"></p></div>';
 document.body.appendChild(ov);
 var q=ov.querySelector('#bq'),ul=ov.querySelector('#blista'),dica=ov.querySelector('.bdica'),sel=0,res=[],ant=null;
 function pontua(it,ts){var t=norm(it.t),s=norm(it.s||''),d=norm(it.d||''),p=0;
@@ -617,14 +618,23 @@ function pontua(it,ts){var t=norm(it.t),s=norm(it.s||''),d=norm(it.d||''),p=0;
  if(it.u.indexOf('#')<0)p+=1;
  return p}
 function marca(){[].forEach.call(ul.children,function(li,i){var on=i===sel;li.classList.toggle('on',on);li.setAttribute('aria-selected',on)});var c=ul.children[sel];if(c){q.setAttribute('aria-activedescendant',c.id);c.scrollIntoView({block:'nearest'})}else q.removeAttribute('aria-activedescendant')}
+var area='',soPag=false,bf=ov.querySelector('#bf');
+function kind(u){return (u.indexOf('racas')===0||u.indexOf('comparar')===0)?'racas':u.indexOf('origens/')===0?'origens':u.indexOf('sistemas/')===0?'sistemas':u.indexOf('mundo/')===0?'mundo':u.indexOf('glossario')===0?'glossario':'outros'}
 function render(){
- var v=q.value.trim(),ts=norm(v).split(/\s+/).filter(Boolean);
- if(!ts.length){res=[];ul.innerHTML='';dica.textContent='Digite parte do nome de uma raça, habilidade, regra ou termo.';return}
- res=idx.map(function(it){return [pontua(it,ts),it]}).filter(function(x){return x[0]>0}).sort(function(a,b){return b[0]-a[0]}).slice(0,12).map(function(x){return x[1]});
+ var v=q.value.trim(),ts=norm(v).split(/\s+/).filter(Boolean),nav=false;
+ var pool=idx.filter(function(it){return(!area||kind(it.u)===area)&&(!soPag||it.u.indexOf('#')<0)});
+ if(!ts.length){
+  if(!area&&!soPag){res=[];ul.innerHTML='';dica.textContent='Digite parte do nome de uma raça, habilidade, regra ou termo, ou escolha um filtro para navegar pela lista.';return}
+  nav=true;res=pool.slice().sort(function(a,b){return a.t.localeCompare(b.t,'pt')}).slice(0,80)}
+ else res=pool.map(function(it){return [pontua(it,ts),it]}).filter(function(x){return x[0]>0}).sort(function(a,b){return b[0]-a[0]}).slice(0,12).map(function(x){return x[1]});
  sel=0;ul.innerHTML='';
  res.forEach(function(it,i){var li=document.createElement('li');li.id='b'+i;li.setAttribute('role','option');
   var a=document.createElement('a');a.href=base+it.u;var b=document.createElement('b');b.textContent=it.t;var sm=document.createElement('small');sm.textContent=it.s+(it.d?' — '+it.d:'');a.appendChild(b);a.appendChild(sm);li.appendChild(a);ul.appendChild(li)});
- dica.textContent=res.length?'':'Nada encontrado para “'+v+'”.';marca()}
+ dica.textContent=res.length?(nav?res.length+' resultado'+(res.length>1?'s':'')+' na lista.':''):'Nada encontrado para “'+v+'”'+(area||soPag?' com esse filtro':'')+'.';marca()}
+bf.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;
+ if(b.dataset.p){soPag=!soPag;b.setAttribute('aria-pressed',soPag)}
+ else{area=b.dataset.k;[].forEach.call(bf.querySelectorAll('button[data-k]'),function(x){x.setAttribute('aria-pressed',x===b)})}
+ render();b.focus()});
 function abrir(){ant=document.activeElement;ov.hidden=false;document.body.classList.add('bopen');q.value='';render();q.focus()}
 function fechar(){ov.hidden=true;document.body.classList.remove('bopen');if(ant&&ant.focus)ant.focus()}
 if(btn)btn.addEventListener('click',abrir);
@@ -638,7 +648,7 @@ document.addEventListener('keydown',function(e){
  else if(e.key==='ArrowDown'){e.preventDefault();if(res.length){sel=(sel+1)%res.length;marca()}}
  else if(e.key==='ArrowUp'){e.preventDefault();if(res.length){sel=(sel-1+res.length)%res.length;marca()}}
  else if(e.key==='Enter'&&res[sel]){e.preventDefault();avGo(base+res[sel].u)}
- else if(e.key==='Tab'){e.preventDefault();q.focus()}});
+ else if(e.key==='Tab'){e.preventDefault();var fs=[q].concat([].slice.call(bf.querySelectorAll('button'))),i=fs.indexOf(document.activeElement);i=e.shiftKey?(i<=0?fs.length-1:i-1):(i+1)%fs.length;fs[i].focus()}});
 })();
 
 /* filtro da lista de raças */
@@ -664,6 +674,114 @@ inp.addEventListener('input',aplicar);
 
 SITEJS+=r'''
 '''
+
+
+SITEJS+=r'''
+/* app: service worker, aviso de versão nova, instalar e imprimir */
+(function(){
+var base=window.AV_BASE||'',atual=window.AV_VERSAO||'';
+var imp=document.getElementById('imprimir');if(imp)imp.addEventListener('click',function(){window.print()});
+if(!/^https?:$/.test(location.protocol))return;
+if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register(base+'sw.js').catch(function(){})})}
+var dp=null,bi=document.getElementById('instalar');
+window.addEventListener('beforeinstallprompt',function(e){e.preventDefault();dp=e;if(bi)bi.hidden=false});
+if(bi)bi.addEventListener('click',function(){if(!dp)return;dp.prompt();dp.userChoice.then(function(){dp=null;bi.hidden=true})});
+window.addEventListener('appinstalled',function(){if(bi)bi.hidden=true});
+var av=null;
+function aviso(v){
+ try{if(sessionStorage.getItem('av-ignorar')===v)return}catch(e){}
+ if(av)return;
+ av=document.createElement('div');av.className='avviso';av.setAttribute('role','status');
+ av.innerHTML='<p><b>Há uma versão nova do site.</b> Atualize para ver as mudanças.</p><div><button type="button" class="btn" id="av-ok">Atualizar agora</button><a class="btn sec" href="'+base+'novidades.html">Ver novidades</a><button type="button" class="btn sec" id="av-no">Depois</button></div>';
+ document.body.appendChild(av);
+ av.querySelector('#av-ok').addEventListener('click',function(){
+  var fim=function(){location.reload()};
+  var ps=[];
+  if(window.caches)ps.push(caches.keys().then(function(ks){return Promise.all(ks.filter(function(k){return k.indexOf('avalon-')===0&&k!=='avalon-ext'}).map(function(k){return caches.delete(k)}))}));
+  if(navigator.serviceWorker)ps.push(navigator.serviceWorker.getRegistration().then(function(r){return r&&r.update()}));
+  Promise.all(ps).then(fim,fim)});
+ av.querySelector('#av-no').addEventListener('click',function(){try{sessionStorage.setItem('av-ignorar',v)}catch(e){}av.remove();av=null});
+}
+function checar(){if(!atual||document.hidden)return;
+ fetch(base+'versao.json?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.json()}).then(function(j){if(j&&j.v&&j.v!==atual)aviso(j.v)}).catch(function(){})}
+setTimeout(checar,2500);
+document.addEventListener('visibilitychange',function(){if(!document.hidden)checar()});
+window.addEventListener('online',checar);
+setInterval(checar,20*60*1000);
+})();
+'''
+
+
+NOVIDADES=[
+ ('15/12/2026','App, busca com filtros e impressão',[
+  'O site pode ser instalado como app, no celular e no computador, e abre mesmo sem internet depois da primeira visita.',
+  'Quando uma versão nova do site é publicada, aparece um aviso para atualizar.',
+  'A busca (Ctrl K) tem filtros por área (Raças, Origens, Sistemas, O mundo e Glossário) e a opção "Só páginas". Escolhendo um filtro sem digitar nada, dá para navegar pela lista inteira da área.',
+  'Botão Imprimir, com layout próprio para papel e PDF: fundo branco e sem menus.',
+  'Esta página de Novidades.']),
+ ('15/12/2026','Estilos Platinum e Astro',[
+  'O botão Estilo agora alterna entre Retro, Grimório, Platinum e Astro, cada um nos modos claro, escuro e automático.',
+  'Lobisomem com o HP base embaixo do título, e os títulos de HP padronizados em Anões, Demônios, Doggos, Fadas, Gigantes e Metamorfo.']),
+ ('14/12/2026','Criar ficha e novas páginas de Sistemas',[
+  'Criar ficha: modelo para copiar, campos explicados, formulário opcional que monta a ficha e a Pocket Att, a ficha de atualização.',
+  'Origens em catálogo, com uma página para cada origem.',
+  'Novas páginas em Sistemas: O básico do básico, XP e níveis, Atributos, Forja, Loot, Invocações, Pets, Necromancia, Multis, Guilda (Qphone e Loja) e Sistema de Fé.',
+  'O estilo e o tema escolhidos continuam valendo ao trocar de página, e o tema pode seguir o sistema do aparelho.',
+  'Correções de legibilidade em tabelas, cartões e no caminho no topo das páginas.']),
+ ('Versões anteriores','Base do site',[
+  '24 raças, incluindo o Duende Polar, regiões do mundo, glossário de condições e comparador de raças.',
+  'Dois estilos alternáveis (Retro e Grimório) e fundos animados por seção.'])]
+
+def pagina_novidades():
+    sec=''.join(f'<section class="panel nov"><p class="nd">{esc(d)}</p><h2>{esc(t)}</h2><ul>'+''.join(f'<li>{esc(i)}</li>' for i in its)+'</ul></section>' for d,t,its in NOVIDADES)
+    inst=('<section class="panel nov"><h2>Instalar o app</h2><ul>'
+          '<li><b>Android (Chrome):</b> use o botão <b>Instalar app</b> da barra do site, quando ele aparecer, ou o menu ⋮ e <i>Instalar app</i> / <i>Adicionar à tela inicial</i>.</li>'
+          '<li><b>iPhone (Safari):</b> toque em Compartilhar e depois em <i>Adicionar à Tela de Início</i>.</li>'
+          '<li><b>Computador (Chrome ou Edge):</b> clique no ícone de instalar na barra de endereço ou use o botão <b>Instalar app</b> do site.</li></ul>'
+          '<p>O app confere sozinho se há versão nova: ao abrir, ao voltar para a aba e a cada 20 minutos. Havendo, aparece um aviso com o botão <b>Atualizar agora</b>.</p></section>')
+    return ('<div class="ribbon first">Novidades</div><p class="lead2">O que mudou no site, da versão mais recente para a mais antiga.</p>'
+            +sec+'<div class="ribbon" id="instalar-app">Instalar o app</div>'+inst+f'<p class="vsite">Versão do site: {VERSAO}</p>')
+
+def pwa(arquivos):
+    from PIL import Image
+    d=os.path.join(ROOT,'assets','icons');os.makedirs(d,exist_ok=True)
+    if not os.path.exists(os.path.join(d,'icon-512.png')):
+        src=Image.open(os.path.join(ROOT,'assets','avalon-icone.webp')).convert('RGB')
+        def mk(n,size,pad):
+            bg=Image.new('RGB',(size,size),(15,26,31));k=int(size*(1-2*pad));im=src.resize((k,k),Image.LANCZOS);bg.paste(im,((size-k)//2,(size-k)//2));bg.save(os.path.join(d,n))
+        mk('icon-192.png',192,.06);mk('icon-512.png',512,.06);mk('icon-maskable-512.png',512,.17);mk('apple-touch-icon.png',180,.06)
+    man={'name':'Avalon RPG','short_name':'Avalon','description':'Livro de regras do RPG Avalon','lang':'pt-BR','start_url':'./index.html','scope':'./','display':'standalone','background_color':'#0f1a1f','theme_color':'#0f1a1f',
+         'icons':[{'src':'assets/icons/icon-192.png','sizes':'192x192','type':'image/png'},{'src':'assets/icons/icon-512.png','sizes':'512x512','type':'image/png'},{'src':'assets/icons/icon-maskable-512.png','sizes':'512x512','type':'image/png','purpose':'maskable'}]}
+    open(os.path.join(ROOT,'manifest.webmanifest'),'w',encoding='utf-8').write(json.dumps(man,ensure_ascii=False,indent=1))
+    open(os.path.join(ROOT,'versao.json'),'w',encoding='utf-8').write(json.dumps({'v':VERSAO}))
+    lista=['./']+['./'+a for a in arquivos]
+    sw=SW_TXT.replace('@@V@@',VERSAO).replace('@@LISTA@@',json.dumps(lista,ensure_ascii=False))
+    open(os.path.join(ROOT,'sw.js'),'w',encoding='utf-8').write(sw)
+
+def arquivos_do_site():
+    out=[]
+    for dp,dn,fn in os.walk(ROOT):
+        dn[:]=[x for x in dn if x not in ('.git','fonte','node_modules','__pycache__')]
+        for f in fn:
+            rel=os.path.relpath(os.path.join(dp,f),ROOT).replace(os.sep,'/')
+            if rel in ('sw.js','versao.json','build.py','.nojekyll') or rel.endswith(('.zip','.py','.pyc','.txt','.md')): continue
+            out.append(rel)
+    return sorted(out)
+
+SW_TXT=r"""/* Avalon: service worker. Gerado por build.py (não edite). */
+var V='@@V@@',C='avalon-'+V,E='avalon-ext',CORE=@@LISTA@@;
+self.addEventListener('install',function(e){e.waitUntil(caches.open(C).then(function(c){return c.addAll(CORE)}).then(function(){return self.skipWaiting()}))});
+self.addEventListener('activate',function(e){e.waitUntil(caches.keys().then(function(ks){return Promise.all(ks.filter(function(k){return k.indexOf('avalon-')===0&&k!==C&&k!==E}).map(function(k){return caches.delete(k)}))}).then(function(){return self.clients.claim()}))});
+function trim(c){return c.keys().then(function(ks){var n=ks.length-200;return n>0?Promise.all(ks.slice(0,n).map(function(k){return c.delete(k)})):0})}
+self.addEventListener('fetch',function(e){
+ var r=e.request;if(r.method!=='GET')return;var u=new URL(r.url);
+ if(u.origin===location.origin){
+  e.respondWith(fetch(r,{cache:'no-cache'}).then(function(res){if(res&&res.ok){var cp=res.clone();caches.open(C).then(function(c){c.put(r,cp)})}return res}).catch(function(){return caches.match(r,{ignoreSearch:true}).then(function(m){return m||caches.match('./404.html')})}));
+ }else if(/\.(png|jpe?g|webp|gif|svg|woff2?)(\?|$)/i.test(u.pathname)||u.hostname.indexOf('fonts.g')===0){
+  e.respondWith(caches.open(E).then(function(c){return c.match(r).then(function(m){return m||fetch(r).then(function(res){if(res&&(res.ok||res.type==='opaque')){c.put(r,res.clone());trim(c)}return res})})}));
+ }
+});
+"""
 
 def pagina_glossario(paginas):
     uso=collections.defaultdict(list)
@@ -764,23 +882,27 @@ def main():
         tiles.append((ic,nome,desc,(f'{totais[k]} origens' if k=='origens' else f'{len(pags)} páginas'),pasta+'/index.html'))
     tiles.append(('check','Criar ficha','Modelo para copiar, campos explicados e formulário que monta a ficha.','modelo + formulário','ficha/index.html'))
     tiles.append(('book','Glossário','Condições, distâncias e outros termos explicados.',f'{len(GLOSS)} termos','glossario.html'))
+    tiles.append(('bell','Novidades','O que mudou no site e como instalar o app no celular.','versão '+VERSAO,'novidades.html'))
     tl=''.join(f'<a class="panel tile" href="{h}"><div class="m">{svg(i)}</div><h3>{t}</h3><p>{d}</p>{decos.get(t,"")}<b>{c}</b></a>' for i,t,d,c,h in tiles)
     home=(f'<div class="banner"><div><h1>AVALON</h1><blockquote>“O Nexus se partiu. E com ele, a ilusão de que os mundos eram separados.”</blockquote><p>Há noventa anos, a quebra do Nexus distorceu o tempo e o espaço, misturando mundos inteiros. Reinos em ruínas se fundiram para sobreviver, e foi nesse equilíbrio frágil que os demônios voltaram, agora sob um conselho de alto grau, tomando terras e devorando o que restou da ordem. As nações mais poderosas fundaram a Guilda, última linha de defesa contra a extinção.</p></div>'
           f'<img class="big" src="assets/avalon-icone.webp" alt="Ícone de Avalon"></div><div class="tiles">{tl}</div>'
           f'<div class="ribbon">Raças do Nexus</div><div class="cards">'+''.join(unit(m) for m in metas[:10])+'</div>'
           f'<p class="more"><a class="btn" href="racas.html">Ver as {len(metas)} raças</a></p>')
     open(os.path.join(ROOT,'index.html'),'w',encoding='utf-8').write(page('','Avalon',home,None,'Livro de regras do RPG Avalon'))
+    open(os.path.join(ROOT,'novidades.html'),'w',encoding='utf-8').write(page('','Novidades · Avalon',pagina_novidades(),'Novidades','O que mudou no site de Avalon e como instalar o app','f'))
     open(os.path.join(ROOT,'.nojekyll'),'w').write('')
     # página 404 amigável (o GitHub Pages usa o arquivo 404.html na raiz)
     c404=('<div class="banner"><div><h1>404</h1><p>Esta página não existe ou mudou de lugar. Volte ao início ou escolha uma seção no menu.</p>'
           f'<p class="more" style="text-align:left"><a class="btn" href="{BASE_PATH}index.html">Ir para o início</a></p></div></div>')
     open(os.path.join(ROOT,'404.html'),'w',encoding='utf-8').write(page(BASE_PATH,'Página não encontrada · Avalon',c404,None,'',bg='b'))
-    ph=[('index.html','Início'),('racas.html','Raças'),('comparar.html','Raças')]+[(f'racas/{a}.html','Raças') for a,_ in RACAS]+[('ficha/index.html','Criar ficha'),('glossario.html','Glossário')]
+    ph=[('index.html','Início'),('racas.html','Raças'),('comparar.html','Raças')]+[(f'racas/{a}.html','Raças') for a,_ in RACAS]+[('ficha/index.html','Criar ficha'),('glossario.html','Glossário'),('novidades.html','Novidades')]
     for k,pasta,nome,ic,desc,pags in SECOES:
         ph.append((f'{pasta}/index.html',nome)); ph+=[(f'{pasta}/{sl}.html',nome) for sl,_,_ in pags]
         if k=='origens': ph+=[(m['href'],nome) for _,_,_,mm in origens_res for m in mm]
     gerar_busca(ph)
+    pwa([])
     verificar_links()
+    pwa(arquivos_do_site())
     print('ok',len(metas),'raças',totais)
 def _slug(t):
     import unicodedata

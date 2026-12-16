@@ -117,7 +117,7 @@ var idx=window.AV_INDEX||[],base=window.AV_BASE||'';
 var btn=document.getElementById('abrir-busca');
 function norm(t){return t.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'')}
 var ov=document.createElement('div');ov.className='bov';ov.hidden=true;
-ov.innerHTML='<div class="bbox" role="dialog" aria-modal="true" aria-label="Buscar no site"><div class="bin"><svg class="ic"><use href="#i-search"/></svg><input id="bq" type="search" placeholder="Buscar raça, habilidade, regra ou termo" autocomplete="off" aria-controls="blista"><kbd>Esc</kbd></div><ul id="blista" role="listbox"></ul><p class="bdica"></p></div>';
+ov.innerHTML='<div class="bbox" role="dialog" aria-modal="true" aria-label="Buscar no site"><div class="bin"><svg class="ic"><use href="#i-search"/></svg><input id="bq" type="search" placeholder="Buscar raça, habilidade, regra ou termo" autocomplete="off" aria-controls="blista"><kbd>Esc</kbd></div><div class="bf" id="bf" role="group" aria-label="Filtrar por área"><button type="button" data-k="" aria-pressed="true">Tudo</button><button type="button" data-k="racas" aria-pressed="false">Raças</button><button type="button" data-k="origens" aria-pressed="false">Origens</button><button type="button" data-k="sistemas" aria-pressed="false">Sistemas</button><button type="button" data-k="mundo" aria-pressed="false">O mundo</button><button type="button" data-k="glossario" aria-pressed="false">Glossário</button><button type="button" data-p="1" aria-pressed="false" title="Mostrar só páginas inteiras, sem seções">Só páginas</button></div><ul id="blista" role="listbox"></ul><p class="bdica"></p></div>';
 document.body.appendChild(ov);
 var q=ov.querySelector('#bq'),ul=ov.querySelector('#blista'),dica=ov.querySelector('.bdica'),sel=0,res=[],ant=null;
 function pontua(it,ts){var t=norm(it.t),s=norm(it.s||''),d=norm(it.d||''),p=0;
@@ -127,14 +127,23 @@ function pontua(it,ts){var t=norm(it.t),s=norm(it.s||''),d=norm(it.d||''),p=0;
  if(it.u.indexOf('#')<0)p+=1;
  return p}
 function marca(){[].forEach.call(ul.children,function(li,i){var on=i===sel;li.classList.toggle('on',on);li.setAttribute('aria-selected',on)});var c=ul.children[sel];if(c){q.setAttribute('aria-activedescendant',c.id);c.scrollIntoView({block:'nearest'})}else q.removeAttribute('aria-activedescendant')}
+var area='',soPag=false,bf=ov.querySelector('#bf');
+function kind(u){return (u.indexOf('racas')===0||u.indexOf('comparar')===0)?'racas':u.indexOf('origens/')===0?'origens':u.indexOf('sistemas/')===0?'sistemas':u.indexOf('mundo/')===0?'mundo':u.indexOf('glossario')===0?'glossario':'outros'}
 function render(){
- var v=q.value.trim(),ts=norm(v).split(/\s+/).filter(Boolean);
- if(!ts.length){res=[];ul.innerHTML='';dica.textContent='Digite parte do nome de uma raça, habilidade, regra ou termo.';return}
- res=idx.map(function(it){return [pontua(it,ts),it]}).filter(function(x){return x[0]>0}).sort(function(a,b){return b[0]-a[0]}).slice(0,12).map(function(x){return x[1]});
+ var v=q.value.trim(),ts=norm(v).split(/\s+/).filter(Boolean),nav=false;
+ var pool=idx.filter(function(it){return(!area||kind(it.u)===area)&&(!soPag||it.u.indexOf('#')<0)});
+ if(!ts.length){
+  if(!area&&!soPag){res=[];ul.innerHTML='';dica.textContent='Digite parte do nome de uma raça, habilidade, regra ou termo, ou escolha um filtro para navegar pela lista.';return}
+  nav=true;res=pool.slice().sort(function(a,b){return a.t.localeCompare(b.t,'pt')}).slice(0,80)}
+ else res=pool.map(function(it){return [pontua(it,ts),it]}).filter(function(x){return x[0]>0}).sort(function(a,b){return b[0]-a[0]}).slice(0,12).map(function(x){return x[1]});
  sel=0;ul.innerHTML='';
  res.forEach(function(it,i){var li=document.createElement('li');li.id='b'+i;li.setAttribute('role','option');
   var a=document.createElement('a');a.href=base+it.u;var b=document.createElement('b');b.textContent=it.t;var sm=document.createElement('small');sm.textContent=it.s+(it.d?' — '+it.d:'');a.appendChild(b);a.appendChild(sm);li.appendChild(a);ul.appendChild(li)});
- dica.textContent=res.length?'':'Nada encontrado para “'+v+'”.';marca()}
+ dica.textContent=res.length?(nav?res.length+' resultado'+(res.length>1?'s':'')+' na lista.':''):'Nada encontrado para “'+v+'”'+(area||soPag?' com esse filtro':'')+'.';marca()}
+bf.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;
+ if(b.dataset.p){soPag=!soPag;b.setAttribute('aria-pressed',soPag)}
+ else{area=b.dataset.k;[].forEach.call(bf.querySelectorAll('button[data-k]'),function(x){x.setAttribute('aria-pressed',x===b)})}
+ render();b.focus()});
 function abrir(){ant=document.activeElement;ov.hidden=false;document.body.classList.add('bopen');q.value='';render();q.focus()}
 function fechar(){ov.hidden=true;document.body.classList.remove('bopen');if(ant&&ant.focus)ant.focus()}
 if(btn)btn.addEventListener('click',abrir);
@@ -148,7 +157,7 @@ document.addEventListener('keydown',function(e){
  else if(e.key==='ArrowDown'){e.preventDefault();if(res.length){sel=(sel+1)%res.length;marca()}}
  else if(e.key==='ArrowUp'){e.preventDefault();if(res.length){sel=(sel-1+res.length)%res.length;marca()}}
  else if(e.key==='Enter'&&res[sel]){e.preventDefault();avGo(base+res[sel].u)}
- else if(e.key==='Tab'){e.preventDefault();q.focus()}});
+ else if(e.key==='Tab'){e.preventDefault();var fs=[q].concat([].slice.call(bf.querySelectorAll('button'))),i=fs.indexOf(document.activeElement);i=e.shiftKey?(i<=0?fs.length-1:i-1):(i+1)%fs.length;fs[i].focus()}});
 })();
 
 /* filtro da lista de raças */
@@ -171,3 +180,36 @@ fb.addEventListener('click',function(e){var b=e.target.closest('button');if(!b)r
 inp.addEventListener('input',aplicar);
 })();
 
+
+/* app: service worker, aviso de versão nova, instalar e imprimir */
+(function(){
+var base=window.AV_BASE||'',atual=window.AV_VERSAO||'';
+var imp=document.getElementById('imprimir');if(imp)imp.addEventListener('click',function(){window.print()});
+if(!/^https?:$/.test(location.protocol))return;
+if('serviceWorker' in navigator){window.addEventListener('load',function(){navigator.serviceWorker.register(base+'sw.js').catch(function(){})})}
+var dp=null,bi=document.getElementById('instalar');
+window.addEventListener('beforeinstallprompt',function(e){e.preventDefault();dp=e;if(bi)bi.hidden=false});
+if(bi)bi.addEventListener('click',function(){if(!dp)return;dp.prompt();dp.userChoice.then(function(){dp=null;bi.hidden=true})});
+window.addEventListener('appinstalled',function(){if(bi)bi.hidden=true});
+var av=null;
+function aviso(v){
+ try{if(sessionStorage.getItem('av-ignorar')===v)return}catch(e){}
+ if(av)return;
+ av=document.createElement('div');av.className='avviso';av.setAttribute('role','status');
+ av.innerHTML='<p><b>Há uma versão nova do site.</b> Atualize para ver as mudanças.</p><div><button type="button" class="btn" id="av-ok">Atualizar agora</button><a class="btn sec" href="'+base+'novidades.html">Ver novidades</a><button type="button" class="btn sec" id="av-no">Depois</button></div>';
+ document.body.appendChild(av);
+ av.querySelector('#av-ok').addEventListener('click',function(){
+  var fim=function(){location.reload()};
+  var ps=[];
+  if(window.caches)ps.push(caches.keys().then(function(ks){return Promise.all(ks.filter(function(k){return k.indexOf('avalon-')===0&&k!=='avalon-ext'}).map(function(k){return caches.delete(k)}))}));
+  if(navigator.serviceWorker)ps.push(navigator.serviceWorker.getRegistration().then(function(r){return r&&r.update()}));
+  Promise.all(ps).then(fim,fim)});
+ av.querySelector('#av-no').addEventListener('click',function(){try{sessionStorage.setItem('av-ignorar',v)}catch(e){}av.remove();av=null});
+}
+function checar(){if(!atual||document.hidden)return;
+ fetch(base+'versao.json?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.json()}).then(function(j){if(j&&j.v&&j.v!==atual)aviso(j.v)}).catch(function(){})}
+setTimeout(checar,2500);
+document.addEventListener('visibilitychange',function(){if(!document.hidden)checar()});
+window.addEventListener('online',checar);
+setInterval(checar,20*60*1000);
+})();
