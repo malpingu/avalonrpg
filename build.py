@@ -37,7 +37,7 @@ for _s in SECOES:
     for _sl,_n,_i in _s[5]: LOCAL[_i]=_s[1]+'/'+_sl+'.html'
 
 # ---------- ícones ----------
-ICONS = ['calculator','heart','droplet','bolt','sword','shield','book','map-2','wand','circle-plus','circle-minus','circle-dot','sun','moon',
+ICONS = ['home','calculator','heart','droplet','bolt','sword','shield','book','map-2','wand','circle-plus','circle-minus','circle-dot','sun','moon',
          'ruler-2','users','compass','check','helmet','bow','swords','arrow-left','arrow-right','hourglass','target','photo','external-link','clock','dice','crown','search','x','palette','printer','bell','download','brain','speakerphone','sparkles','clover','flame','dna-2','eye','snowflake','skull','axe','hammer','bomb','crosshair','paw','shield-half','wind','feather']
 def build_sprite():
     d='/tmp/icons/node_modules/@tabler/icons/icons/outline/'
@@ -422,8 +422,9 @@ def render_page(slug_, nome, texto, prev, nxt):
 
 # ---------- página ----------
 def nav(base,on):
-    items=[('Criar ficha','check',base+'ficha/index.html'),('Calculadora','calculator',base+'calculadora.html'),('Raças','helmet',base+'racas.html')]+[(n,ic,base+k+'/index.html') for k,_,n,ic,_,_ in SECOES if k!='prestigio']+[('Glossário','book',base+'glossario.html')]+[(n,ic,base+k+'/index.html') for k,_,n,ic,_,_ in SECOES if k=='prestigio']+[('Novidades','bell',base+'novidades.html')]
+    items=[('Criar ficha','check',base+'ficha/index.html'),('Raças','helmet',base+'racas.html')]+sorted([(n,ic,base+k+'/index.html') for k,_,n,ic,_,_ in SECOES if k!='prestigio'],key=lambda x:(x[0]=='Sistemas'))+[('Glossário','book',base+'glossario.html')]+[(n,ic,base+k+'/index.html') for k,_,n,ic,_,_ in SECOES if k=='prestigio']+[('Calculadora','calculator',base+'calculadora.html'),('Novidades','bell',base+'novidades.html')]
     a=''.join(f'<a class="nv{" on" if n==on else ""}" href="{h}"><span class="m" data-i="{i}">{svg(i)}</span>{n}</a>' for n,i,h in items)
+    home=f'<a class="nv nvh" href="{base}index.html"><span class="m" data-i="home">{svg("home")}</span>Início</a>'
     return f'<aside class="rail"><a href="{base}index.html" aria-label="Início"><img class="crest" src="{base}assets/avalon-icone.webp" alt="Avalon"></a>{a}</aside>'
 
 # Cenários de fundo: a = céu (dia/noite), b = céu poente/crepúsculo, c = cyberpunk
@@ -449,7 +450,7 @@ def page(base,title,body,on=None,desc='',bg='a'):
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Kalam:wght@700&family=Patrick+Hand&family=Lora:wght@400;500;600&family=Inter:wght@450;500;600&family=Montserrat:wght@600;700&family=Marcellus&family=Figtree:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap">
 <link rel="stylesheet" href="{base}assets/theme.css">
 <script>(function(){{var D=document.documentElement;function rn(){{try{{var n=window.name||'';return n.indexOf('AV:')===0?JSON.parse(n.slice(3)):{{}}}}catch(e){{return {{}}}}}}window.avGet=function(k){{var v=null;try{{v=localStorage.getItem(k)}}catch(e){{}}return v||rn()[k]||null}};window.avSet=function(k,v){{try{{localStorage.setItem(k,v)}}catch(e){{}}var o=rn();o[k]=v;try{{window.name='AV:'+JSON.stringify(o)}}catch(e){{}}}};var P=function(k){{var m=location.search.match(new RegExp('[?&]'+k+'=([a-z]+)'));return m?m[1]:null}};var m=P('tema')||avGet('tema');m=(m==='light'||m==='dark')?m:'auto';var t=m==='auto'?(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'):m,u=P('ui')||avGet('ui')||'retro';if(['retro','grimorio','platinum','astro','glass','draw','leaf'].indexOf(u)<0)u='retro';D.dataset.theme=t;D.dataset.mode=m;D.dataset.ui=u;avSet('tema',m);avSet('ui',u)}})()</script></head>
-<body data-bg="{bg}">{nav(base,on)}<div class="toolbar"><button class="theme busca-btn" id="abrir-busca" type="button" aria-label="Buscar no site"><svg class="ic"><use href="{base}assets/sprite.svg#i-search"/></svg><span>Buscar</span><kbd>Ctrl K</kbd></button><button class="theme" id="tema" type="button" aria-label="Alternar tema"><svg class="ic"><use href="{base}assets/sprite.svg#i-moon"/></svg><span>Tema escuro</span></button><button class="theme" id="estilo" type="button" aria-label="Alternar estilo visual"><svg class="ic"><use href="{base}assets/sprite.svg#i-swords"/></svg><span>Estilo</span></button><button class="theme" id="imprimir" type="button" aria-label="Imprimir esta página"><svg class="ic"><use href="{base}assets/sprite.svg#i-printer"/></svg><span>Imprimir</span></button><button class="theme" id="instalar" type="button" hidden aria-label="Instalar o app"><svg class="ic"><use href="{base}assets/sprite.svg#i-download"/></svg><span>Instalar app</span></button></div>
+<body data-bg="{bg}">{nav(base,on)}<div class="toolbar"><a class="tbhome" href="{base}index.html" aria-label="Início"><img src="{base}assets/avalon-icone.webp" alt="Avalon"></a><button class="theme busca-btn" id="abrir-busca" type="button" aria-label="Buscar no site"><svg class="ic"><use href="{base}assets/sprite.svg#i-search"/></svg><span>Buscar</span><kbd>Ctrl K</kbd></button><button class="theme" id="tema" type="button" aria-label="Alternar tema"><svg class="ic"><use href="{base}assets/sprite.svg#i-moon"/></svg><span>Tema escuro</span></button><button class="theme" id="estilo" type="button" aria-label="Alternar estilo visual"><svg class="ic"><use href="{base}assets/sprite.svg#i-swords"/></svg><span>Estilo</span></button><button class="theme" id="imprimir" type="button" aria-label="Imprimir esta página"><svg class="ic"><use href="{base}assets/sprite.svg#i-printer"/></svg><span>Imprimir</span></button><button class="theme" id="instalar" type="button" hidden aria-label="Instalar o app"><svg class="ic"><use href="{base}assets/sprite.svg#i-download"/></svg><span>Instalar app</span></button></div>
 <main>{body}</main><script>window.AV_BASE="{base}";window.AV_VERSAO="{VERSAO}"</script><script src="{base}assets/busca-index.js"></script><script src="{base}assets/site.js"></script></body></html>'''
     h=h.replace('@@BASE@@',base)
     h=h.replace('href="'+base+'assets/sprite.svg#','href="#')
@@ -517,6 +518,20 @@ if(q){var cards=[].slice.call(document.querySelectorAll('.gcard')),secs=[].slice
 '''
 
 SITEJS+=r'''
+(function(){var r=document.querySelector('.rail');if(!r)return;
+var s=document.createElement('div');s.className='rs';var nvs=r.querySelectorAll('.nv');if(!nvs.length)return;
+r.insertBefore(s,nvs[0]);for(var i=0;i<nvs.length;i++)s.appendChild(nvs[i]);
+function mk(c,d,l){var b=document.createElement('button');b.type='button';b.className='rarr '+c;b.setAttribute('aria-label',l);b.innerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="'+d+'"/></svg>';return b}
+var L=mk('rl','M15 6l-6 6l6 6','Ver categorias anteriores'),R=mk('rr','M9 6l6 6l-6 6','Ver mais categorias');
+r.insertBefore(L,s);r.appendChild(R);
+function up(){var m=s.scrollWidth-s.clientWidth;L.style.visibility=(m<4||s.scrollLeft<4)?'hidden':'visible';R.style.visibility=(m<4||s.scrollLeft>m-4)?'hidden':'visible'}
+L.addEventListener('click',function(){s.scrollBy({left:-s.clientWidth*.6,behavior:'smooth'})});
+R.addEventListener('click',function(){s.scrollBy({left:s.clientWidth*.6,behavior:'smooth'})});
+s.addEventListener('scroll',up,{passive:true});window.addEventListener('resize',up);
+var on=s.querySelector('.nv.on');if(on&&s.scrollWidth>s.clientWidth){try{s.scrollLeft=on.offsetLeft-(s.clientWidth-on.offsetWidth)/2}catch(e){}}
+setTimeout(up,60);up()})();
+
+
 (function(){
 var rj=document.querySelector('select.rj');if(rj)rj.addEventListener('change',function(){avGo(rj.value)});
 var cm=document.getElementById('cmp');if(!cm||!window.AV_RACAS)return;

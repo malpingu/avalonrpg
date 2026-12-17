@@ -1248,3 +1248,30 @@ html[data-ui=glass] .toc.tabs a{border-radius:999px}
 .calc .cnota{font:500 13px var(--fb);color:var(--muted);margin-top:12px}
 @media(max-width:900px){.calc{grid-template-columns:1fr}.calc .filtro{grid-template-columns:1fr 1fr}}
 .calc .cnota{background:var(--panel);color:var(--ink);padding:10px 14px;border:1px solid var(--gold)}
+/* menu: Início só no celular; barra rola de lado com todos os itens */
+.rail .nvh{display:none}
+@media(max-width:900px){
+ html[data-ui] .rail .nvh{display:flex}
+ html[data-ui] .rail{justify-content:flex-start;gap:2px;scroll-snap-type:x proximity;-webkit-overflow-scrolling:touch}
+ html[data-ui] .rail .nv{flex:0 0 20%;min-width:0;scroll-snap-align:start}
+}
+/* setas da barra do celular */
+.rail .rarr{display:none}.rail .rs{display:contents}
+@media(max-width:900px){
+ html[data-ui] .rail{overflow:visible;flex-wrap:nowrap;align-items:center;gap:2px}
+ html[data-ui] .rail .rs{display:flex;flex:1 1 0;min-width:0;overflow-x:auto;scrollbar-width:none;scroll-snap-type:x proximity;-webkit-overflow-scrolling:touch}
+ html[data-ui] .rail .rs::-webkit-scrollbar{display:none}
+ html[data-ui] .rail .rarr{display:grid;place-items:center;flex:0 0 auto;width:24px;height:46px;padding:0;margin:0;border:2px solid var(--gold);border-radius:10px;background:var(--navy);color:var(--gold2);cursor:pointer}
+ html[data-ui] .rail .rarr svg{width:20px;height:20px}
+ html[data-ui] .rail .rarr:focus-visible{outline:3px solid var(--gold2);outline-offset:2px}
+ html[data-ui] .rail>a:first-child{display:none}
+ html[data-ui] .rail .nv{flex:0 0 20%;min-width:0;scroll-snap-align:start}
+}
+/* celular: brasão no espaço livre da barra de botões */
+.toolbar .tbhome{display:none}
+@media(max-width:900px){
+ html[data-ui] .toolbar .tbhome{display:flex;order:-1;flex:0 0 auto;margin-right:auto;align-self:center;position:static}
+ html[data-ui] .toolbar .tbhome img{display:block;width:56px;height:56px;object-fit:cover;border-radius:50%;border:3px solid var(--gold);background:var(--navy)}
+ html[data-ui=retro] .toolbar .tbhome img{border-radius:0;border:4px solid #081216;box-shadow:0 0 0 3px #9fe0ea}
+ html[data-ui=glass] .toolbar .tbhome img{border-radius:16px}
+}
