@@ -14,7 +14,7 @@ head (
 INFO (
 #Positivos
 
-* Por ser eletrônico, enquanto está no Mundo Virtual um Análogo **não pode ser danificado por dano físico, mágico ou elemental comum, sendo vulnerável apenas a Dano Espiritual, Elétrico ou Mental**;
+* Por ser eletrônico, enquanto está no Mundo Virtual um Análogo **não pode ser danificado por dano físico, mágico ou elemental comum, sendo vulnerável apenas a Dano [Espiritual], Elétrico ou Mental**;
 * Ainda no tópico acima, um Análogo obviamente é **imune a doenças, venenos e condições físicas.**
 * Um Análogo não possui MANA ou ESTAMINA, no lugar ele possui **ESTÁTICA**, uma energia com Escala 20 por ATRIBUTO de MAGIA (20*Mag). Ele usa essa energia em vez da mana do corpo que está possuindo;
 * Um Análogo tem deslocamento grande baseado em MAG (MAG*4), mas só poderá usar esse deslocamento para se infiltrar em objetos eletrônicos/arcanos ou seres artificiais com esses mesmos traços (Golens, construtos e similares), enquanto está infiltrado o Análogo é completamente indetectável **A MENOS** que esteja se infiltrando em algo que já possua um ser senciente dentro (Receptáculos, artefatos etc.) ou caso o alvo da infiltração seja capaz de rodar um programa/magia de detecção;

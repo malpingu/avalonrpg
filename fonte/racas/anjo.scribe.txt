@@ -18,7 +18,7 @@ info (
 |
 info (
 #Neutros
-* Sendo massas vivas de energia Divina, Anjos adquirem **resistência base de 30% a dano sagrado**, em troca de uma **fraqueza base de 30% a dano profano**.
+* Sendo massas vivas de energia Divina, Anjos adquirem **resistência base de 30% a dano sagrado**, em troca de uma **fraqueza base de 30% a dano [Profano]**.
 * Obrigados a seguir uma divindade enquanto não atingirem determinados requisitos, porém burlam os requisitos mínimos para a adoração.
 * Anjos podem converter seus créditos em **moedas divinas** para o Deus que seguirem, numa conversão de **100 créditos para 1 moeda divina**, utilizável para seu Deus de adoração.
 )

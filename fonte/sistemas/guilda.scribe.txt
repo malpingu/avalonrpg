@@ -111,15 +111,15 @@ Uma ala dedicada à compra de melhorias de forja para seu equipamento, realizada
 
 **🥈 Lingote de Prata (Comum) – 150 CRÉDITOS**
 
-**Propriedades:** Dano Divino, Defesa Profana, Regeneração.
+**Propriedades:** Dano [Divino], Defesa [Profana], Regeneração.
 
 **Vantagem Elemental:** Profano
 
 **Desvantagem Elemental:** Elétrico
 
-**Efeito de Sinergia, Armadura:** quando em Sinergia, criaturas profanas recebem desvantagem em rolagens de ataque contra você.
+**Efeito de Sinergia, Armadura:** quando em Sinergia, criaturas [Profanas] recebem desvantagem em rolagens de ataque contra você.
 
-**Efeito de Sinergia, Arma:** quando em Sinergia, criaturas profanas têm suas curas desativadas até o final do turno em que foram atingidas pela arma.
+**Efeito de Sinergia, Arma:** quando em Sinergia, criaturas [Profanas] têm suas curas desativadas até o final do turno em que foram atingidas pela arma.
 )
 
 ##### Preços de efeitos de forja ((+Preços de forja))

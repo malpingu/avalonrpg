@@ -73,7 +73,7 @@ item (
 ;SOBRENATURAL,ANCESTRAL
 -
 **Custo** *UMA REAÇÃO [R]*
-**Alcance** DISTÂNCIA PADRÃO
+**Alcance** [DISTÂNCIA PADRÃO]
 **Limite** 1 uso por combate
 O artefato brilha em azul e envolve o alvo na mesma coloração — o tempo ao redor dele hesita, e o usuário puxa de volta qualquer ação dos últimos **3 turnos**, como se ela **nunca tivesse acontecido**.
 -
@@ -102,9 +102,9 @@ item (
 ;SOBRENATURAL,GUERREIRO
 -
 **Custo** *TRÊS AÇÕES [AaA]*
-**Alcance** DISTÂNCIA PADRÃO
+**Alcance** [DISTÂNCIA PADRÃO]
 **Limite** 1 uso por combate
-A arma é fincada no solo e **cinco réplicas espectrais** irrompem da terra em pontos diferentes ao redor do alvo. Cada réplica realiza sua própria rolagem de acerto causando dano com **ESCALA 10 no seu maior status** como dano espiritual
+A arma é fincada no solo e **cinco réplicas espectrais** irrompem da terra em pontos diferentes ao redor do alvo. Cada réplica realiza sua própria rolagem de acerto causando dano com **ESCALA 10 no seu maior status** como dano [Espiritual]
 -
 )
 
@@ -117,7 +117,7 @@ item (
 ;SOBRENATURAL,GUERREIRO
 -
 **Custo** *UMA REAÇÃO [R]*
-**Alcance** DISTÂNCIA PADRÃO
+**Alcance** [DISTÂNCIA PADRÃO]
 **Limite** 1 uso por combate
 Um campo translúcido e pesado envolve até **2 aliados escolhidos**, absorvendo dano equivalente a **100% da vida máxima do usuário** por **2 turnos**.
 -
@@ -134,7 +134,7 @@ item (
 ;SOBRENATURAL,GUERREIRO
 -
 **Custo** *UMA REAÇÃO [R]*
-**Alcance** DISTÂNCIA PADRÃO
+**Alcance** [DISTÂNCIA PADRÃO]
 **Limite** 1 uso por combate
 Um brado que ecoa além do físico — o usuário e até **2 aliados** têm todas as estatísticas aumentadas em **15% + 1% a cada 10 de Ego** por **3 turnos**, erguendo também o efeito **[Moral]** sobre todos os afetados.
 -
@@ -161,7 +161,7 @@ item (
 ;SOBRENATURAL,CONJURADOR
 -
 **Custo** *DUAS AÇÕES [AA]*
-**Alcance** DISTÂNCIA PADRÃO
+**Alcance** [DISTÂNCIA PADRÃO]
 **Limite** 1 uso por combate
 Um círculo mágico de **8 metros** se abre no ponto escolhido, pulsando com uma atração que dificulta a fuga dos que estão dentro. Após **1 turno de canalização**, colapsa em uma explosão de mana pura causando **65 de PODER** em dano mágico a todos na área.
 -
@@ -176,7 +176,7 @@ item (
 ;SOBRENATURAL,CONJURADOR
 -
 **Custo** 25 de mana, *UMA AÇÃO [A]*
-**Alcance** DISTÂNCIA PADRÃO
+**Alcance** [DISTÂNCIA PADRÃO]
 O usuário firma contrato com um **espírito elemental menor**, podendo invocá-lo em campo pelo mesmo custo quando desejar. Permanece por **3 turnos**.
 
 * 🌟 **Luz** — Cura
@@ -200,7 +200,7 @@ item (
 ;SOBRENATURAL,CONJURADOR
 -
 **Custo** 35 de mana, *UMA AÇÃO [A]*
-**Alcance** DISTÂNCIA PADRÃO
+**Alcance** [DISTÂNCIA PADRÃO]
 Grilhões mágicos se prendem ao alvo, roubando **1 ação por turno** por **3 turnos** enquanto drenam **1% da vida e mana máximas do conjurador** para se manterem. Quebram imediatamente se o conjurador sofrer **dano direto**.
 -
 )
@@ -227,7 +227,7 @@ item (
 ;SOBRENATURAL,CANALHA
 -
 **Custo** 25 de mana, *UMA AÇÃO [A]*
-**Alcance** DISTÂNCIA PADRÃO
+**Alcance** [DISTÂNCIA PADRÃO]
 Dentro ou fora de combate, um olhar é suficiente — o usuário trava contato visual com o alvo iniciando uma disputa de **Ego × Constituição**, com **+1 na rolagem** para quem tiver o maior valor. Vencendo a DT, aplica **[Charme]** por **3 turnos** em combate ou **2 ações** fora dele.
 -
 )
@@ -269,7 +269,7 @@ item (
 ;SOBRENATURAL,SERVO
 -
 **Custo** *DUAS AÇÕES [AA]*
-**Alcance** DISTÂNCIA PADRÃO
+**Alcance** [DISTÂNCIA PADRÃO]
 **Limite** 1 uso por combate
 Energia ancestral se acumula no campo até colapsar em uma explosão mágica massiva causando **65 de PODER + 1% de dano mágico por ponto de Ego**. O usuário pode sacrificar mana adicional para ampliar: cada **5% de Mana** extra expande o raio em **1 metro** e aumenta o dano em **+2%**.
 -
@@ -316,7 +316,7 @@ item (
 ;ARTEFATO,TULPA, prioridade, psíquico
 -
 **Custo** *UMA AÇÃO [A]*
-**Alcance** DISTÂNCIA EXTREMA
+**Alcance** [DISTÂNCIA EXTREMA]
 **Limite** 1 uso por combate
 Sua tulpa foi manifestada a partir de seus pensamentos autodestrutivos. Um pulso psíquico é emanado a partir do usuário em **[DISTANCIA EXTREMA]**, os afetados devem usar todas as suas ações neste turno para realizar o seu melhor ataque ou habilidade contra si mesmo. Isso obviamente afeta o próprio usuário.
 -

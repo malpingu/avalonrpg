@@ -37,7 +37,7 @@ for _s in SECOES:
     for _sl,_n,_i in _s[5]: LOCAL[_i]=_s[1]+'/'+_sl+'.html'
 
 # ---------- ícones ----------
-ICONS = ['heart','droplet','bolt','sword','shield','book','map-2','wand','circle-plus','circle-minus','circle-dot','sun','moon',
+ICONS = ['calculator','heart','droplet','bolt','sword','shield','book','map-2','wand','circle-plus','circle-minus','circle-dot','sun','moon',
          'ruler-2','users','compass','check','helmet','bow','swords','arrow-left','arrow-right','hourglass','target','photo','external-link','clock','dice','crown','search','x','palette','printer','bell','download','brain','speakerphone','sparkles','clover','flame','dna-2','eye','snowflake','skull','axe','hammer','bomb','crosshair','paw','shield-half','wind','feather']
 def build_sprite():
     d='/tmp/icons/node_modules/@tabler/icons/icons/outline/'
@@ -422,7 +422,7 @@ def render_page(slug_, nome, texto, prev, nxt):
 
 # ---------- página ----------
 def nav(base,on):
-    items=[('Criar ficha','check',base+'ficha/index.html'),('Raças','helmet',base+'racas.html')]+[(n,ic,base+k+'/index.html') for k,_,n,ic,_,_ in SECOES if k!='prestigio']+[('Glossário','book',base+'glossario.html')]+[(n,ic,base+k+'/index.html') for k,_,n,ic,_,_ in SECOES if k=='prestigio']+[('Novidades','bell',base+'novidades.html')]
+    items=[('Criar ficha','check',base+'ficha/index.html'),('Calculadora','calculator',base+'calculadora.html'),('Raças','helmet',base+'racas.html')]+[(n,ic,base+k+'/index.html') for k,_,n,ic,_,_ in SECOES if k!='prestigio']+[('Glossário','book',base+'glossario.html')]+[(n,ic,base+k+'/index.html') for k,_,n,ic,_,_ in SECOES if k=='prestigio']+[('Novidades','bell',base+'novidades.html')]
     a=''.join(f'<a class="nv{" on" if n==on else ""}" href="{h}"><span class="m" data-i="{i}">{svg(i)}</span>{n}</a>' for n,i,h in items)
     return f'<aside class="rail"><a href="{base}index.html" aria-label="Início"><img class="crest" src="{base}assets/avalon-icone.webp" alt="Avalon"></a>{a}</aside>'
 
@@ -826,6 +826,10 @@ setInterval(checar,20*60*1000);
 
 
 NOVIDADES=[
+ ('16/12/2026','Calculadora de CA e HP',[
+  'Nova página Calculadora, no menu logo abaixo de Criar ficha: calcula CA, HP máximo, Stamina e resistência física com o passo a passo da conta.',
+  'Escolhendo a raça, a vida base, a escala de HP e os ajustes de Força, Constituição e Destreza são preenchidos sozinhos; todos os campos podem ser editados.',
+  'A CA mostra também o valor ao Defender, somando a perícia de Escudo ou Esquiva.']),
  ('16/12/2026','Aba Prestígio, abas em Armas e raças, ícones de habilidade',[
   'Nova aba Prestígio, com regras gerais, classes, classes de prestígio, raças de prestígio e a lista de Ecos do Usuário de Eco, com o portador atual de cada um.',
   'A página de Armas e as raças com variações (Humano, Demônios, Fada, Morto-Vivo e Construtos) agora têm abas, mostrando uma seção por vez. A impressão continua trazendo tudo.',
@@ -948,6 +952,7 @@ def main():
     comp=('<div class="ribbon first">Comparar raças</div><p class="lead2">Escolha duas ou três raças para ver vida, bônus, penalidades e habilidade lado a lado.</p>'
           '<div class="filtro" id="cmp">'+sel(0,0)+sel(1,3)+sel(2,-1)+'</div><div id="cmpout" aria-live="polite"></div><script src="assets/racas-dados.js"></script>')
     open(os.path.join(ROOT,'comparar.html'),'w',encoding='utf-8').write(page('','Comparar raças · Avalon',comp,'Raças','Compare raças de Avalon lado a lado'))
+    gerar_calculadora(page)
     atribs=[('for','For'),('des','Des'),('con','Con'),('mag','Mag'),('ego','Ego'),('sor','Sor')]
     barra=('<div class="filtro" role="search"><label class="fbusca"><span>Nome</span><input id="rf" type="search" placeholder="Filtrar por nome" autocomplete="off"></label>'
            '<div class="fbtn" id="fb"><span>Bônus em</span>'+''.join(f'<button type="button" data-b="{a}" aria-pressed="false">{n}</button>' for a,n in atribs)+
@@ -1023,6 +1028,7 @@ def main():
      'Glossário':(f'<div class="amostra"><b>[{esc(sg["nome"])}]</b> {esc(curto(sg["plain"]))}</div>' if sg else ''),
     }
     tiles=[('check','Criar ficha','Modelo para copiar, campos explicados e formulário que monta a ficha.','modelo + formulário','ficha/index.html'),
+           ('calculator','Calculadora','Calcule CA, vida, stamina e resistência física com o passo a passo.','CA e HP','calculadora.html'),
            ('helmet','Raças','Vinte e três povos, de humanos a slimes.',f'{len(metas)} raças','racas.html')]
     for k,pasta,nome,ic,desc,pags in SECOES:
         if k=='prestigio': continue
@@ -1043,7 +1049,7 @@ def main():
     c404=('<div class="banner"><div><h1>404</h1><p>Esta página não existe ou mudou de lugar. Volte ao início ou escolha uma seção no menu.</p>'
           f'<p class="more" style="text-align:left"><a class="btn" href="{BASE_PATH}index.html">Ir para o início</a></p></div></div>')
     open(os.path.join(ROOT,'404.html'),'w',encoding='utf-8').write(page(BASE_PATH,'Página não encontrada · Avalon',c404,None,'',bg='b'))
-    ph=[('index.html','Início'),('racas.html','Raças'),('comparar.html','Raças')]+[(f'racas/{a}.html','Raças') for a,_ in RACAS]+[('ficha/index.html','Criar ficha'),('glossario.html','Glossário'),('novidades.html','Novidades')]
+    ph=[('index.html','Início'),('racas.html','Raças'),('comparar.html','Raças'),('calculadora.html','Calculadora')]+[(f'racas/{a}.html','Raças') for a,_ in RACAS]+[('ficha/index.html','Criar ficha'),('glossario.html','Glossário'),('novidades.html','Novidades')]
     for k,pasta,nome,ic,desc,pags in SECOES:
         ph.append((f'{pasta}/index.html',nome)); ph+=[(f'{pasta}/{sl}.html',nome) for sl,_,_ in pags]
         if k=='origens': ph+=[(m['href'],nome) for _,_,_,mm in origens_res for m in mm]
@@ -1168,6 +1174,115 @@ Sor:
 *ఌ︎。* `Habilidades:`
 
 ・┆✦ʚ♡ɞ✦┆・ᝰ.ᐟ'''
+
+def _dados_calc():
+    """Lê vida base e ajustes de Con/Des das raças direto das fontes."""
+    out=[]
+    mp={'for':'for','força':'for','forca':'for','con':'con','constituição':'con','constituicao':'con','des':'des','dex':'des','destreza':'des'}
+    for f in sorted(glob.glob(os.path.join(ROOT,'fonte','racas','*.scribe.txt'))):
+        L=open(f,encoding='utf-8').read().split('\n')
+        for i,l in enumerate(L):
+            m=re.match(r'^#{1,3}\s*(.+?)\s*[-—–]\s*(\d+)\s*HP(?:\s*Base)?\s*$',l)
+            if not m: continue
+            nome=m.group(1).strip().rstrip(':')
+            nome=re.sub(r'^(HUMANO)\s+variante:',r'Humano variante:',nome,flags=re.I)
+            nome=nome.replace('HUMANO:','Humano:').replace('HUMANO Variante:','Humano variante:')
+            nome=titulo(nome) if nome.isupper() else nome
+            aj={'for':0,'con':0,'des':0}
+            for j in range(i+1,min(i+4,len(L))):
+                s=L[j].strip()
+                m2=re.match(r'^#{1,3}\s*([+-])',s)
+                if not m2: break
+                sinal=1 if m2.group(1)=='+' else -1
+                corpo=re.sub(r'^#+\s*','',s)
+                partes=re.split(r'(?<![\d+-])(?=[+-]?\d+%)',corpo)
+                for p_ in partes:
+                    mm=re.match(r'([+-]?)(\d+)%\s*(?:em\s+)?(.*)$',p_.strip())
+                    if not mm: continue
+                    sg=-1 if mm.group(1)=='-' else (1 if mm.group(1)=='+' else sinal)
+                    for w in re.split(r',| e ',mm.group(3)):
+                        k=mp.get(w.strip().lower().rstrip('*'))
+                        if k: aj[k]=sg*int(mm.group(2))
+            out.append({'n':nome,'hp':int(m.group(2)),'for':aj['for'],'con':aj['con'],'des':aj['des'],'esc':20 if re.search('gigante',nome,re.I) else 10})
+    return out
+
+def gerar_calculadora(page):
+    import json
+    dados=_dados_calc()
+    js=('window.AV_CALC='+json.dumps(dados,ensure_ascii=False)+';\n'+CALCJS)
+    open(os.path.join(ROOT,'assets','calculadora.js'),'w',encoding='utf-8').write(js)
+    def num(i,rot,v,mn,mx,dica=''):
+        return f'<label><span>{rot}</span><input id="{i}" type="number" inputmode="numeric" min="{mn}" max="{mx}" value="{v}">{("<small>"+dica+"</small>") if dica else ""}</label>'
+    per=''.join(f'<option value="{v}">{n}</option>' for n,v in [('Sem treino (+0)',0),('Treinado (+2)',2),('Expert (+4)',4),('Mestre (+6)',6),('Lendário (+8)',8)])
+    def sel(i,rot,ops,extra=''): return f'<label><span>{rot}</span><select id="{i}">{ops}</select>{extra}</label>'
+    atr=lambda *a: ''.join(f'<option value="{k}">{n}</option>' for k,n in a)
+    racas=''.join(f'<option value="{k}">{esc(d["n"])} ({d["hp"]} HP)</option>' for k,d in enumerate(dados))
+    corpo=('<div class="ribbon first">Calculadora de CA e HP</div>'
+      '<p class="lead2">Preencha os números da sua ficha e veja a conta passo a passo. As fórmulas vêm das páginas '
+      '<a href="sistemas/combate.html">Combate</a> e <a href="sistemas/atributos.html">Atributos</a>.</p>'
+      '<div class="calc"><div class="filtro" id="cin">'
+      f'<label><span>Raça</span><select id="c-raca"><option value="">Outra / digitar à mão</option>{racas}</select></label>'
+      +num('c-nivel','Nível',1,1,100)
+      +num('c-hpb','HP base da raça',50,0,999)
+      +num('c-for','Força (pontos)',0,0,9999)+num('c-forp','Ajuste racial em For (%)',0,-100,500,'Preenchido pela raça; zere se não quiser aplicar.')
+      +num('c-con','Constituição (pontos)',0,0,9999)+num('c-conp','Ajuste racial em Con (%)',0,-100,500)
+      +num('c-des','Destreza (pontos)',0,0,9999)+num('c-desp','Ajuste racial em Des (%)',0,-100,500)
+      +sel('c-arm','Perícia Armadura',per)+sel('c-arma','Atributo da Armadura',atr(('con','Constituição'),('for','Força')))
+      +sel('c-esc','Perícia Escudo ou Esquiva',per)+sel('c-esca','Atributo do Escudo ou Esquiva',atr(('des','Destreza'),('con','Constituição'),('for','Força')))
+      +sel('c-def','Usando a ação Defender?','<option value="1">Sim</option><option value="0">Não</option>','<small>O bônus de Escudo ou Esquiva só entra ao usar a ação.</small>')
+      +num('c-defx','Bônus extra ao Defender',0,-99,99,'Gigantes têm +2 adicionais.')
+      +num('c-ca-x','Outros bônus de CA',0,-99,999)
+      +num('c-esch','Escala de HP',10,1,999,'Vida por ponto de Con. Padrão 10; efeitos podem aumentar.')
+      +num('c-escs','Escala de Stamina',10,1,999)
+      +num('c-hp-x','Outros bônus de HP',0,-9999,99999)
+      +'</div><div class="cres" aria-live="polite"><div class="cbig"><div><small>CA</small><b id="r-ca">–</b><i id="r-cad"></i></div>'
+       '<div><small>HP máximo</small><b id="r-hp">–</b><i id="r-hpd"></i></div></div>'
+       '<table class="cmpt" id="r-tab"><tbody></tbody></table>'
+       '<p class="cnota">Os ajustes raciais são aplicados sobre os pontos do atributo e o resultado é arredondado para baixo; o bônus de atributo é +1 a cada 10 pontos. Confira com o seu narrador se a sua mesa usa outra regra.</p></div></div>'
+      '<script src="assets/calculadora.js"></script>')
+    open(os.path.join(ROOT,'calculadora.html'),'w',encoding='utf-8').write(page('','Calculadora de CA e HP · Avalon',corpo,'Calculadora','Calcule CA e vida do seu personagem de Avalon com o passo a passo.'))
+
+CALCJS=r"""(function(){
+var D=window.AV_CALC||[],$=function(i){return document.getElementById(i)};
+function n(i){var v=parseFloat($(i).value);return isFinite(v)?v:0}
+function ap(pts,p){return Math.floor(pts*(1+p/100))}
+function mu(p){return (1+p/100).toFixed(2).replace('.',',')}
+function linha(a,b,c){return '<tr><th>'+a+'</th><td>'+b+'</td><td>'+(c||'')+'</td></tr>'}
+var NOME={'for':'Força','con':'Constituição','des':'Destreza'};
+function calc(){
+ var ef={'for':ap(n('c-for'),n('c-forp')),con:ap(n('c-con'),n('c-conp')),des:ap(n('c-des'),n('c-desp'))};
+ var niv=n('c-nivel'),aa=$('c-arma').value,ae=$('c-esca').value;
+ var ma=Math.floor(ef[aa]/10),me=Math.floor(ef[ae]/10),pa=n('c-arm'),pe=n('c-esc');
+ var ox=n('c-ca-x'),nd=n('c-def');
+ var ca=10+niv+pa+ma+ox,esc=pe+me,dx=n('c-defx'),cad=ca+esc+dx;
+ var conB=ef.con,eh=n('c-esch'),es=n('c-escs');
+ var hp=n('c-hpb')+conB*eh+n('c-hp-x');
+ $('r-ca').textContent=ca;$('r-cad').textContent=nd?('ao Defender: '+cad):'';
+ $('r-hp').textContent=hp;
+ function ef_(k){var pts=n('c-'+k),p=n('c-'+k+'p');return NOME[k]+' '+pts+(p?' × '+mu(p)+' = '+ef[k]:'')}
+ var h=linha('Base','10')+linha('Nível','+'+niv);
+ h+=linha('Perícia Armadura','+'+pa);
+ h+=linha('Bônus de '+NOME[aa],'+'+ma,ef_(aa)+' ÷ 10');
+ if(ox)h+=linha('Outros (CA)',(ox>0?'+':'')+ox);
+ h+=linha('<b>CA</b>','<b>'+ca+'</b>');
+ if(nd){
+  h+=linha('Perícia Escudo ou Esquiva','+'+pe);
+  h+=linha('Bônus de '+NOME[ae],'+'+me,ef_(ae)+' ÷ 10');
+  if(dx)h+=linha('Bônus extra ao Defender',(dx>0?'+':'')+dx);
+  h+=linha('<b>CA ao Defender</b>','<b>'+cad+'</b>');
+ }
+ h+=linha('HP base da raça',n('c-hpb'));
+ h+=linha('Con efetiva',conB,ef_('con'));
+ h+=linha('Vida da Con','+'+(conB*eh),conB+' × escala '+eh);
+ if(n('c-hp-x'))h+=linha('Outros (HP)',(n('c-hp-x')>0?'+':'')+n('c-hp-x'));
+ h+=linha('<b>HP máximo</b>','<b>'+hp+'</b>');
+ h+=linha('Stamina máxima',conB*es,conB+' × escala '+es);
+ h+=linha('Resistência física',conB*2,conB+' × 2');
+ $('r-tab').querySelector('tbody').innerHTML=h;
+}
+$('c-raca').addEventListener('change',function(){var d=D[this.value];if(d){$('c-hpb').value=d.hp;$('c-forp').value=d['for'];$('c-conp').value=d.con;$('c-desp').value=d.des;$('c-esch').value=d.esc;$('c-escs').value=d.esc;$('c-defx').value=/gigante/i.test(d.n)?2:0}calc()});
+document.getElementById('cin').addEventListener('input',calc);document.getElementById('cin').addEventListener('change',calc);calc();
+})();"""
 
 def pagina_ficha():
     regs=[n for k,pasta,nome,ic,desc,pags in SECOES if k=='mundo' for _,n,_ in pags if n!='Party']

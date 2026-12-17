@@ -47,7 +47,7 @@ info (
 
 #Negativos
 
-* SUA BESTA MALDITA, PROFANA E IMUNDA! Você leva **50% de dano FINAL extra** do elemento divino e de prata.
+* SUA BESTA MALDITA, PROFANA E IMUNDA! Você leva **50% de dano FINAL extra** do elemento [Divino] e de prata.
 * Quando exposto a Lua Cheia você recebe a condição de **[DESCONTROLADO]**, atacando a tudo e todos sem pudor, sua transformação nessa condição não possui limite de tempo ou custos.
 * Quando for alvo de efeitos **mentais** role um teste de EGO contra si mesmo. Se perder neste teste você fica **[DESCONTROLADO]** e ativa sua Transformação.
 

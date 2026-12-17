@@ -39,7 +39,7 @@ info (
 
 INFO (
 #NEUTRO
-* **A Fenda das Bestas — [Ruptura]:** Todo dano **[NATURAL]** causado por um Demi-humano aplica **2 de potência** e **1 contador** de [Ruptura] no alvo. Receber golpes ativa a Ruptura, causando **(Potência × 2) de Dano Verdadeiro** e removendo 1 contador por golpe. O dano ignora defesa. Apenas ataques com a TAG **[Energia Natural]** podem aplicar Ruptura.
+* **A Fenda das Bestas — [Ruptura]:** Todo dano **[NATURAL]** causado por um Demi-humano aplica **2 de potência** e **1 contador** de [Ruptura] no alvo. Receber golpes ativa a Ruptura, causando **(Potência × 2) de [Dano Verdadeiro]** e removendo 1 contador por golpe. O dano ignora defesa. Apenas ataques com a TAG **[Energia Natural]** podem aplicar Ruptura.
 
 **[Carga de Frenesi]:** O Demi-humano pode acumular Ruptura em si mesmo gastando **1 ação** para aplicar [Energia Natural] no próprio corpo, ganhando **até +5 de Ruptura** em troca de receber **1 [Carga de Frenesi]**, com limite de **5 cargas**. Também ganha cargas ao: falhar testes mentais, ver sua espécie sofrer ou receber dano acima de **25% do HP**. Ao entrar em **10% de vida**, ganha automaticamente **3 Cargas de Frenesi**.
 

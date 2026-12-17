@@ -44,8 +44,8 @@ item (
 
 **Requisitos** Zumbi, ???, Após início do combate
 **Custo** 75 de mana, *UMA AÇÃO [A]*
-**Alcance** DISTÂNCIA PESSOAL
-Seu sangue flui de forma anômala em seus peitos vazios, dotado de uma cor negra do mais puro aspecto da morte. Em um momento de conflito, o zumbi endurece seu sangue em uma **[ARMA CONVENCIONAL]** ou **[ESCUDO]** com rank equivalente ao do personagem, este item possui **ESCALA 3 de SORTE** em **DANO** e **DEFESA**, além de causar dano **BIOLÓGICO ou PROFANO** (O que for mais vantajoso), essa arma perdura até o fim do combate.
+**Alcance** [DISTÂNCIA PESSOAL]
+Seu sangue flui de forma anômala em seus peitos vazios, dotado de uma cor negra do mais puro aspecto da morte. Em um momento de conflito, o zumbi endurece seu sangue em uma **[ARMA CONVENCIONAL]** ou **[ESCUDO]** com rank equivalente ao do personagem, este item possui **ESCALA 3 de SORTE** em **DANO** e **DEFESA**, além de causar dano **[BIOLÓGICO] ou [PROFANO]** (O que for mais vantajoso), essa arma perdura até o fim do combate.
 Quando um inimigo sofre **2 golpes críticos** desta arma, o segundo ataque aplicará **[DECEPAR]** em um membro aleatório do inimigo.
 -
 
@@ -62,7 +62,7 @@ info (
 )
 INFO (
 #NEUTROS
-* Algo **PROFANO** permite a Não-Vida a todo Zumbi. Magias com **EFEITOS** dos elementos **[PROFANO]** e **[DIVINO]** tem seus **efeitos revertidos** em um zumbi. 
+* Algo **[PROFANO]** permite a Não-Vida a todo Zumbi. Magias com **EFEITOS** dos elementos **[PROFANO]** e **[DIVINO]** tem seus **efeitos revertidos** em um zumbi. 
 
 )
 =
@@ -102,7 +102,7 @@ item (
 -
 **Requisitos** Esqueleto, ???, após início do combate.
 **Custo** 75 de mana, *UMA AÇÃO [A]*
-**Alcance** DISTÂNCIA PESSOAL
+**Alcance** [DISTÂNCIA PESSOAL]
 O esqueleto desconecta partes de seu próprio corpo de forma intencional e controlada, reorganizando-se em posições anatomicamente impossíveis. Enquanto ativo, o esqueleto passa a ser imune a [DECEPAR] e toda vez que sofrer um ataque direto, pode gastar 1 REAÇÃO para deslocar o membro alvo, fazendo o ataque errar automaticamente, independente da rolagem. Perdura até o fim do combate.
 -
 )
@@ -150,12 +150,12 @@ INFO (
 info (
 #Negativos
 * Espectros são uma anomalia em meio a Morte e Vida. Seres com traços **[DIVINOS]** ou **servos da Morte e Vida** que julgarem ter condições **tentarão exorcizar um espectro assim que o avistarem**, enquanto os mais fracos reportarão aos superiores ou fugirão.
-* Espectros podem ser afetados por golpes mágicos, mas os elementos **ESPIRITUAL E DIVINO** são particularmente efetivos contra Espectros, com eles recebendo **+100% de dano desses elementos.**
+* Espectros podem ser afetados por golpes mágicos, mas os elementos **[ESPIRITUAL] E [DIVINO]** são particularmente efetivos contra Espectros, com eles recebendo **+100% de dano desses elementos.**
 )
 INFO (
 #NEUTRO
 * Algo **[PROFANO]** permite a Não-Vida a todo espectro. Magias com efeitos dos elementos **[PROFANO]** e **[DIVINO]** têm seus **efeitos revertidos** quando aplicadas em um esqueleto.
-* Um Espectro está atrelado a esse plano por um **assunto não resolvido**, defina-o na criação do seu personagem. Um espectro só pode ser exorcizado por **dano divino**, ressurgindo um dia depois no local de sua morte caso não seja exorcizado. Resolver o assunto de seu personagem pode ter efeitos variados.
+* Um Espectro está atrelado a esse plano por um **assunto não resolvido**, defina-o na criação do seu personagem. Um espectro só pode ser exorcizado por **dano [Divino]**, ressurgindo um dia depois no local de sua morte caso não seja exorcizado. Resolver o assunto de seu personagem pode ter efeitos variados.
 )
 =
 #EXEMPLOS DE ESPECTROS:

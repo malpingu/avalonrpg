@@ -38,7 +38,7 @@ item (
 
 **Requisitos** Fada, aptidão mágica natural, uma mente funcional
 **Custo** 0 de mana, *UMA AÇÃO [A]*
-**Alcance** DISTÂNCIA PADRÃO
+**Alcance** [DISTÂNCIA PADRÃO]
 Você pode **[MOVER]** e **[ARREMESSAR]** objetos ou seres com a mente. O limite do peso que você pode mover com sua telecinese é igual ao seu atributo de **MAGIA** X 25 em KG, enquanto a distância a qual pode arremessar é igual a sua **MAGIA**.
 Ex: 10 de magia = 250kg a 10 metros 
 Um ser pode tentar resistir a ser arremessado fazendo um teste de FOR vs MAG, em um sucesso ele é empurrado apenas metade da distância a qual a pixie pretendia arremessar, em um sucesso critico ele não se move.

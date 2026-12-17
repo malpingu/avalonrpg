@@ -22,8 +22,8 @@ item (
 ;SLIME,ALQUÍMICO,BIOLÓGICO
 -
 **Custo** 10 de mana, *UMA AÇÃO [A]*
-**Alcance** DISTÂNCIA MÉDIA
-O Slime gera um disparo de **[Esfera de Limo]** que voa até **[DISTÂNCIA MÉDIA]**. Ao acertar o alvo causa **30 de dano biológico**, saltando para um próximo alvo caso esteja em **[DISTÂNCIA PADRÃO]**, podendo saltar até **5 vezes**, causando **10 de dano biológico** por salto. O ataque mantém as características de **[Esfera de Limo]**, aplicando também seus efeitos ao contato.
+**Alcance** [DISTÂNCIA MÉDIA]
+O Slime gera um disparo de **[Esfera de Limo]** que voa até **[DISTÂNCIA MÉDIA]**. Ao acertar o alvo causa **30 de dano [Biológico]**, saltando para um próximo alvo caso esteja em **[DISTÂNCIA PADRÃO]**, podendo saltar até **5 vezes**, causando **10 de dano [Biológico]** por salto. O ataque mantém as características de **[Esfera de Limo]**, aplicando também seus efeitos ao contato.
 -
 )
 |

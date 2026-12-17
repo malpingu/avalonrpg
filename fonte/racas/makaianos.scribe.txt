@@ -20,7 +20,7 @@ INFO (
 INFO (
 #NEUTROS
 * Monstros, aberrações, yokais, não importa a terminologia, Makaianos nascem da influência corrupta da Rainha do Makai no Nexus. Embora nem todo Monstro seja maligno, dificilmente essa natureza será esquecida, Makaianos muitas vezes são temidos ou odiados por raças comuns como **humanos**, mas têm certa identificação de raças oprimidas como os **Cog Heads**.
-* Qualquer cura convencional que não seja de origem **PROFANA** ou **DIVINA** é como veneno para um Makaiano, por outro lado, todo dano **[BIOLÓGICO]** (venenos, etc.) é como cura para eles.
+* Qualquer cura convencional que não seja de origem **[PROFANA]** ou **[DIVINA]** é como veneno para um Makaiano, por outro lado, todo dano **[BIOLÓGICO]** (venenos, etc.) é como cura para eles.
 
 )
 |

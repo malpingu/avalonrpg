@@ -45,7 +45,7 @@ info (
 
 #Negativos
 
-* Seu sangue está imerso em corrupção primordial. Você sofre **50% de dano FINAL extra** do elemento divino e de prata.
+* Seu sangue está imerso em corrupção primordial. Você sofre **50% de dano FINAL extra** do elemento [Divino] e de prata.
 * Quando exposto a Lua Cheia a verdadeira natureza de um Rakshasa se revela, uma criatura bestial, de presas longas e olhos vermelhos. Sua **METAMORFOSE RAKSHASA** é desativada enquanto estiver nesta forma.
 
 )
@@ -81,7 +81,7 @@ item (
 -
 **Custo** 15 de MANA, *UMA AÇÃO [A]*
 **Alcance** Corpo-a-Corpo
-Golpeie com sua palma e torça um meridiano no corpo do seu alvo, causando **50 DE PODER** como dano Primal ou Profano e **IMPEDINDO QUE SEU INIMIGO RECUPERE VIDA até o fim do próximo turno**. A parte do corpo atingida demonstra uma torção, atingir um golpe nessa mesma parte novamente causa **[PARALISIA]**, mas focar essa parte do corpo adiciona um bônus de +3 a [CA] do inimigo.
+Golpeie com sua palma e torça um meridiano no corpo do seu alvo, causando **50 DE PODER** como dano Primal ou [Profano] e **IMPEDINDO QUE SEU INIMIGO RECUPERE VIDA até o fim do próximo turno**. A parte do corpo atingida demonstra uma torção, atingir um golpe nessa mesma parte novamente causa **[PARALISIA]**, mas focar essa parte do corpo adiciona um bônus de +3 a [CA] do inimigo.
 )
 |
 item (

@@ -29,7 +29,7 @@ item (
 
 **Requisitos** Você está em uma dimensão afetada por Espaço, Tempo e Matéria.
 **Custo**  *UMA AÇÃO[A]* ou *UMA REAÇÃO*[R] ou *1 Minuto*
-**Alcance** DISTÂNCIA EXTREMA/DIMENSIONAL
+**Alcance** [DISTÂNCIA EXTREMA]/DIMENSIONAL
 Seus ancestrais foram treinados por aquela conhecida como Salteadora Dimensional, a primeira das mensageiras de Grigori. Com uma ação [a] você pode abrir um portal entre dois pontos que você possa ver em até distância EXTREMA, em qualquer ângulo que desejar, ou se concentrar por 1 minuto para abrir um portal em qualquer lugar ou dimensão que você já tenha visitado por pelo menos 12 horas, Ooooou com uma reação[r] você pode abrir um portal para uma dimensão ou tempo aleatório.
 Seu portal é incapaz de ser criado dentro de seres ou de fechar com um deles passando.
 -

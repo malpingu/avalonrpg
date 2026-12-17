@@ -24,7 +24,7 @@
 // [VENENO] —
 
 ## Termos de jogo
-[CA] — Classe de Armadura: valor que um atacante precisa alcançar no D20 para acertar o golpe. É 10 + Nível + Mod. de Des + Bônus de perícia de Armadura + Bônus de perícia de Escudo/Capa.
+[CA] — Classe de Armadura: valor que um atacante precisa alcançar no D20 para acertar o golpe. É 10 + Nível + bônus da perícia de Armadura (com o bônus do atributo). Ao usar a ação Defender, soma também o bônus da perícia de Escudo ou Esquiva.
 
 ## Distâncias e alcance
 [DISTÂNCIA CORPO-A-CORPO] — Ao lado de outro ser, à distância de um braço. Equivale ao Toque.
@@ -39,3 +39,9 @@
 ## Tipos de dano
 [PROFANA] — Mesmo que [Profano], elemento de dano.
 [DIVINAS] — Plural de [Divino], elemento de dano.
+
+## Tipos de dano
+[PROFANAS] — Plural de [Profano], elemento de dano.
+[PROFANOS] — Plural de [Profano], elemento de dano.
+[DIVINA] — Feminino de [Divino], elemento de dano.
+[DIVINOS] — Plural de [Divino], elemento de dano.

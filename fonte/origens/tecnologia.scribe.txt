@@ -64,7 +64,7 @@ item (
 ;SOBRENATURAL,TECNOLOGIA
 -
 **Custo** 25 de mana, *UMA AÇÃO [A]*
-**Alcance** DISTÂNCIA PADRÃO
+**Alcance** [DISTÂNCIA PADRÃO]
 O usuário dispara uma rajada de **2d6 tiros** em sequência, cada um contando como um dano separado com **15% de amplificação física** por disparo.
 -
 )
@@ -123,7 +123,7 @@ item (
 ;SOBRENATURAL,TECNOLOGIA
 -
 **Custo** 35 de mana, *UMA AÇÃO [A]*
-**Alcance** DISTÂNCIA PADRÃO
+**Alcance** [DISTÂNCIA PADRÃO]
 **CD** 3 turnos
 Energia densa se acumula ao redor do implante e é disparada contra **até 5 alvos simultaneamente**. Cada alvo sofre um efeito aleatório determinado por **5d8**:
 

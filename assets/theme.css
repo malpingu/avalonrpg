@@ -1231,3 +1231,20 @@ html[data-ui=glass] .toc.tabs a{border-radius:999px}
 .ptab{width:100%;border-collapse:collapse}
 .ptab th,.ptab td{text-align:left;padding:8px 12px;border-bottom:1px solid rgba(128,128,128,.35)}
 .ptab th{font-weight:700}
+/* calculadora */
+.calc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:28px;align-items:start;margin-top:18px}
+.calc .filtro{display:grid;grid-template-columns:1fr 1fr;gap:14px;align-items:start}
+.calc .filtro label{display:flex;flex-direction:column;gap:5px;min-width:0}
+.calc .filtro label:first-child{grid-column:1/-1}
+.calc .filtro small{color:var(--muted);font:500 12px var(--fb)}
+.calc input,.calc select{width:100%;min-width:0}
+.calc .cbig{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.calc .cbig>div{background:var(--panel);border:2px solid var(--gold);padding:16px 18px;text-align:center}
+.calc .cbig small{display:block;font:700 13px var(--fb);color:var(--muted)}
+.calc .cbig b{display:block;font:400 56px/1.1 var(--fh);color:var(--navy)}
+[data-theme=dark] .calc .cbig b{color:var(--gold2)}
+.calc .cbig i{display:block;font:500 13px var(--fb);color:var(--muted);min-height:1.3em}
+.calc .cmpt{margin-top:16px}.calc .cmpt td:nth-child(3){color:var(--muted);font-size:13px}
+.calc .cnota{font:500 13px var(--fb);color:var(--muted);margin-top:12px}
+@media(max-width:900px){.calc{grid-template-columns:1fr}.calc .filtro{grid-template-columns:1fr 1fr}}
+.calc .cnota{background:var(--panel);color:var(--ink);padding:10px 14px;border:1px solid var(--gold)}

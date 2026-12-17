@@ -28,9 +28,9 @@ Força também é utilizada em várias perícias de combate, como testes de atle
 
 info (
 ## Destreza ((+Destreza))
-Destreza determina parcialmente sua **Classe de Acerto**:
+Destreza entra na sua [CA] quando é o atributo da sua perícia de Escudo ou Esquiva: ao usar a ação **DEFENDER**, o bônus de Destreza soma com o bônus da perícia.
 
-**10 + [Nível] + [Mod. de Des] + [Bônus de escudo/capa]**
+**CA = 10 + Nível + bônus de Armadura** (e, ao Defender, **+ bônus de Escudo ou Esquiva**)
 
 Armas leves ou que requerem grande perícia também utilizam Destreza para seu dano, porém com menos eficiência que um usuário de Força (**1 ponto de Des = 2 de dano**).
 

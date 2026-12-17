@@ -55,16 +55,16 @@ item (
 # Prata
 ## COMUM · METAL
 -
-**Propriedades** Dano Divino, Defesa Profana, Regeneração.
-**Vantagem Elemental** Profano
+**Propriedades** Dano [Divino], Defesa [Profana], Regeneração.
+**Vantagem Elemental** [Profano]
 **Desvantagem Elemental** Elétrico
 -
-**Efeito de Sinergia, Armadura:** quando em Sinergia, criaturas profanas recebem desvantagem em rolagens de ataque contra você.
+**Efeito de Sinergia, Armadura:** quando em Sinergia, criaturas [Profanas] recebem desvantagem em rolagens de ataque contra você.
 
-**Efeito de Sinergia, Arma:** quando em Sinergia, criaturas profanas têm suas curas desativadas até o final do turno em que foram atingidas pela arma.
+**Efeito de Sinergia, Arma:** quando em Sinergia, criaturas [Profanas] têm suas curas desativadas até o final do turno em que foram atingidas pela arma.
 )
 
-Um aventureiro com um conjunto de Prata é atingido por um ataque Profano. Esse aventureiro possui 54 de defesa mágica e 20 de física: mesmo que o ataque tenha sido um soco, sua vantagem elemental permite reduzir 54 de dano como defesa profana, usando de base a defesa mágica, algo que só é possível com a vantagem elemental.
+Um aventureiro com um conjunto de Prata é atingido por um ataque [Profano]. Esse aventureiro possui 54 de defesa mágica e 20 de física: mesmo que o ataque tenha sido um soco, sua vantagem elemental permite reduzir 54 de dano como defesa [Profana], usando de base a defesa mágica, algo que só é possível com a vantagem elemental.
 
 Agora, esse mesmo aventureiro é atingido por um feixe de raio de um mago, que causa dano elétrico. Normalmente ele reduziria seus 54 de defesa do dano, mas como sua armadura é particularmente vulnerável a dano elétrico, ele receberá o dano por completo, mesmo com a fonte do ataque sendo magia.
 

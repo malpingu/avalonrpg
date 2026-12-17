@@ -29,7 +29,7 @@ O Gigante entrou em sua forma verdadeira adquirindo sua **ALTURA** original. Ele
 * Distância Corpo-a-Corpo para você é igual a 2/3 de sua **ALTURA**
 * Você tem **ESCALA 20** em HP e ESTAMINA
 * Todo **dano final** que seja **Físico e Corpo-a-Corpo** infligido por você é multiplicado por 1.2x.
-* Quando usar a ação **DEFENDER**, aumente sua [CA] em +2 em vez dos +1 padrão.
+* Quando usar a ação **DEFENDER**, aumente sua [CA] em **+2 adicionais**.
 * Como sabemos que isso ta destinado a acontecer: Sair do seu disfarce para sua forma verdadeira dentro de um lugar apertado tem um dano igual a sua escala de HP, se a estrutura ou criatura que está impedindo seu crescimento sobreviver, VOCÊ também sofre esse dano.
 -
 

@@ -29,7 +29,7 @@ item (
 
 **Requisitos** Elfo, aptidão mágica natural, aptidão com todos os elementos.
 **Custo** 15 de mana, *UMA AÇÃO [A]* (Variável)
-**Alcance** DISTÂNCIA GRANDE
+**Alcance** [DISTÂNCIA GRANDE]
 O elfo manifesta e dispara uma flecha de pura mana elemental a partir do seu foco arcano ou corpo com **50 de poder** em **[DISTÂNCIA GRANDE]**, causando um tipo de dano **ELEMENTAL** a sua escolha. Dedicar **UMA AÇÃO [A]** adicional a Elfenpfeil fornece **25 de poder** adicional por ação.
 -
 

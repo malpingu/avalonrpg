@@ -16,9 +16,9 @@ note (
 ##SOBRE O EXORCISTA
 )
 
-Você foi introduzido à O.D.E (Ordo Daemoniorum Exterminatorum), uma organização criada com um único objetivo em mente: **DESTRUIR OS DEMÔNIOS E SERES PROFANOS!**
+Você foi introduzido à O.D.E (Ordo Daemoniorum Exterminatorum), uma organização criada com um único objetivo em mente: **DESTRUIR OS DEMÔNIOS E SERES [PROFANOS]!**
 
-Embora muitos dos membros da O.D.E sejam religiosos, isso é apenas mais uma conveniência do que uma regra, tendo em seu meio até mesmo criaturas profanas. Mas, claro, os seres profanos que entram na Ordem fazem um *juramento de extinção voluntária* ao concluírem sua missão.
+Embora muitos dos membros da O.D.E sejam religiosos, isso é apenas mais uma conveniência do que uma regra, tendo em seu meio até mesmo criaturas [Profanas]. Mas, claro, os seres [Profanos] que entram na Ordem fazem um *juramento de extinção voluntária* ao concluírem sua missão.
 
 Como exorcista, você tem acesso aos seguintes itens e recursos iniciais:
 
@@ -26,7 +26,7 @@ info (
 # Recursos Iniciais
 
 * Uma arma balística não avançada;
-* Nível *EXPERT* na perícia "Conhecimento de Criaturas Profanas";
+* Nível *EXPERT* na perícia "Conhecimento de Criaturas [Profanas]";
 * Um Punhado de Alho (Comum);
 * 10 Frascos de Água Benta (Comum);
 * Um Amuleto de Proteção Básico, cuja única função é impedir a aproximação voluntária de qualquer criatura **[PROFANA]** em um perímetro de 3 metros a partir do Exorcista (criaturas encurraladas ainda podem se aproximar pra se defender);
@@ -45,7 +45,7 @@ item (
 
 **Alvo** uma Arma e um conjunto de Armadura
 
-Você imbui sua arma e armadura com o poder da Crux. Elas tecnicamente não se tornam **[DIVINAS]**, mas qualquer criatura que possua fraqueza a esse elemento é afetada normalmente como se fosse um ataque divino. Uma arma e um conjunto **[SANTIFICADOS]** são incapazes de serem manuseados por qualquer um, exceto o seu exorcista vinculado, aplicando **[CAUSTICAR]** imediatamente em qualquer outro ser que entre em contato com os mesmos. Além disso, caso seja uma arma balística (mas não balística avançada), ela se torna capaz de gerar suas próprias balas feitas de prata.
+Você imbui sua arma e armadura com o poder da Crux. Elas tecnicamente não se tornam **[DIVINAS]**, mas qualquer criatura que possua fraqueza a esse elemento é afetada normalmente como se fosse um ataque [Divino]. Uma arma e um conjunto **[SANTIFICADOS]** são incapazes de serem manuseados por qualquer um, exceto o seu exorcista vinculado, aplicando **[CAUSTICAR]** imediatamente em qualquer outro ser que entre em contato com os mesmos. Além disso, caso seja uma arma balística (mas não balística avançada), ela se torna capaz de gerar suas próprias balas feitas de prata.
 
 Caso o exorcista deseje, qualquer um desses itens vinculados pode assumir as propriedades de um item de PRATA.
 )
@@ -59,7 +59,7 @@ rules (
 
 **Desvantagem Elemental:** Elétrico
 
-**EFEITO DE SINERGIA—Armadura:** Quando em Sinergia, criaturas profanas recebem desvantagem em Rolagens de ataque contra você.
+**EFEITO DE SINERGIA—Armadura:** Quando em Sinergia, criaturas [Profanas] recebem desvantagem em Rolagens de ataque contra você.
 
-**EFEITO DE SINERGIA—Arma:** Quando em Sinergia, criaturas profanas têm suas curas desativadas até o final do turno onde foram atingidas pela arma.
+**EFEITO DE SINERGIA—Arma:** Quando em Sinergia, criaturas [Profanas] têm suas curas desativadas até o final do turno onde foram atingidas pela arma.
 )

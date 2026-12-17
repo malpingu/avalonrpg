@@ -140,7 +140,7 @@ item (
 -
 ;SOBRENATURAL,EGO,ESPIRITUAL
 -
-**Alcance** DISTÂNCIA PADRÃO
+**Alcance** [DISTÂNCIA PADRÃO]
 Um `EGO!` toma forma física semiabstrata — pode ser humanoide, animal semimecânico ou mesmo uma gosma. Apenas seres com **Energia Espiritual** ou efeitos similares podem interagir com ele, porém o `EGO!` pode interagir livremente com quaisquer seres. Seres capazes de usar magias o enxergam.
 
 **Características Básicas**

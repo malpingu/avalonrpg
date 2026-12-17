@@ -50,7 +50,7 @@ info (
 
 #Negativos
 
-* Sua herança deixou uma incomoda alergia ao sagrado. Você leva **50% de dano FINAL extra** do elemento divino e de prata.
+* Sua herança deixou uma incomoda alergia ao sagrado. Você leva **50% de dano FINAL extra** do elemento [Divino] e de prata.
 * Mesmo autorizados a atuar em nome da Guilda, Tieflings recebem **-50% de CRÉDITOS** de missões oficiais.
 
 )
@@ -98,7 +98,7 @@ info (
 
 * Todo diabrete serve a um *MESTRE* ao qual sua alma está ligada. 25% dos seus ganhos monetários **OFICIAIS e XP** vão diretamente pra ele.
 * Seu poder é concedido pelo seu *MESTRE*, portanto diabretes são incapazes de obter Origens **[MUNDANAS] e [SOBRENATURAIS] com exceção das origens de CONTRATADO e PATROCINADO**. Origens de [ARTEFATO] e [TECNOLOGIA] podem ser escolhidas inicialmente sem limitações, mas foram concedidas a você pelo seu *MESTRE*.
-* Como um demônio você recebe **50% de dano FINAL extra** do elemento divino e de prata.
+* Como um demônio você recebe **50% de dano FINAL extra** do elemento [Divino] e de prata.
 
 )
 INFO (
@@ -141,7 +141,7 @@ item (
 -
 **Requisitos** SuccubI, contato visual direto com o alvo.
 **Custo** *UMA AÇÃO [A]*, contínuo enquanto o elo durar
-**Alcance** DISTÂNCIA PADRÃO
+**Alcance** [DISTÂNCIA PADRÃO]
 A Succubus olha seu alvo nos olhos, criando um elo com ele. Alimentar esse elo com prazer e luxúria faz com que a SuccubI sugue energia vital do alvo, alimentando-se dele (**3% de suas energias por turno**). O elo pode ser quebrado se o alvo passar em um teste de **Constituição contra Ego**.
 -
 )

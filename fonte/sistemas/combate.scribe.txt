@@ -45,9 +45,9 @@ item (
 -
 ;COMBATE,BÁSICO
 -
-**Custo** *1 a ??? AÇÕES*
+**Custo** *UMA AÇÃO*
 **Requisitos** Você possui um escudo, capa, faixas ou defesa equivalente.
-Levante sua proteção e obtenha **+1 de CA** até o fim do seu turno para cada ação que você usou para se defender, some esse bônus a qualquer bônus de item que seu escudo ou capa tiver.
+Levante sua proteção e some à sua [CA] o **bônus da perícia de Escudo ou Esquiva**, já com o bônus do atributo usado nela (Con, For ou Des), até o fim do seu turno. Some esse bônus a qualquer bônus de item que seu escudo ou capa tiver.
 -
 )
 
@@ -72,7 +72,7 @@ Para por um momento e analisa um alvo a qual esteja vendo, obtendo **+1 na próx
 
 Modificadores se referem aos bônus aditivos em rolagens (+1). Toda ação no RPG tem a interferência direta de algum atributo, sendo assim aumentar um atributo inevitavelmente aumentará alguma rolagem sua, com você **recebendo um bônus de +1 em suas rolagens com um atributo a cada 10 pontos investidos nele, incluindo perícias**.
 
-**CA** ou **CLASSE DE ARMADURA** é o valor que um atacante necessita alcançar no D20 para acertar seu golpe, sua CA é igual a **10 + [Nível] + [Mod. de Des] + [Bônus de perícia de Armadura] + [Bônus de perícia de Escudo/Capa]**.
+**CA** ou **CLASSE DE ARMADURA** é o valor que um atacante necessita alcançar no D20 para acertar seu golpe, sua CA é igual a **10 + Nível + bônus da perícia de Armadura**, já contando o bônus do atributo usado na perícia (Con ou For). Ao usar a ação **DEFENDER**, você soma também o **bônus da perícia de Escudo ou Esquiva**, com o bônus do atributo usado nela (Con, For ou Des).
 
 ![Combate2](https://i.pinimg.com/736x/66/6e/00/666e00c8c7fa9640867cafd67068a631.jpg)
 
@@ -153,7 +153,7 @@ Algumas perícias envolvem o coração do combate, treiná-las fornece bônus ad
 ##### Perícias de Defesa
 
 * 🩻 **Armadura** (Con ou For) — A capacidade de usar armaduras dos mais diversos tipos. Influencia sua [CA].
-* 🛡️ **Escudo ou Esquiva** (Con, For ou Des) — A capacidade de usar um escudo, capa ou faixas para desviar ou se defender de ataques. Influencia sua [CA].
+* 🛡️ **Escudo ou Esquiva** (Con, For ou Des) — A capacidade de usar um escudo, capa ou faixas para desviar ou se defender de ataques. Influencia sua [CA] quando você usa a ação Defender.
 
 ##### Perícias de Magia
 
