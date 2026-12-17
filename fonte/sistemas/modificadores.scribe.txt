@@ -81,8 +81,8 @@ Algumas perícias envolvem o coração do combate, treiná-las fornece bônus ad
 
 ##### Perícias de Defesa
 
-* 🩻 **Armadura** (Con ou For) — A capacidade de usar armaduras dos mais diversos tipos. Influencia sua CA.
-* 🛡️ **Escudo ou Esquiva** (Con, For ou Des) — A capacidade de usar um escudo, capa ou faixas para desviar ou se defender de ataques. Influencia sua CA.
+* 🩻 **Armadura** (Con ou For) — A capacidade de usar armaduras dos mais diversos tipos. Influencia sua [CA].
+* 🛡️ **Escudo ou Esquiva** (Con, For ou Des) — A capacidade de usar um escudo, capa ou faixas para desviar ou se defender de ataques. Influencia sua [CA].
 
 ##### Perícias de Magia
 

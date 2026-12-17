@@ -15,7 +15,7 @@ head (
 INFO (
 #Positivos
 * A parte mais legal de ser uma Chimera? Você pode alterar livremente sua aparência! (Desde que se mantenha no tamanho limite de sua raça)
-* Tantos genomas combinados te tornam **IMUNE** a doenças e te fornecem **ESCALA 3 em DEFESA CONTRA DANO BIOLÓGICO**, se utilizando da sua **MAGIA ou CONSTITUIÇÃO**, o que for maior;
+* Tantos genomas combinados te tornam **IMUNE** a doenças e te fornecem **ESCALA 3 em DEFESA CONTRA DANO [BIOLÓGICO]**, se utilizando da sua **MAGIA ou CONSTITUIÇÃO**, o que for maior;
 * Chimeras são um pouco de todas as raças, para efeitos de aprendizado, utilização de itens e habilidades (mas não ser afetado por elas), **ignore qualquer requisito racial (mas não de raças de prestigio)**;
 * Como Chimera sua estrutura fisica tem o potencial de se alterar enquanto preserva a capacidade de retornar a sua forma original, sendo assim você tem acesso a técnica do **CHIMERISMO**:
 
@@ -46,7 +46,7 @@ item (
 
 **Requisitos** CHIMERA
 **Custo**  *UMA AÇÃO [A]*
-**Alcance** DISTÂNCIA PESSOAL
+**Alcance** [DISTÂNCIA PESSOAL]
 Você altera seus genomas em uma fração de segundo, alterando sua raça base para qualquer outra raça até o fim da sua última ação no turno, retornando a sua raça original assim que ela se encerrar.
 Claro, há certas limitações, considere Drawkill como sua "chefe" para qualquer raça que dependa de um ser superior para adquirir seus poderes, como por exemplo Kobolds, Diabretes e etc. Por exemplo se assumir a forma de um Elíseo seu "Favor Divino" é prestado por Drawkill.
 Você não se transforma em um ser diferente a cada vez que usa essa técnica, portanto escolhas raciais continuam valendo para usos futuros. Se for um elíseo você mantém as mesmas qualidades e defeitos, se for um COG seu núcleo elemental sempre será do mesmo elemento e assim por diante.

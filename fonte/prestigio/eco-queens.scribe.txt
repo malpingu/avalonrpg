@@ -20,9 +20,9 @@ item (
 -
 ;MENTAL,DIVINO,VOCAL
 **Custo** 1 a 3 ações [a] a [aaa]
-**Alcance** Padrão
+**Alcance** [DISTÂNCIA PADRÃO]
 -
-Profira uma ordem a um ser, rolando um teste da sua **AURA** vs a **CA** do alvo, em uma falha o alvo deve usar o mesmo número de ações para cumprir sua ordem, desde que ela não seja danosa para si mesmo.
+Profira uma ordem a um ser, rolando um teste da sua **AURA** vs a **[CA]** do [Alvo], em uma falha o alvo deve usar o mesmo número de ações para cumprir sua ordem, desde que ela não seja danosa para si mesmo.
 
 Em seres do mesmo nível que o seu, role apenas um teste.
 

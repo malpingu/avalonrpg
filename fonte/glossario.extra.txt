@@ -14,7 +14,6 @@
 ## Termos de jogo
 // [PRIORIDADE] —
 // [MAGIA] —
-// [CORPO-A-CORPO] —
 // [INDETECTÁVEL] —
 // [DESCONTROLADO] —
 // [FRENESI] —
@@ -23,3 +22,20 @@
 
 ## Tipos de dano
 // [VENENO] —
+
+## Termos de jogo
+[CA] — Classe de Armadura: valor que um atacante precisa alcançar no D20 para acertar o golpe. É 10 + Nível + Mod. de Des + Bônus de perícia de Armadura + Bônus de perícia de Escudo/Capa.
+
+## Distâncias e alcance
+[DISTÂNCIA CORPO-A-CORPO] — Ao lado de outro ser, à distância de um braço. Equivale ao Toque.
+[CORPO-A-CORPO] — Ataque ou habilidade feito ao lado do alvo, na [Distância Corpo-a-Corpo].
+
+## Termos de jogo
+[SOBRENATURAL] — Refere-se a efeitos de origem sobrenatural.
+[ARCANO] — Refere-se à perícia de Magia Arcana.
+[MARCIAL] — Refere-se a golpes de técnica marcial.
+[SANTIFICADOS] — Arma e armadura imbuídas com o poder da Crux pelo Exorcista. Só o exorcista vinculado consegue manuseá-las; qualquer outro ser que entre em contato com elas sofre [Causticar]. Explicado na página do Exorcista.
+
+## Tipos de dano
+[PROFANA] — Mesmo que [Profano], elemento de dano.
+[DIVINAS] — Plural de [Divino], elemento de dano.

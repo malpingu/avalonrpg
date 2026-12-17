@@ -34,7 +34,7 @@ item (
 -
 ;SOBRENATURAL,ARCANO,MARCIAL
 **Custo** 15 de Mana, 1 Ação
-**Alcance** Corpo-a-Corpo/Padrão
+**Alcance** [DISTÂNCIA CORPO-A-CORPO] / [DISTÂNCIA PADRÃO]
 -
-Você dispara um corte de mana com **75 de PODER** como **DANO MÁGICO**. Aumente o dano para **100 de PODER** se utilizado em distância Corpo-a-Corpo.
+Você dispara um corte de mana com **75 de PODER** como **DANO MÁGICO**. Aumente o dano para **100 de PODER** se utilizado em [DISTÂNCIA CORPO-A-CORPO].
 )

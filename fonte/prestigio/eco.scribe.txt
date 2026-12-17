@@ -27,7 +27,7 @@ item (
 ;SOBRENATURAL,ESPIRITUAL
 -
 **Custo** 1 ação [a], 25% de seu HP máximo.
-**Alcance** Corpo-a-Corpo
+**Alcance** [DISTÂNCIA CORPO-A-CORPO]
 **Requisitos** Você derrotou um ser com **RELEVÂNCIA HISTÓRICA** suficiente ou **atingiu afinidade +10** com ele. Players não podem se tornar ecos antes do LVL 10.
 Você concentra o poder da pistola em todas as memórias deixadas ou construídas entre você e aquele ser, criando um **ECO** baseado nessas memórias.
 -

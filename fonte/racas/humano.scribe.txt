@@ -159,7 +159,7 @@ INFO (
 
 =
 head (
-# HUMANO Variante: Ura   50 HP Base
+# HUMANO Variante: Ura - 50 HP Base
 ###+10% Sor e Des
 #-10% Mag e Con
 

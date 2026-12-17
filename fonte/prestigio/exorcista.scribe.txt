@@ -53,9 +53,9 @@ Caso o exorcista deseje, qualquer um desses itens vinculados pode assumir as pro
 rules (
 # Prata (Comum) - Metal
 
-**Propriedades:** Dano Divino, Defesa Profana, Regeneração.
+**Propriedades:** Dano [Divino], Defesa [Profano], Regeneração.
 
-**Vantagem Elemental:** Profano
+**Vantagem Elemental:** [Profano]
 
 **Desvantagem Elemental:** Elétrico
 
