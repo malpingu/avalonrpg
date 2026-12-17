@@ -1,0 +1,40 @@
+head (
+
+![Lâmina Arcana](https://cdnb.artstation.com/p/assets/images/images/057/776/959/4k/billy-christian-433971-zethi-soul-channeler-finalpost.jpg?1672657187)
+
+# CLASSE: Lâmina Arcana
+## 20 Mag e Des
+## Perícia com armas convencionais
+## Arma branca com lâmina
+
+**[SOBRENATURAL] [ARCANO] [MARCIAL]**
+
+Você se especializou no uso de Mana em conjunto com a sua espada, cru mas eficiente.
+
+Seus ataques com espadas de qualquer natureza recebem um bônus passivo de **10% de amplificação de dano total**, representando seu domínio sobre sua lâmina.
+
+Mesmo sem um instrutor, é natural que algumas coisas venham naturalmente, você começa com a Técnica *Corte de Mana*, adquirindo uma técnica nova a cada **10 pontos de atributos** investidos em **Destreza** e **Magia**. Ex:
+
+* 30/30 - Nova Técnica 1
+* 40/40 - Nova Técnica 1
+* 50/50 - Nova Técnica 1
+* Etc.
+)
+
+info (
+## Requisitos
+* 20 em Magia e Destreza
+* Perícia com armas convencionais
+* Propriedade de uma arma branca com lâmina
+)
+
+item (
+# Corte de Mana
+## Habilidade 2
+-
+;SOBRENATURAL,ARCANO,MARCIAL
+**Custo** 15 de Mana, 1 Ação
+**Alcance** Corpo-a-Corpo/Padrão
+-
+Você dispara um corte de mana com **75 de PODER** como **DANO MÁGICO**. Aumente o dano para **100 de PODER** se utilizado em distância Corpo-a-Corpo.
+)

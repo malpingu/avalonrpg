@@ -1,0 +1,45 @@
+head (
+
+![Noble](https://i.pinimg.com/736x/b6/8d/5d/b68d5dd06571095484716a8ec33c2134.jpg)
+
+# Eco do Calabouço: Take Izuki, O Apresentador
+
+O Eco de Take Izuki, O Apresentador, antigo parceiro de negócios de Oliver "Babylon" Graves. Os dois jovens empreendedores desceram até o Terceiro Andar na tentativa de expandir seus negócios além da bolha competitiva do Quarto, encontrando uma terra nova e promissora... bem, até seus caminhos se dividirem. Um portal para o Abismo foi achado nas explorações que levaram até a construção de Babylon, contrariando o Deus Mensageiro que os havia alertado previamente, Take abriu sua mente ao Sábio conhecido como O Locutor.
+
+**Relevância Histórica:** 4
+**Portador:** Gigio
+)
+
+info (
+## AXLOTL
+As ações idiotas têm consequências, mas pelo jeito essas até que foram divertidas.
+Presos mediante um acordo, eles concordaram em ajudar no Entretenimento necessário:
+)
+
+item (
+# Magia Ilógica
+-
+Seus efeitos mágicos deixam de ter uma forma compreensível, se tornando "Ilógicos". Todas as suas magias, itens e efeitos mágicos ganham o traço ILÓGICO, substituindo qualquer traço ligado a MAGIA, burlando contramedidas e outras limitações impostas externamente à magia, como efeitos de antimagia, resistências e componentes específicos. (Custos monetários ainda aplicados e sujeitos a impostos)
+)
+
+item (
+# Não gostei, escreve outro
+-
+;ILÓGICO,REALIDADE,TEMPO
+**Frequência** Uma vez por dia
+**Custo** 1 ação [a]
+-
+Você estrala os dedos e altera os últimos 6 segundos (1 turno), as ações de todos os envolvidos nesses 6 segundos são reescritas, impossibilitando que sejam repetidas, portanto, se um inimigo atacou com sua espada:A: e usou uma habilidade de duas ações :AA:, ele deve no mínimo atacar com outra arma e conjurar outra habilidade em vez daquela. As consequências das ações também são reescritas, portanto danos e efeitos similares são reescritos também.
+)
+
+info (
+### Características de Personalidade do Eco:
+1 - Eu não vou te dar o prazer de imitar minha personalidade, no lugar disso sua mente estará constantemente atormentada por música de elevador ruim. Sim, isso é canon.
+)
+
+|
+
+info (
+### Características Físicas do Eco:
+1 - Você pisca em um monte de estática constantemente.
+)

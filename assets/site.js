@@ -181,6 +181,48 @@ inp.addEventListener('input',aplicar);
 })();
 
 
+/* abas nas páginas com seções ou variações (armas, raças com variantes) */
+(function(){
+var toc=document.querySelector('main nav.toc[aria-label="Variações"]');if(!toc)return;
+var box=toc.parentNode,kids=[].slice.call(box.children),groups=[],cur=null;
+kids.forEach(function(e){
+ if(e===toc||e.classList.contains('pager'))return;
+ if(e.matches('section.hero')){cur=[e];groups.push(cur)}else if(cur)cur.push(e);
+});
+if(groups.length<2)return;
+var panes=groups.map(function(g,i){
+ var d=document.createElement('div');d.className='vpane';g[0].parentNode.insertBefore(d,g[0]);
+ g.forEach(function(e){d.appendChild(e)});d.dataset.k=g[0].id;return d});
+var intro=!panes[0].querySelector('.skill');
+box.insertBefore(toc,intro?panes[1]:panes[0]);
+var links=[].slice.call(toc.querySelectorAll('a'));
+var tabs=[];
+if(!intro){
+ var h=panes[0].querySelector('h1'),a=document.createElement('a');
+ a.href='#'+panes[0].dataset.k;a.textContent=h?h.textContent.replace(/\s+/g,' ').trim():'Geral';
+ toc.insertBefore(a,toc.querySelector('a'));tabs.push([a,panes[0]]);
+}
+links.forEach(function(a,i){var p=panes[i+1];if(p)tabs.push([a,p])});
+var lab=toc.querySelector('span');if(lab)lab.textContent=intro?'Variações':'Categorias';
+toc.classList.add('tabs');toc.setAttribute('role','tablist');
+function show(p,foco){
+ panes.forEach(function(x){var on=(x===p)||(intro&&x===panes[0]);x.classList.toggle('vhide',!on)});
+ tabs.forEach(function(t){var on=t[1]===p;t[0].classList.toggle('on',on);t[0].setAttribute('aria-selected',on?'true':'false');t[0].setAttribute('role','tab')});
+}
+function porHash(){
+ var id=decodeURIComponent((location.hash||'').slice(1)),el=id&&document.getElementById(id);
+ if(el){var p=el.closest('.vpane');if(p){show(p===panes[0]&&intro?tabs[0][1]:p);var ir=function(){(el.classList.contains('hero')?toc:el).scrollIntoView()};setTimeout(ir,80);setTimeout(ir,400);return true}}
+ return false;
+}
+tabs.forEach(function(t){t[0].addEventListener('click',function(ev){
+ ev.preventDefault();show(t[1]);
+ try{history.replaceState(null,'','#'+t[1].dataset.k)}catch(e){}
+ var r=toc.getBoundingClientRect();if(r.top<0)toc.scrollIntoView({behavior:'smooth',block:'start'});
+})});
+if(!porHash())show(tabs[0][1]);
+window.addEventListener('hashchange',porHash);
+})();
+
 /* app: service worker, aviso de versão nova, instalar e imprimir */
 (function(){
 var base=window.AV_BASE||'',atual=window.AV_VERSAO||'';

@@ -1,0 +1,77 @@
+head (
+
+![Noble](https://i.pinimg.com/1200x/d8/9c/37/d89c37b0658f0611ecffbc3aceade497.jpg)
+
+# Eco do Calabouço: Queens, A Chefe
+
+O Eco de Elizabeth Queens, a chefe da Firma em um universo onde a magia se tornou escassa, mesmo em um ambiente cruel ela conseguiu manter sigilo de seu potencial total, e seguirá assim até o ciclo narrativo de sua história terminar.
+
+**Relevância Histórica:** 5
+**Portador:** Velvet Crown
+)
+
+info (
+## GODDESS IN DISGUISE
+Você recebe +2 em todas as rolagens relacionadas a **INTERAÇÕES SOCIAIS** e recebe as seguintes habilidades:
+)
+
+item (
+# Comando
+-
+;MENTAL,DIVINO,VOCAL
+**Custo** 1 a 3 ações [a] a [aaa]
+**Alcance** Padrão
+-
+Profira uma ordem a um ser, rolando um teste da sua **AURA** vs a **CA** do alvo, em uma falha o alvo deve usar o mesmo número de ações para cumprir sua ordem, desde que ela não seja danosa para si mesmo.
+
+Em seres do mesmo nível que o seu, role apenas um teste.
+
+Em seres de níveis inferiores o acerto é automático.
+
+Seres com nível superior rolam (NÍVEL DELES) - (SEU NÍVEL) testes, escolhendo o maior resultado
+)
+
+item (
+# A Chefe
+-
+;DESTINO
+**Custo** 1 reação [R]
+**Gatilho** Uma ação que causará mal de forma direta a você.
+**Limite de uso** uma vez por dia
+-
+De maneira desconhecida você simplesmente não sofre as consequências de uma ação que causaria um mal diretamente a você, negando todos os seus efeitos.
+)
+
+item (
+# Eu faço o que quero
+-
+;DESTINO
+-
+Você pode escolher negar quaisquer efeitos de **SORTE** ou **AZAR** que a afetariam; outras criaturas permanecem afetadas normalmente.
+)
+
+item (
+# Certeza? Tenta de novo
+-
+;DESTINO
+**Custo** 1 reação [R], 15 de estamina
+**Gatilho** Você é alvo de um ataque
+-
+O destino se molda a seu favor. O atacante rola o ataque de gatilho duas vezes e usa o pior resultado.
+)
+
+info (
+### Características de Personalidade do Eco:
+1- Você sabe que não é superior a todos, mas dirá com convicção que é para convencer os outros de que é mesmo;
+2- Você possui a necessidade de se sentir minimamente bem vestida e apresentável;
+3- Você não liga para gastar dinheiro, desde que tenha o suficiente para continuar se beneficiando do fato de que tem dinheiro para obter vantagens.
+)
+
+|
+
+info (
+### Características Físicas do Eco:
+1 - Seu cabelo é vermelho como uma dama de copas;
+2 - Olhos dourados como o ouro;
+3 - Seu corpo se torna divinamente equilibrado, sem chamar atenção demais e nem de menos, ideal!
+)

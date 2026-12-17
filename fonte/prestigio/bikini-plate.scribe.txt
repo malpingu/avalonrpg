@@ -1,0 +1,48 @@
+head (
+
+![Bikini Plate @78%](https://i.imgur.com/wsHcrGn.jpeg)
+
+# CLASSE: Bikini Plate
+## Origem: Tecnologia › Armadura
+## +20 Ego
+## LVL 5
+
+Você modificou sua armadura para máxima proteção e o mínimo de área (o necessário para não ser um atentado ao pudor), selecione entre TECIDO, METAL, COURO ou SINTÉTICO para se tornar a base de sua armadura (Mais detalhes em Avalon/Forja). Sua armadura conta como um Conjunto de Armadura de 4 peças feito de **Eletro-Magnetita**, um metal rico em propriedades magnéticas mas ao mesmo tempo leve e moldável o bastante para adquirir outras propriedades.
+
+A princípio sua Armadura conta como um conjunto (COMUM), podendo avançar de categoria através da sua perícia em Mecânica ou consultando um Artífice.
+)
+
+info (
+## Requisitos
+* Origem: [Tecnologia › Armadura](../origens/armadura.html)
+* +20 Ego
+* LVL 5
+)
+
+|
+
+info (
+## Eletro-Magnetita (Único) - Variável
+**Propriedades:** Defesa Geral, Chance de Esquiva
+
+**Vantagem Elemental:** Elétrico
+
+**Desvantagem Elemental:** Fogo
+
+**EFEITO DE SINERGIA—Armadura:** Quando em Sinergia, Eletro-Magnetita tem 25% de chance (1-5 no D20) de atrair ataques Corpo-a-Corpo ou Projéteis físicos diretamente para uma das partes da armadura (Boing), negando o ataque. Se o ataque possuir dano elétrico ou metal no meio, suba essa porcentagem pra 50%.
+
+**EFEITO DE SINERGIA—Arma:** ???
+)
+
+
+## HABILIDADE INICIAL
+
+item (
+# Ooops!
+## Habilidade 2
+-
+;BIKINI PLATE,MENTAL,PRIORIDADE
+**Custo** 15 de Mana, 1 Reação ou Ação
+-
+Você aciona um mecanismo mental e realiza um movimento rápido demais que pode ou não ter mostrado alguma coisa. Tamanha sem vergonhice deixa seu inimigo desnorteado no próximo ataque, recebendo DUPLA desvantagem (Rola o dado três vezes e pega o pior).
+)

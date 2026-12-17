@@ -1,0 +1,68 @@
+title (
+    RAÇAS DE PRESTIGIO
+)
+
+head (
+
+![Chimera](https://media1.tenor.com/m/a2akevQW2_AAAAAd/ragna-crimson-ragna-crimson-opening.gif)
+
+# RAÇA DE PRESTÍGIO: Chimera - Hp Base variável
+###+10% em MAG e CON
+
+"Batizei de Chimera os Homúnculos que fabriquei a minha imagem e semelhança, fragmentos de minha mente coletiva para rápida expansão pelo Nexus, se você comprou isso na loja do evento, eu pelo menos vou te dar a colher de chá de manter sua individualidade."
+*— Drawkill*
+)
+INFO (
+#Positivos
+* A parte mais legal de ser uma Chimera? Você pode alterar livremente sua aparência! (Desde que se mantenha no tamanho limite de sua raça)
+* Tantos genomas combinados te tornam **IMUNE** a doenças e te fornecem **ESCALA 3 em DEFESA CONTRA DANO BIOLÓGICO**, se utilizando da sua **MAGIA ou CONSTITUIÇÃO**, o que for maior;
+* Chimeras são um pouco de todas as raças, para efeitos de aprendizado, utilização de itens e habilidades (mas não ser afetado por elas), **ignore qualquer requisito racial (mas não de raças de prestigio)**;
+* Como Chimera sua estrutura fisica tem o potencial de se alterar enquanto preserva a capacidade de retornar a sua forma original, sendo assim você tem acesso a técnica do **CHIMERISMO**:
+
+)
+
+|
+info (
+
+#Negativos
+
+* Drawkill acredita no valor de cada raça, até nas coisas negativas. Você não vai perder NENHUM traço negativo ou neutro de suas raças, mesmo se conseguir algo que contorne tal característica
+
+)
+INFO (
+#NEUTROS
+
+* Você tem cabelo vermelho, e isso não é negociável.
+
+
+
+)
+item (
+# Chimerismo
+## TÉCNICA
+-
+;SOBRENATURAL,PROFANO, BIOLÓGICO
+-
+
+**Requisitos** CHIMERA
+**Custo**  *UMA AÇÃO [A]*
+**Alcance** DISTÂNCIA PESSOAL
+Você altera seus genomas em uma fração de segundo, alterando sua raça base para qualquer outra raça até o fim da sua última ação no turno, retornando a sua raça original assim que ela se encerrar.
+Claro, há certas limitações, considere Drawkill como sua "chefe" para qualquer raça que dependa de um ser superior para adquirir seus poderes, como por exemplo Kobolds, Diabretes e etc. Por exemplo se assumir a forma de um Elíseo seu "Favor Divino" é prestado por Drawkill.
+Você não se transforma em um ser diferente a cada vez que usa essa técnica, portanto escolhas raciais continuam valendo para usos futuros. Se for um elíseo você mantém as mesmas qualidades e defeitos, se for um COG seu núcleo elemental sempre será do mesmo elemento e assim por diante.
+Efeitos raciais que tenham um tempo de efeito são reduzidos para até o fim do seu turno, com você sofrendo o rebote da transformação de lobisomem caso use por exemplo.
+Mana, vida e estamina ganhas por conta de raça não são mantidas ao retornar a sua raça, com o mesmo montante em % sendo retirado após alterar.
+-
+
+)
+
+=
+#EXEMPLOS DE CHIMERAS:
+
+![Noble](https://i.pinimg.com/1200x/02/45/9f/02459f5d3a568421dcceabb015eab20d.jpg)
+![Noble](https://i.pinimg.com/1200x/a1/23/45/a12345b1095ec3bba64ce76534b24ec7.jpg)
+
+|
+
+![Noble](https://i.pinimg.com/736x/81/de/56/81de56be86f6196ebe7a72e3e12cb5f4.jpg)
+![Noble](https://i.pinimg.com/736x/47/5d/90/475d900ec36b06bec7082de77889f0d7.jpg)

@@ -1,0 +1,24 @@
+head (
+
+![EGO! — AA (Aspecto Antro)](https://i.pinimg.com/1200x/32/4a/57/324a57375ed13b06dd4f87392230b4b1.jpg)
+
+# CLASSE: EGO! — AA (Aspecto Antro)
+## Origem: Sobrenatural › EGO!
+## LVL 5
+
+Seu `EGO!` se conectou ao lado da sua mente que te mantém "humano", não humano como a raça humano, humano no sentido de um ser mortal dotado de consciência, corpo e livre arbítrio. Ele se torna tão consciente quanto você, adquirindo uma progressão própria e as seguintes características:
+)
+
+info (
+## Requisitos
+* Origem: [Sobrenatural › EGO!](../origens/sobrenatural.html)
+* LVL 5
+)
+
+## Características
+
+* Todas as suas habilidades agora são conjuradas diretamente a partir do seu `EGO!`.
+* Seu `EGO!` agora é um ser "próprio" ligado a você com um número de atributos base iguais aos seus, mas distribuídos da maneira que você quiser (não possui bônus de atributo). Ele tem 3 ações iniciais como padrão e o dano que ele sofre ainda reflete em você e vice-versa, porém agora de modo percentual ao invés de direto. (Se o Ego perde 10 de vida mas a vida dele é 100, enquanto a sua é 50, você perderá apenas 5 que é o equivalente a 10%);
+* Seu Antroespirito possui **ESCALA 200 em força de levantamento** e **DESLOCAMENTO GRANDE**;
+* Seu `EGO!` agora possui um alcance efetivo de 3M para conjurar suas habilidades com efeitos totais, mas essa também é a distância máxima que ele pode estar de você. Ir além dessa distância desativa o efeito de acerto garantido e reduz sua potência efetiva, reduzindo seus atributos base e dano em 10% a cada 1m, ficando totalmente ineficazes a 13m.
+* Seu `EGO!` recebe uma nova habilidade de Origem de LVL 1

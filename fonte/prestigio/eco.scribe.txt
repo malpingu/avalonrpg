@@ -1,0 +1,34 @@
+title ( 
+    CLASSE DE PRESTIGIO
+)
+
+head (
+
+![Cristal de Eco](https://mir-s3-cdn-cf.behance.net/project_modules/disp/022db933081265.569f22c399255.gif)
+
+![Pistola de Eco](https://i.pinimg.com/736x/d7/23/71/d723718b32fde06df24732ed2fbcc099.jpg "Pistola de Aplicação Uni-ecoante")
+
+# CLASSE DE PRESTIGIO: Usuário de Eco
+
+"Ecos são pequenos cristais formados das memórias de seres com **RELEVÂNCIA HISTÓRICA** e que são interessantes o suficiente para terem seus poderes e personalidade manifestados em outro ser."
+_Drawkill
+**LVL INICIAL MÍNIMO 5**
+)
+note (
+##SOBRE O USUÁRIO DE ECO
+)
+Você recebeu uma **Pistola de Aplicação Uni-ecoante** ou... melhor deixar a abreviação pra lá. Ao custo de uma ação [a] você pode aplicar um eco em si mesmo, ganhando suas capacidades e mudanças de personalidade e físicas, vale ressaltar que nem todos os ecos podem ser harmônicos com outros.
+A quantidade inicial de ECOS que você pode usar ao mesmo tempo é **3**.
+Você também ganha a seguinte capacidade:
+item (
+# ECOAR MEMÓRIAS
+## USUÁRIO DE ECO
+-
+;SOBRENATURAL,ESPIRITUAL
+-
+**Custo** 1 ação [a], 25% de seu HP máximo.
+**Alcance** Corpo-a-Corpo
+**Requisitos** Você derrotou um ser com **RELEVÂNCIA HISTÓRICA** suficiente ou **atingiu afinidade +10** com ele. Players não podem se tornar ecos antes do LVL 10.
+Você concentra o poder da pistola em todas as memórias deixadas ou construídas entre você e aquele ser, criando um **ECO** baseado nessas memórias.
+-
+)

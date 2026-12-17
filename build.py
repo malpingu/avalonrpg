@@ -25,6 +25,8 @@ SECOES=[ # chave, pasta, nome, ícone, descrição, páginas (slug, nome, id do 
   [('artefatos','Artefatos','tJxV5H4S'),('tecnologia','Tecnologia','DTRpcc56'),('sobrenatural','Sobrenatural','dTlfqT3m'),('mundano','Mundano','ZDFCQF09')]),
  ('sistemas','sistemas','Sistemas','swords','O básico, XP, atributos, combate, dano e elementos, armas, forja, loot, modificadores, condições, missões, invocações, pets, necromancia, multis, Guilda, sistema de fé, afinidade e party.',
   [('basico','O básico do básico','novo-basico'),('xp','XP e níveis','novo-xp'),('atributos','Atributos','novo-atributos'),('combate','Combate básico','7MBsYzq2'),('dano','Dano e elementos','novo-dano'),('armas','Armas','Fl10zm03'),('forja','Forja, materiais e sinergia','novo-forja'),('loot','Loot','novo-loot'),('modificadores','Modificadores','V8YCm5WJ'),('condicoes','Condições','LRxMvPTq'),('missoes','Missões, narrações e confusões','V3w5BbVO'),('invocacoes','Invocações, capturas e parafernalhas','novo-invocacoes'),('pets','Pets','novo-pets'),('necromancia','Necromancia','novo-necromancia'),('multis','Multis, raças e classes de prestígio','novo-multis'),('guilda','Guilda, Qphone e Loja','novo-guilda'),('preces','Sistema de Fé','novo-preces'),('afinidade','Afinidade e interações sociais','BBMXwSD1'),('party','Party','Q4Lwlv97')]),
+ ('prestigio','prestigio','Prestígio','crown','Classes, classes de prestígio e raças de prestígio, com requisitos de nível, origem e atributos.',
+  [('bikini-plate','Bikini Plate','novo-bikini-plate'),('lamina-arcana','Lâmina Arcana','novo-lamina-arcana'),('chimera','Chimera','novo-chimera'),('ego-aa','EGO! — AA (Aspecto Antro)','novo-ego-aa'),('eco','Usuário de Eco','novo-eco'),('exorcista','Exorcista','novo-exorcista'),('eco-take-izuki','Take Izuki','novo-eco-take-izuki'),('eco-queens','Queens, A Chefe','novo-eco-queens'),('eco-queens','Queens, A Chefe','novo-eco-queens')]),
  ('mundo','mundo','O mundo','map-2','As regiões do Nexus, uma página para cada região.',
   [('avalon','Avalon','regiao-avalon'),('antory','Antory','regiao-antory'),('the-great-divide','The Great Divide','regiao-tgd'),('terrarium','Terrarium','regiao-terrarium')]),
 ]
@@ -36,7 +38,7 @@ for _s in SECOES:
 
 # ---------- ícones ----------
 ICONS = ['heart','droplet','bolt','sword','shield','book','map-2','wand','circle-plus','circle-minus','circle-dot','sun','moon',
-         'ruler-2','users','compass','check','helmet','bow','swords','arrow-left','arrow-right','hourglass','target','photo','external-link','clock','dice','search','x','palette','printer','bell','download']
+         'ruler-2','users','compass','check','helmet','bow','swords','arrow-left','arrow-right','hourglass','target','photo','external-link','clock','dice','crown','search','x','palette','printer','bell','download','brain','speakerphone','sparkles','clover','flame','dna-2','eye','snowflake','skull','axe','hammer','bomb','crosshair','paw','shield-half','wind','feather']
 def build_sprite():
     d='/tmp/icons/node_modules/@tabler/icons/icons/outline/'
     s='<svg xmlns="http://www.w3.org/2000/svg">'
@@ -199,28 +201,68 @@ def render_head(lines, first, idx):
     for l in lines:
         m=re.match(r'^#{1,6}\s*(.*\S)\s*$',l)
         if m and not started: heads.append(m.group(1)); continue
-        if l.strip(): started=True
+        if l.strip() and not IMG.search(l): started=True
         body.append(l)
     imgs=[u for u in IMG.findall('\n'.join(body)) if u!='URL_AQUI']
+    _alts=re.findall(r'!\[([^\]]*)\]\(([^)\s]+)','\n'.join(body))
+    foco=''
+    for _a,_u in _alts:
+        if _u==(imgs[0] if imgs else None):
+            _m=re.search(r'@(\d+)%(?:\s+(\d+)%)?',_a)
+            if _m: foco=f'{_m.group(1)}% {_m.group(2) or 0}%'
+            break
+    legs={m.group(1):m.group(2) for m in re.finditer(r'!\[[^\]]*\]\(([^)\s]+)\s+"([^"]+)"\s*\)','\n'.join(body))}
     text=[l for l in body if not IMG.search(l)]
     name=heads[0] if heads else 'Sem título'
     nm,hp=(name.split(' - ',1)+[''])[:2] if ' - ' in name else (name,'')
-    chips=''
+    chips='';tipo=None;nivel=None;portador=''
+    mp=re.match(r'^\s*(CLASSE|RA[ÇC]A)\s+DE\s+PREST[ÍI]GIO\s*:\s*(.+)$',nm,re.I)
+    me=re.match(r'^\s*Eco\s+do\s+Calabou[çc]o\s*:\s*(.+)$',nm,re.I)
+    mc=re.match(r'^\s*CLASSE\s*:\s*(.+)$',nm,re.I)
+    if mc and not mp:
+        tipo='comum'; nm=mc.group(1).strip()
+        chips+=f'<span class="chip a">{svg("crown")}Classe</span>'
+    if me and not mp:
+        tipo='eco'; nm=me.group(1).strip()
+        chips+=f'<span class="chip a">{svg("crown")}Eco do Calabouço</span>'
+        novo=[]
+        for l in text:
+            mr=re.search(r'Relev[âa]ncia\s+Hist[óo]rica\s*:?\**\s*(\d+)',l,re.I)
+            if mr and not nivel: nivel=mr.group(1); continue
+            mpo=re.match(r'^\s*\**Portador(?:es)?\s*:?\**\s*(.+?)\s*$',l,re.I)
+            if mpo and not portador: portador=mpo.group(1); continue
+            novo.append(l)
+        text=novo
+        if nivel: chips+=f'<span class="chip g">{svg("hourglass")}Relevância histórica {nivel}</span>'
+        if portador: chips+=f'<span class="chip n">{svg("users")}Portador: {esc(portador)}</span>'
+    if mp:
+        tipo='classe' if mp.group(1).upper().startswith('CLASSE') else 'raca'; nm=mp.group(2).strip()
+        chips+=f'<span class="chip a">{svg("crown")}{"Classe" if tipo=="classe" else "Raça"} de prestígio</span>'
+        novo=[]
+        for l in text:
+            ml=re.search(r'LVL\s+INICIAL\s+M[ÍI]N[ÍI]MO\s*(\d+)',l,re.I)
+            if ml and not nivel: nivel=ml.group(1); continue
+            ma=re.match(r'^\s*_([^_*][^_]*)\s*$',l)
+            novo.append(('\n— *'+ma.group(1).strip()+'*') if ma else l)
+        text=novo
+        if nivel: chips+=f'<span class="chip g">{svg("hourglass")}Nível mínimo {nivel}</span>'
     if hp: chips+=f'<span class="chip n">{svg("heart")}{esc(hp.strip())}</span>'
     for h in heads[1:]:
         t=tone(h); ic={'g':'circle-plus','b':'circle-minus','n':'circle-dot'}[t]
         chips+=f'<span class="chip {t}">{svg(ic)}{esc(h.strip())}</span>'
     lead=md(text) if any(x.strip() for x in text) else ''
+    T=(lambda s:s) if tipo in ('eco','comum') else titulo
     portrait=''
     if imgs:
-        portrait=f'<div class="portrait"><img referrerpolicy="no-referrer" alt="Arte: {esc(titulo(nm))}" src="{esc(imgs[0])}" onerror="this.style.display=\'none\'"><span class="plate">{esc(titulo(nm).split(":")[0])}</span></div>'
+        portrait=f'<div class="portrait"><img referrerpolicy="no-referrer" alt="Arte: {esc(T(nm))}" src="{esc(imgs[0])}"{(' style="object-position:'+foco+'"') if foco else ''} onerror="this.style.display=\'none\'"><span class="plate">{esc(T(nm).split(":")[0])}</span></div>'
     extra=''
-    if len(imgs)>1: extra='<div class="gallery">'+''.join(f'<img referrerpolicy="no-referrer" loading="lazy" alt="" src="{esc(u)}" onerror="this.style.display=\'none\'">' for u in imgs[1:])+'</div>'
+    if len(imgs)>1: extra='<div class="gallery">'+''.join((f'<figure class="gfig"><img referrerpolicy="no-referrer" loading="lazy" alt="{esc(legs[u])}" src="{esc(u)}" onerror="this.style.display=\'none\'"><figcaption>{esc(legs[u])}</figcaption></figure>' if u in legs else f'<img referrerpolicy="no-referrer" loading="lazy" alt="" src="{esc(u)}" onerror="this.style.display=\'none\'">') for u in imgs[1:])+'</div>'
+    T=(lambda s:s) if tipo in ('eco','comum') else titulo
     tag='h1' if first else 'h2'
     sid=slug(nm)+(f'-{idx}' if not first else '')
     cls='hero' if first else 'hero variant'
-    return (f'<section class="{cls}" id="{sid}"><div class="ht"><{tag} class="hname">{esc(titulo(nm))}</{tag}><div class="chips">{chips}</div><div class="lead">{lead}</div></div>{portrait}</section>{extra}',
-            {'nome':titulo(nm),'chips':[h for h in ([hp.strip()] if hp else [])+[h.strip() for h in heads[1:]]],'img':imgs[0] if imgs else '','id':sid})
+    return (f'<section class="{cls}" id="{sid}"><div class="ht"><{tag} class="hname">{esc(T(nm))}</{tag}><div class="chips">{chips}</div><div class="lead">{lead}</div></div>{portrait}</section>{extra}',
+            {'nome':T(nm),'chips':(([f'Relevância histórica {nivel}']+([f'Portador: {portador}'] if portador else [])) if (nivel and tipo=='eco') else [f'Nível mínimo {nivel}'] if nivel else [h for h in ([hp.strip()] if hp else [])+[h.strip() for h in heads[1:]]]),'img':imgs[0] if imgs else '','foco':foco,'id':sid,'tipo':tipo,'nivel':nivel,'portador':portador})
 
 def render_info(name,lines):
     heads=[];rest=list(lines)
@@ -241,6 +283,27 @@ def render_info(name,lines):
     return f'<div class="panel col {tn}">{h}<div class="md">{md(rest)}</div></div>'
 
 LABEL_ICON={'limite':'hourglass','duração':'hourglass','custo':'droplet','alcance':'ruler-2','requisitos':'shield','requisito':'shield','gatilho':'bolt','duração':'hourglass','duracao':'hourglass','área':'target','area':'target','alvo':'target','ação':'bolt','acao':'bolt','ações':'bolt'}
+
+import unicodedata as _ud
+def _sem(s): return _ud.normalize('NFKD',s).encode('ascii','ignore').decode().lower()
+ICO_NOME=[('comando','speakerphone'),('chefe','crown'),('eu faco','clover'),('certeza','dice'),('ilogic','sparkles'),
+  ('arco','bow'),('besta','bow'),('lanca-granada','bomb'),('granada','bomb'),('rpg','bomb'),('pistola','crosshair'),('revolver','crosshair'),
+  ('rifle','crosshair'),('espingarda','crosshair'),('uzi','crosshair'),('martelo','hammer'),('forja','hammer'),('machado','axe'),
+  ('adaga','sword'),('espada','sword'),('katana','sword'),('lanca','sword'),('area de defesa','shield-half'),('escudo','shield'),
+  ('chifre','paw'),('cauda','paw'),('mordida','paw'),('garra','paw'),('tentaculo','paw'),('veneno','skull'),('tinta','droplet'),
+  ('cura','heart'),('regenera','heart'),('santific','sun'),('chimerismo','dna-2'),('antro','eye')]
+ICO_TRACO=[('vocal','speakerphone'),('tempo','hourglass'),('destino','dice'),('mental','brain'),('eletric','bolt'),('fogo','flame'),
+  ('gelo','snowflake'),('biolog','dna-2'),('divino','sun'),('profano','flame'),('marcial','sword'),('arcano','wand'),
+  ('cura','heart'),('defesa','shield'),('veneno','skull'),('vento','wind'),('sobrenatural','sparkles'),('ilogico','sparkles')]
+def icone_hab(nome,traits):
+    n=_sem(re.sub(r':[a-z]+:','',nome)).strip()
+    for k,i in ICO_NOME:
+        if k in n: return i
+    ts=[_sem(t) for t in traits]
+    for k,i in ICO_TRACO:
+        if any(k in t for t in ts): return i
+    return 'sparkles'
+
 def render_item(lines):
     lines=list(lines); nome='';sub='';traits=[];body=[]
     for l in lines:
@@ -257,9 +320,14 @@ def render_item(lines):
         else: desc.append(l)
     cells=''.join(f'<div class="stat">{svg(LABEL_ICON.get(a.lower(),"circle-dot"))}<div><small>{esc(a)}</small>{md([b]).replace("<p>","").replace("</p>","")}</div></div>' for a,b in rows)
     tr=''.join(f'<span class="chip n">{esc(t.title() if t.isupper() else t)}</span>' for t in traits)
-    return (f'<div class="panel skill" id="hab-{slug(re.sub(r":[a-z]+:","",nome).strip())}"><div class="hd"><div class="m">{svg("bow")}</div><div><h3>{inline_tokens(esc(titulo(nome)))}</h3>'
+    return (f'<div class="panel skill" id="hab-{slug(re.sub(r":[a-z]+:","",nome).strip())}"><div class="hd"><div class="m">{svg(icone_hab(nome,traits))}</div><div><h3>{inline_tokens(esc(titulo(nome)))}</h3>'
             f'<span class="lv">{esc(titulo(sub))}</span></div></div><div class="traits">{tr}</div>'
             f'<div class="stats">{cells}</div><div class="md">{md(desc)}</div></div>')
+
+def _portadores(ec):
+    lin=''.join(f'<tr><td><a href="{esc(e["slug"])}.html">{esc(e["nome"])}</a></td><td>{esc(e["portador"]) if e.get("portador") else "<i>Sem portador</i>"}</td></tr>' for e in ec)
+    return ('<div class="ribbon" id="portadores">Portadores</div><p class="lead2">Quem está com cada Eco atualmente.</p>'
+            '<div class="panel col x"><table class="ptab"><thead><tr><th>Eco</th><th>Portador atual</th></tr></thead><tbody>'+lin+'</tbody></table></div>')
 
 def _tam(h): return len(re.sub(r'<[^>]+>','',h))
 def item_previa(lines,nome):
@@ -354,7 +422,7 @@ def render_page(slug_, nome, texto, prev, nxt):
 
 # ---------- página ----------
 def nav(base,on):
-    items=[('Raças','helmet',base+'racas.html')]+[(n,ic,base+k+'/index.html') for k,_,n,ic,_,_ in SECOES]+[('Criar ficha','check',base+'ficha/index.html'),('Glossário','book',base+'glossario.html'),('Novidades','bell',base+'novidades.html')]
+    items=[('Criar ficha','check',base+'ficha/index.html'),('Raças','helmet',base+'racas.html')]+[(n,ic,base+k+'/index.html') for k,_,n,ic,_,_ in SECOES if k!='prestigio']+[('Glossário','book',base+'glossario.html')]+[(n,ic,base+k+'/index.html') for k,_,n,ic,_,_ in SECOES if k=='prestigio']+[('Novidades','bell',base+'novidades.html')]
     a=''.join(f'<a class="nv{" on" if n==on else ""}" href="{h}"><span class="m" data-i="{i}">{svg(i)}</span>{n}</a>' for n,i,h in items)
     return f'<aside class="rail"><a href="{base}index.html" aria-label="Início"><img class="crest" src="{base}assets/avalon-icone.webp" alt="Avalon"></a>{a}</aside>'
 
@@ -368,7 +436,7 @@ BG_RACA={'humano':'a','demi-humano':'a','elfo':'a','anjo':'a','gigante':'a','ana
 BG_PAG={('origens','artefatos'):'e',('origens','tecnologia'):'c',('origens','sobrenatural'):'b',('origens','mundano'):'a',
  ('sistemas','combate'):'e',('sistemas','atributos'):'a',('sistemas','basico'):'f',('sistemas','necromancia'):'e',('sistemas','multis'):'b',('sistemas','guilda'):'a',('sistemas','forja'):'e',('sistemas','loot'):'a',('sistemas','invocacoes'):'b',('sistemas','pets'):'a',('sistemas','xp'):'e',('sistemas','preces'):'f',('sistemas','dano'):'b',('sistemas','armas'):'a',('sistemas','modificadores'):'f',('sistemas','condicoes'):'b',('sistemas','missoes'):'a',('sistemas','afinidade'):'f',
  ('mundo','avalon'):'a',('mundo','antory'):'f',('mundo','the-great-divide'):'e',('mundo','terrarium'):'c',('sistemas','party'):'b'}
-BG_PASTA={'racas':'a','origens':'b','sistemas':'f','mundo':'e','ficha':'b'}
+BG_PASTA={'racas':'a','origens':'b','sistemas':'f','prestigio':'c','mundo':'e','ficha':'b'}
 def cena(pasta,sl=None):
     if pasta=='racas' and sl in BG_TECH: return 'c'
     if pasta=='racas' and sl: return BG_RACA.get(sl,'a')
@@ -380,7 +448,7 @@ def page(base,title,body,on=None,desc='',bg='a'):
 <title>{esc(title)}</title><meta name="description" content="{esc(desc)}">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Kalam:wght@700&family=Patrick+Hand&family=Lora:wght@400;500;600&family=Inter:wght@450;500;600&family=Montserrat:wght@600;700&family=Marcellus&family=Figtree:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap">
 <link rel="stylesheet" href="{base}assets/theme.css">
-<script>(function(){{var D=document.documentElement;function rn(){{try{{var n=window.name||'';return n.indexOf('AV:')===0?JSON.parse(n.slice(3)):{{}}}}catch(e){{return {{}}}}}}window.avGet=function(k){{var v=null;try{{v=localStorage.getItem(k)}}catch(e){{}}return v||rn()[k]||null}};window.avSet=function(k,v){{try{{localStorage.setItem(k,v)}}catch(e){{}}var o=rn();o[k]=v;try{{window.name='AV:'+JSON.stringify(o)}}catch(e){{}}}};var P=function(k){{var m=location.search.match(new RegExp('[?&]'+k+'=([a-z]+)'));return m?m[1]:null}};var m=P('tema')||avGet('tema');m=(m==='light'||m==='dark')?m:'auto';var t=m==='auto'?(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'):m,u=P('ui')||avGet('ui')||'retro';D.dataset.theme=t;D.dataset.mode=m;D.dataset.ui=u;avSet('tema',m);avSet('ui',u)}})()</script></head>
+<script>(function(){{var D=document.documentElement;function rn(){{try{{var n=window.name||'';return n.indexOf('AV:')===0?JSON.parse(n.slice(3)):{{}}}}catch(e){{return {{}}}}}}window.avGet=function(k){{var v=null;try{{v=localStorage.getItem(k)}}catch(e){{}}return v||rn()[k]||null}};window.avSet=function(k,v){{try{{localStorage.setItem(k,v)}}catch(e){{}}var o=rn();o[k]=v;try{{window.name='AV:'+JSON.stringify(o)}}catch(e){{}}}};var P=function(k){{var m=location.search.match(new RegExp('[?&]'+k+'=([a-z]+)'));return m?m[1]:null}};var m=P('tema')||avGet('tema');m=(m==='light'||m==='dark')?m:'auto';var t=m==='auto'?(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'):m,u=P('ui')||avGet('ui')||'retro';if(['retro','grimorio','platinum','astro','glass','draw','leaf'].indexOf(u)<0)u='retro';D.dataset.theme=t;D.dataset.mode=m;D.dataset.ui=u;avSet('tema',m);avSet('ui',u)}})()</script></head>
 <body data-bg="{bg}">{nav(base,on)}<div class="toolbar"><button class="theme busca-btn" id="abrir-busca" type="button" aria-label="Buscar no site"><svg class="ic"><use href="{base}assets/sprite.svg#i-search"/></svg><span>Buscar</span><kbd>Ctrl K</kbd></button><button class="theme" id="tema" type="button" aria-label="Alternar tema"><svg class="ic"><use href="{base}assets/sprite.svg#i-moon"/></svg><span>Tema escuro</span></button><button class="theme" id="estilo" type="button" aria-label="Alternar estilo visual"><svg class="ic"><use href="{base}assets/sprite.svg#i-swords"/></svg><span>Estilo</span></button><button class="theme" id="imprimir" type="button" aria-label="Imprimir esta página"><svg class="ic"><use href="{base}assets/sprite.svg#i-printer"/></svg><span>Imprimir</span></button><button class="theme" id="instalar" type="button" hidden aria-label="Instalar o app"><svg class="ic"><use href="{base}assets/sprite.svg#i-download"/></svg><span>Instalar app</span></button></div>
 <main>{body}</main><script>window.AV_BASE="{base}";window.AV_VERSAO="{VERSAO}"</script><script src="{base}assets/busca-index.js"></script><script src="{base}assets/site.js"></script></body></html>'''
     h=h.replace('@@BASE@@',base)
@@ -498,7 +566,7 @@ def filtro_dados(m):
 def unit(m,base='',filtro=False):
     cs=m['chips'][:3] if m['chips'] else []
     pil=''.join(f'<i class="pl {tone(c)}">{esc(c)}</i>' for c in cs) or '&nbsp;'
-    art=(f'<img referrerpolicy="no-referrer" loading="lazy" alt="" src="{esc(m["img"])}" onerror="this.remove()">' if m['img'] else '')
+    art=(f'<img referrerpolicy="no-referrer" loading="lazy" alt="" src="{esc(m["img"])}"{(' style="object-position:'+m['foco']+'"') if m.get('foco') else ''} onerror="this.remove()">' if m['img'] else '')
     hue=205+sum(map(ord,m['exib']))*7%95
     dados=''
     if filtro:
@@ -676,6 +744,51 @@ SITEJS+=r'''
 '''
 
 
+
+SITEJS+=r'''
+/* abas nas páginas com seções ou variações (armas, raças com variantes) */
+(function(){
+var toc=document.querySelector('main nav.toc[aria-label="Variações"]');if(!toc)return;
+var box=toc.parentNode,kids=[].slice.call(box.children),groups=[],cur=null;
+kids.forEach(function(e){
+ if(e===toc||e.classList.contains('pager'))return;
+ if(e.matches('section.hero')){cur=[e];groups.push(cur)}else if(cur)cur.push(e);
+});
+if(groups.length<2)return;
+var panes=groups.map(function(g,i){
+ var d=document.createElement('div');d.className='vpane';g[0].parentNode.insertBefore(d,g[0]);
+ g.forEach(function(e){d.appendChild(e)});d.dataset.k=g[0].id;return d});
+var intro=!panes[0].querySelector('.skill');
+box.insertBefore(toc,intro?panes[1]:panes[0]);
+var links=[].slice.call(toc.querySelectorAll('a'));
+var tabs=[];
+if(!intro){
+ var h=panes[0].querySelector('h1'),a=document.createElement('a');
+ a.href='#'+panes[0].dataset.k;a.textContent=h?h.textContent.replace(/\s+/g,' ').trim():'Geral';
+ toc.insertBefore(a,toc.querySelector('a'));tabs.push([a,panes[0]]);
+}
+links.forEach(function(a,i){var p=panes[i+1];if(p)tabs.push([a,p])});
+var lab=toc.querySelector('span');if(lab)lab.textContent=intro?'Variações':'Categorias';
+toc.classList.add('tabs');toc.setAttribute('role','tablist');
+function show(p,foco){
+ panes.forEach(function(x){var on=(x===p)||(intro&&x===panes[0]);x.classList.toggle('vhide',!on)});
+ tabs.forEach(function(t){var on=t[1]===p;t[0].classList.toggle('on',on);t[0].setAttribute('aria-selected',on?'true':'false');t[0].setAttribute('role','tab')});
+}
+function porHash(){
+ var id=decodeURIComponent((location.hash||'').slice(1)),el=id&&document.getElementById(id);
+ if(el){var p=el.closest('.vpane');if(p){show(p===panes[0]&&intro?tabs[0][1]:p);var ir=function(){(el.classList.contains('hero')?toc:el).scrollIntoView()};setTimeout(ir,80);setTimeout(ir,400);return true}}
+ return false;
+}
+tabs.forEach(function(t){t[0].addEventListener('click',function(ev){
+ ev.preventDefault();show(t[1]);
+ try{history.replaceState(null,'','#'+t[1].dataset.k)}catch(e){}
+ var r=toc.getBoundingClientRect();if(r.top<0)toc.scrollIntoView({behavior:'smooth',block:'start'});
+})});
+if(!porHash())show(tabs[0][1]);
+window.addEventListener('hashchange',porHash);
+})();
+'''
+
 SITEJS+=r'''
 /* app: service worker, aviso de versão nova, instalar e imprimir */
 (function(){
@@ -713,6 +826,11 @@ setInterval(checar,20*60*1000);
 
 
 NOVIDADES=[
+ ('16/12/2026','Aba Prestígio, abas em Armas e raças, ícones de habilidade',[
+  'Nova aba Prestígio, com regras gerais, classes, classes de prestígio, raças de prestígio e a lista de Ecos do Usuário de Eco, com o portador atual de cada um.',
+  'A página de Armas e as raças com variações (Humano, Demônios, Fada, Morto-Vivo e Construtos) agora têm abas, mostrando uma seção por vez. A impressão continua trazendo tudo.',
+  'Cada habilidade tem um ícone próprio, escolhido pelo nome e pelos traços, no lugar do arco que se repetia.',
+  'O estilo Retro é o padrão ao abrir o site, o menu cabe em telas de celular pequenas e as imagens ganharam legendas opcionais.']),
  ('16/12/2026','Estilos Glass, Desenho e Folha',[
   'Estilo Folha: molduras de madeira com contorno de tinta, folhas nos cantos, placas de título, lateral em casca de árvore e verdes de floresta, nos modos claro e escuro.',
   'Estilo Desenho: traço à mão, com cantos irregulares, contorno de tinta, papel creme, sombra de caderno e títulos de marca-texto, nos modos claro e escuro.',
@@ -857,6 +975,29 @@ def main():
             continue
         ms=build_group(pasta,[(a,b) for a,b,_ in pags],k,nome,f'{pasta}/index.html',nome,'{} · Avalon')
         totais[k]=len(ms)
+        if k=='prestigio':
+            cl=[m for m in ms if m.get('tipo') not in ('raca','eco','comum')]; cc=[m for m in ms if m.get('tipo')=='comum']; rc=[m for m in ms if m.get('tipo')=='raca']; ec=[m for m in ms if m.get('tipo')=='eco']
+            _nc=len(cl)+len(cc)
+            totais[k]=f"{_nc} {'classe' if _nc==1 else 'classes'}, {len(rc)} {'raça' if len(rc)==1 else 'raças'}, {len(ec)} {'eco' if len(ec)==1 else 'ecos'}"
+            _pg=re.compile(r'<div class="pager">(?:(?!</div>).)*</div>',re.S)
+            for m in ms:
+                fp=os.path.join(ROOT,pasta,m['slug']+'.html'); t=open(fp,encoding='utf-8').read(); t=_pg.sub('',t)
+                if m.get('tipo')=='eco':
+                    t=t.replace(f'<a href="../prestigio/index.html">Prestígio</a> / {esc(m["exib"])}',f'<a href="../prestigio/index.html">Prestígio</a> / <a href="eco.html">Usuário de Eco</a> / {esc(m["exib"])}',1)
+                if m['slug']=='eco' and ec:
+                    t=t.replace('</main>',f'<div class="ribbon" id="ecos">Ecos disponíveis ({len(ec)})</div><p class="lead2">Cada Eco tem uma página com personalidade, características físicas e as habilidades que ele concede.</p><div class="cards wide">'+''.join(unit(e,'../') for e in ec)+'</div>'+_portadores(ec)+'</main>',1)
+                open(fp,'w',encoding='utf-8').write(t)
+            regras=('<div class="cols c1"><div class="panel col x"><h2>'+svg('book')+'Regras gerais</h2><div class="md">'
+                    '<p>Toda classe ou raça de prestígio tem um <b>nível inicial mínimo</b>, que é a dificuldade da missão para obtê-la e o nível com que o personagem precisa começar para usá-la. Ela fica atrelada ao <b>player</b>, não ao personagem. '
+                    'Os bônus de uma raça de prestígio <b>se acumulam</b> com os da raça original, e você tem <b>um slot de raça de prestígio a cada 10 níveis</b>.</p>'
+                    '<p><a class="btn" href="../sistemas/multis.html">Ler as regras completas em Multis</a></p></div></div></div>')
+            vazio='<div class="cols c1"><div class="panel col x"><div class="md"><p>Nenhuma raça de prestígio publicada ainda.</p></div></div></div>'
+            corpo=(f'<div class="ribbon first">{esc(nome)}</div><p class="lead2">{esc(desc)}</p>'+regras+
+                   f'<div class="ribbon">Classes ({len(cc)})</div><div class="cards wide">'+''.join(unit(m,'../') for m in cc)+'</div>'
+                   f'<div class="ribbon">Classes de prestígio ({len(cl)})</div><div class="cards wide">'+''.join(unit(m,'../') for m in cl)+'</div>'
+                   f'<div class="ribbon">Raças de prestígio ({len(rc)})</div>'+(('<div class="cards wide">'+''.join(unit(m,'../') for m in rc)+'</div>') if rc else vazio))
+            open(os.path.join(ROOT,pasta,'index.html'),'w',encoding='utf-8').write(page('../',f'{nome} · Avalon',corpo,nome,desc,bg=cena(pasta)))
+            continue
         corpo=f'<div class="ribbon first">{esc(nome)}</div><p class="lead2">{esc(desc)}</p><div class="cards wide">'+''.join(unit(m,'../') for m in ms)+'</div>'
         open(os.path.join(ROOT,pasta,'index.html'),'w',encoding='utf-8').write(page('../',f'{nome} · Avalon',corpo,nome,desc,bg=cena(pasta)))
     os.makedirs(os.path.join(ROOT,'ficha'),exist_ok=True)
@@ -881,11 +1022,14 @@ def main():
      'O mundo':'<div class="mini">'+''.join(f'<i>{esc(r)}</i>' for r in regs[:3])+(f'<i>+{len(regs)-3}</i>' if len(regs)>3 else '')+'</div>',
      'Glossário':(f'<div class="amostra"><b>[{esc(sg["nome"])}]</b> {esc(curto(sg["plain"]))}</div>' if sg else ''),
     }
-    tiles=[('helmet','Raças','Vinte e três povos, de humanos a slimes.',f'{len(metas)} raças','racas.html')]
+    tiles=[('check','Criar ficha','Modelo para copiar, campos explicados e formulário que monta a ficha.','modelo + formulário','ficha/index.html'),
+           ('helmet','Raças','Vinte e três povos, de humanos a slimes.',f'{len(metas)} raças','racas.html')]
     for k,pasta,nome,ic,desc,pags in SECOES:
+        if k=='prestigio': continue
         tiles.append((ic,nome,desc,(f'{totais[k]} origens' if k=='origens' else f'{len(pags)} páginas'),pasta+'/index.html'))
-    tiles.append(('check','Criar ficha','Modelo para copiar, campos explicados e formulário que monta a ficha.','modelo + formulário','ficha/index.html'))
     tiles.append(('book','Glossário','Condições, distâncias e outros termos explicados.',f'{len(GLOSS)} termos','glossario.html'))
+    for k,pasta,nome,ic,desc,pags in SECOES:
+        if k=='prestigio': tiles.append((ic,nome,desc,totais[k],pasta+'/index.html'))
     tiles.append(('bell','Novidades','O que mudou no site e como instalar o app no celular.','versão '+VERSAO,'novidades.html'))
     tl=''.join(f'<a class="panel tile" href="{h}"><div class="m" data-i="{i}">{svg(i)}</div><h3>{t}</h3><p>{d}</p>{decos.get(t,"")}<b>{c}</b></a>' for i,t,d,c,h in tiles)
     home=(f'<div class="banner"><div><h1>AVALON</h1><blockquote>“O Nexus se partiu. E com ele, a ilusão de que os mundos eram separados.”</blockquote><p>Há noventa anos, a quebra do Nexus distorceu o tempo e o espaço, misturando mundos inteiros. Reinos em ruínas se fundiram para sobreviver, e foi nesse equilíbrio frágil que os demônios voltaram, agora sob um conselho de alto grau, tomando terras e devorando o que restou da ordem. As nações mais poderosas fundaram a Guilda, última linha de defesa contra a extinção.</p></div>'
