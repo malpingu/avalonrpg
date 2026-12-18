@@ -511,7 +511,7 @@ if(u<1)return requestAnimationFrame(st);aplica(n);bgBuild(true);ov.style.opacity
 return}
 var K=inkField(x,y),root=document.documentElement;root.style.setProperty('--ink','url('+K.frame(K.p0)+')');
 var vt=document.startViewTransition(run);
-vt.ready.then(function(){var t0=performance.now(),D=7000;
+vt.ready.then(function(){var t0=performance.now(),D=7000;root.animate({opacity:[1,1]},{duration:D+80,pseudoElement:'::view-transition-new(root)'});
 function step(now){var u=Math.min(1,(now-t0)/D),e=1-Math.pow(1-u,1.35);root.style.setProperty('--ink','url('+K.frame(K.p0+(K.p1-K.p0)*e)+')');if(u<1)requestAnimationFrame(step)}
 requestAnimationFrame(step)}).catch(function(){});
 vt.finished.then(function(){root.style.removeProperty('--ink')},function(){root.style.removeProperty('--ink')})});
