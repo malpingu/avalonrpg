@@ -49,3 +49,11 @@
 ## Termos de jogo
 [TECNOLÓGICA] — Traço das armas tecnológicas, desenvolvidas no Chapéu. Não têm efeitos passivos: possuem ações ativas que interagem com outras ações. Quem inicia com uma começa com dívida de no mínimo 100 créditos.
 [AUDITIVO] — Traço de efeitos que dependem de ser ouvidos para funcionar. Só afetam quem consegue ouvi-los: criaturas que não os escutam, seja por distância, surdez ou outro motivo, não sofrem o efeito.
+[CONVENCIONAL] — Traço das armas convencionais, as mais comuns do mundo, valorizadas pela versatilidade e pela facilidade de fabricação.
+[DISTÂNCIA] — Ataque ou habilidade feito à distância do alvo, sem ficar ao lado dele.
+[HIT] — Característica da Katana no lugar do crítico: ao acertar um crítico, o portador golpeia de novo, causando metade do dano original. Um crítico num Hit gera outro Hit, com o dano mantido pela metade, até 5 vezes.
+[PARRY] — Defesa do Broquel: efeitos de contato não se aplicam se o portador conseguir se defender adequadamente.
+[MUNIÇÃO] — Armas Balísticas exigem munição e precisam ser recarregadas, ao custo de ações, após cada tiro bem-sucedido. Todo personagem começa as missões oficiais da Guilda com munição para 3 cenas.
+[BALÍSTICA] — Traço de toda arma Balística.
+[EXPLOSIVA] — Traço das armas com área de explosão omnidirecional igual a 1/3 do alcance. Faz-se um teste de ataque para cada criatura dentro da explosão.
+[ESPECIALISTA] — Traço das armas que exigem cuidado ainda maior: um teste falho de perícia leva a um tiro não planejado em si mesmo.

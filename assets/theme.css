@@ -1310,3 +1310,8 @@ html[data-theme=light][data-ui=platinum]{--navy2:#1f6575;--muted:#46636c}
 html[data-theme=light][data-ui=grimorio]{--muted:#5a402f}
 html[data-theme=light][data-ui=retro] :is(.catn>span,.catn,.gbusca label,.rn.trocar,.trocar){color:#fff;text-shadow:0 1px 2px rgba(0,0,40,.9)}
 html[data-theme=dark][data-ui=draw] :is(.toc:not(.tabs) a,.gcat span){color:#2d2929}
+
+a.chip.gl{text-decoration:none;cursor:help}
+html[data-theme=light] #tip{color:var(--ink)}
+html[data-theme=light] #tip b{color:var(--crimson)}
+html[data-theme=light] #tip a{color:var(--crimson);border-bottom-color:var(--crimson)}

@@ -319,7 +319,11 @@ def render_item(lines):
         if m and not desc and len(m.group(1))<24: rows.append((m.group(1).strip(),m.group(2).strip()))
         else: desc.append(l)
     cells=''.join(f'<div class="stat">{svg(LABEL_ICON.get(a.lower(),"circle-dot"))}<div><small>{esc(a)}</small>{md([b]).replace("<p>","").replace("</p>","")}</div></div>' for a,b in rows)
-    tr=''.join(f'<span class="chip n">{esc(t.title() if t.isupper() else t)}</span>' for t in traits)
+    def _chip(t):
+        g=GLOSS.get(chave(t)); lab=esc(t.title() if t.isupper() else t)
+        if not g: return f'<span class="chip n">{lab}</span>'
+        return (f'<a class="chip n gl" href="@@BASE@@glossario.html#{g["id"]}" data-t="{html.escape(g["nome"],quote=True)}" data-d="{html.escape(g["plain"],quote=True)}">{lab}</a>')
+    tr=''.join(_chip(t) for t in traits)
     return (f'<div class="panel skill" id="hab-{slug(re.sub(r":[a-z]+:","",nome).strip())}"><div class="hd"><div class="m">{svg(icone_hab(nome,traits))}</div><div><h3>{inline_tokens(esc(titulo(nome)))}</h3>'
             f'<span class="lv">{esc(titulo(sub))}</span></div></div><div class="traits">{tr}</div>'
             f'<div class="stats">{cells}</div><div class="md">{md(desc)}</div></div>')

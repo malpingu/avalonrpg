@@ -52,6 +52,7 @@ note (
 * **[Queimadura]** — Remove 2,5% do HP máximo por turno até 25%. Removida por [Molhado].
 * **[Ruptura]** — Dividida entre contadores e potência. A cada 1 de potência de Ruptura, causa 2 de Dano Verdadeiro no alvo atingido, removendo um de seus contadores. A quantidade de contadores determina quantas vezes o efeito pode ser aplicado.
 * **[Sangramento]** — Remove 2,5% do HP máximo por turno até 25%. Removida ao se usar uma *AÇÃO* para estancar.
+* **[Hemorragia]** — Versão mais forte de [Sangramento], removendo 5% do HP máximo por turno até 50%. Removida ao se usar uma *AÇÃO* para estancar.
 * **[Seco]** — Aumenta dano Pyro e Explosivo em 50%. Reduz dano Cryo e Eletro em 50%. Removido por [Molhado] ou ao receber qualquer dano.
 * **[Sono]** — Você caiu no sono. O próximo ataque que receber sempre acertará, infligir dano em alguém dormindo o acorda, mas a CA até o final do seu próximo turno é reduzida em -3.
 * **[Viral]** — Por turno causa 1% do HP como dano verdadeiro, cada turno aumenta o stack em +1 ampliando o dano com base na quantidade. Pode se espalhar.
