@@ -1277,9 +1277,6 @@ html[data-ui=glass] .toc.tabs a{border-radius:999px}
 }
 .vpane .item img{display:block;max-width:100%;max-height:300px;width:auto;height:auto;object-fit:contain;margin:4px 0 10px}
 
-::view-transition-old(root),::view-transition-new(root){animation:none;mix-blend-mode:normal}
-::view-transition-old(root){z-index:1}::view-transition-new(root){z-index:2}
-::view-transition-new(root){-webkit-mask-image:var(--ink);mask-image:var(--ink);-webkit-mask-size:100% 100%;mask-size:100% 100%;-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat}
 
 /* ===== contraste no modo claro (revisão) ===== */
 html[data-theme=light][data-ui=retro] .toc:not(.tabs) a{color:#fff}
