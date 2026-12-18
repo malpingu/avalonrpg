@@ -62,16 +62,16 @@ O destino se molda a seu favor. O atacante rola o ataque de gatilho duas vezes e
 
 info (
 ### Características de Personalidade do Eco:
-1- Você sabe que não é superior a todos, mas dirá com convicção que é para convencer os outros de que é mesmo;
-2- Você possui a necessidade de se sentir minimamente bem vestida e apresentável;
-3- Você não liga para gastar dinheiro, desde que tenha o suficiente para continuar se beneficiando do fato de que tem dinheiro para obter vantagens.
+* Você sabe que não é superior a todos, mas dirá com convicção que é para convencer os outros de que é mesmo.
+* Você possui a necessidade de se sentir minimamente bem vestida e apresentável.
+* Você não liga para gastar dinheiro, desde que tenha o suficiente para continuar se beneficiando do fato de que tem dinheiro para obter vantagens.
 )
 
 |
 
 info (
 ### Características Físicas do Eco:
-1 - Seu cabelo é vermelho como uma dama de copas;
-2 - Olhos dourados como o ouro;
-3 - Seu corpo se torna divinamente equilibrado, sem chamar atenção demais e nem de menos, ideal!
+* Seu cabelo é vermelho como uma dama de copas.
+* Olhos dourados como o ouro.
+* Seu corpo se torna divinamente equilibrado, sem chamar atenção demais e nem de menos, ideal!
 )

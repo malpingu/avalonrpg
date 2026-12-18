@@ -1275,3 +1275,41 @@ html[data-ui=glass] .toc.tabs a{border-radius:999px}
  html[data-ui=retro] .toolbar .tbhome img{border-radius:0;border:4px solid #081216;box-shadow:0 0 0 3px #9fe0ea}
  html[data-ui=glass] .toolbar .tbhome img{border-radius:16px}
 }
+.vpane .item img{display:block;max-width:100%;max-height:300px;width:auto;height:auto;object-fit:contain;margin:4px 0 10px}
+
+::view-transition-old(root),::view-transition-new(root){animation:none;mix-blend-mode:normal}
+::view-transition-old(root){z-index:1}::view-transition-new(root){z-index:2}
+::view-transition-new(root){-webkit-mask-image:var(--ink);mask-image:var(--ink);-webkit-mask-size:100% 100%;mask-size:100% 100%;-webkit-mask-repeat:no-repeat;mask-repeat:no-repeat}
+
+/* ===== contraste no modo claro (revisão) ===== */
+html[data-theme=light][data-ui=retro] .toc:not(.tabs) a{color:#fff}
+html[data-theme=light][data-ui=grimorio] .toc:not(.tabs) a{color:#f3e2b0}
+html[data-theme=light][data-ui=platinum] .toc:not(.tabs) a{color:#d4f5fa}
+html[data-theme=light][data-ui=astro] .toc:not(.tabs) a{color:#f3dd95}
+html[data-theme=light][data-ui=glass] .toc:not(.tabs) a{color:#fff}
+html[data-theme=light][data-ui=draw] .toc:not(.tabs) a{color:#fff}
+html[data-theme=light][data-ui=leaf] .toc:not(.tabs) a{color:#f3f0d6}
+html[data-theme=light][data-ui=retro] .gcat span,html[data-theme=light][data-ui=glass] .gcat span,html[data-theme=light][data-ui=draw] .gcat span{color:#fff}
+html[data-theme=light][data-ui=grimorio] .gcat span{color:#f3e2b0}
+html[data-theme=light][data-ui=platinum] .gcat span{color:#d4f5fa}
+html[data-theme=light][data-ui=astro] .gcat span{color:#f3dd95}
+html[data-theme=light][data-ui=leaf] .gcat span{color:#f3f0d6}
+html[data-theme=light][data-ui=retro] :is(.lead,.lead p,p.lead2,p.vsite,p.st){color:#fff;text-shadow:0 1px 2px rgba(0,0,40,.9)}
+html[data-theme=light][data-ui=retro] :is(.lead2,.lead) a{color:#fff;text-decoration:underline}
+html[data-theme=light][data-ui=platinum] .crumbs{color:#1d343c}
+html[data-theme=light][data-ui=platinum] .crumbs a{color:#1d343c}
+html[data-theme=light][data-ui=platinum] .plate{color:#fff}
+html[data-theme=light][data-ui=platinum] p.lead2{color:#1d343c}
+html[data-theme=light][data-ui=grimorio] .crumbs{color:#4a2c1c;text-shadow:none}
+html[data-theme=light][data-ui=grimorio] .busca-btn kbd{opacity:1;color:#fff4d0}
+html[data-theme=light] span.act{color:var(--gold2)}
+html[data-theme=light][data-ui=leaf] a.kw.gl{color:#2f3d17}
+html[data-theme=light][data-ui=glass] .banner{background:linear-gradient(135deg,rgba(30,90,200,.84),rgba(110,40,200,.82) 60%,rgba(190,30,120,.74))}
+html[data-theme=light][data-ui=retro] p.st{color:#1d343c;text-shadow:none}
+html[data-theme=light][data-ui=astro] .ht .chips .chip.n{color:#f3dd95}
+html[data-theme=light][data-ui=leaf] p.usos a{color:#4a6a1f}
+html[data-theme=light][data-ui=grimorio] .toolbar :is(.busca-btn,.theme) span{color:#fff4d0}
+html[data-theme=light][data-ui=platinum]{--navy2:#1f6575;--muted:#46636c}
+html[data-theme=light][data-ui=grimorio]{--muted:#5a402f}
+html[data-theme=light][data-ui=retro] :is(.catn>span,.catn,.gbusca label,.rn.trocar,.trocar){color:#fff;text-shadow:0 1px 2px rgba(0,0,40,.9)}
+html[data-theme=dark][data-ui=draw] :is(.toc:not(.tabs) a,.gcat span){color:#2d2929}

@@ -390,3 +390,127 @@ item (
 )
 
 /
+
+=
+
+head (
+## ARMAS TECNOLÓGICAS ((+Armas Tecnológicas))
+-
+"Armas de alta tecnologia desenvolvidas no Chapéu. Embora possam ter sido exportadas eventualmente, suas raízes prevalecem capitalistas!"
+
+*"Uma arma tecnológica é um investimento para toda vida. Após completar seu cursinho de capacitação, você também precisa comprar a sua!"*
+)
+
+INFO (
+# Regras Gerais
+* Toda arma Tecnológica possui o traço **[TECNOLÓGICA]**.
+* Um personagem que inicia com uma arma tecnológica já começa com uma **dívida de no mínimo 100 créditos**, usados para adquirir a arma. Cada arma adicional aumenta a dívida na mesma proporção.
+* Armas Tecnológicas **não possuem efeitos passivos**. No lugar, possuem **ações ativas** que interagem diretamente com outras ações.
+)
+
+item (
+# Saw-Blade
+## ARMA TECNOLÓGICA
+-
+;TECNOLÓGICA
+-
+![Saw-Blade](https://i.pinimg.com/1200x/10/68/00/106800eea440ec9b7d8c9aafcf472770.jpg)
+Uma haste ou cabo de espada que possui uma lâmina rotatória com dentes de motosserra. Mesmo os menores modelos exigem duas mãos para serem manejados com precisão, e a ergonomia é terrível.
+
+**Escala** 3 em For
+
+**Dano** Físico
+
+**Mãos** 2
+
+**Girar a Corda** Ao usar uma **AÇÃO** antes de rolar seu ataque, você pode girar os mecanismos da Saw-Blade para adicionar um bônus de **1,5×** ao dano final daquele ataque.
+-
+)
+
+|
+
+item (
+# Sintetizador
+## ARMA TECNOLÓGICA
+-
+;TECNOLÓGICA
+-
+![Sintetizador](https://i.pinimg.com/1200x/33/a6/ff/33a6ffa1dc4ed60c2099b527107f76da.jpg)
+Um instrumento elétrico que atua como um catalisador mágico. Pode ter a aparência de qualquer instrumento musical, desde que use as duas mãos.
+
+**Escala** 2 no atributo de conjuração
+
+**Dano** Elétrico/Mágico (híbrido 50/50)
+
+**Mãos** 2
+
+**Performar** Ao usar uma **AÇÃO** antes de conjurar uma habilidade mágica, você pode tocar seu instrumento para adicionar o traço **[Auditivo]** à magia e aumentar o alcance dela em **1,5×**. Não funciona em magias de alcance pessoal.
+-
+)
+
+/
+
+item (
+# Escudo Energético
+## ARMA TECNOLÓGICA
+-
+;TECNOLÓGICA
+-
+![Escudo Energético](https://i.pinimg.com/1200x/e1/27/98/e1279834554fdb95d61ba3296e7ba702.jpg)
+Um escudo de plasma projetado através de um bracelete, discreto e eficiente.
+
+**Escala** 3 em For
+
+**Dano** Elétrico/Mágico (híbrido 50/50)
+
+**Mãos** 1
+
+**De Volta a Você!** Ao usar uma **AÇÃO** antes da sua ação de **DEFENDER**, você prepara o escudo para o golpe. Se o inimigo for incapaz de ultrapassar a sua **[CA]** no primeiro ataque após a ação de defender, o escudo devolve o dano ao inimigo com **0,75×** do dano total.
+-
+)
+
+|
+
+item (
+# Orbitorreta
+## ARMA TECNOLÓGICA
+-
+;TECNOLÓGICA
+-
+![Orbitorreta](https://i.pinimg.com/736x/7a/6a/d4/7a6ad4dbedf55137deb821fae279f53a.jpg)
+Uma esfera orbital equipada com um canhão de plasma, controlada remotamente por uma luva que acompanha seus gestos.
+
+**Escala** 3 em Mag ou Des
+
+**Alcance** Metade da [DISTÂNCIA PADRÃO]
+
+**Dano** Elétrico/Mágico (híbrido 50/50)
+
+**Mãos** 1
+
+**Vigilância!** Ao usar uma **AÇÃO**, você libera a Orbitorreta. Ela fica no local onde foi liberada e dispara **um ataque por turno** em um alvo previamente indicado ou, se não houver alvo indicado, em qualquer criatura exceto o dono dela. Esse ataque usa o seu bônus de ataque com armas tecnológicas. Você pode fazer a Orbitorreta retornar com uma ação. A mão usada para controlá-la fica livre ao liberar e só volta a ser ocupada quando você recuperar o controle.
+-
+)
+
+/
+
+item (
+# C-Buster
+## ARMA TECNOLÓGICA
+-
+;TECNOLÓGICA
+-
+![C-Buster](https://i.pinimg.com/1200x/e8/ec/c5/e8ecc501e1a172b4044220f4edbfb19d.jpg)
+A arma assinatura dos Cogs. O C-Buster é um canhão de conversão elemental altamente customizável, que aceita diversos chips de modificação.
+
+**Escala** 2,5 no maior atributo do usuário
+
+**Dano** Elétrico base. Um usuário com Magia Elemental treinada consegue imbuir nele um elemento de suas habilidades. Cogs fazem isso sem depender da perícia, aplicando o elemento de seus núcleos.
+
+**Alcance** Metade da [DISTÂNCIA PADRÃO]
+
+**Mãos** 1
+
+**Carregando...** Você pode usar um número indefinido de ações para carregar o tiro do seu buster. Cada ação utilizada adiciona **+1 de bônus de rolagem** ao golpe e uma amplificação de **10% de dano**. Sua carga pode ser levada entre turnos.
+-
+)

@@ -34,12 +34,12 @@ Você estrala os dedos e altera os últimos 6 segundos (1 turno), as ações de 
 
 info (
 ### Características de Personalidade do Eco:
-1 - Eu não vou te dar o prazer de imitar minha personalidade, no lugar disso sua mente estará constantemente atormentada por música de elevador ruim. Sim, isso é canon.
+* Eu não vou te dar o prazer de imitar minha personalidade, no lugar disso sua mente estará constantemente atormentada por música de elevador ruim. Sim, isso é canon.
 )
 
 |
 
 info (
 ### Características Físicas do Eco:
-1 - Você pisca em um monte de estática constantemente.
+* Você pisca em um monte de estática constantemente.
 )

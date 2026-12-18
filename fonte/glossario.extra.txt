@@ -45,3 +45,7 @@
 [PROFANOS] — Plural de [Profano], elemento de dano.
 [DIVINA] — Feminino de [Divino], elemento de dano.
 [DIVINOS] — Plural de [Divino], elemento de dano.
+
+## Termos de jogo
+[TECNOLÓGICA] — Traço das armas tecnológicas, desenvolvidas no Chapéu. Não têm efeitos passivos: possuem ações ativas que interagem com outras ações. Quem inicia com uma começa com dívida de no mínimo 100 créditos.
+[AUDITIVO] — Traço de efeitos que dependem de ser ouvidos para funcionar. Só afetam quem consegue ouvi-los: criaturas que não os escutam, seja por distância, surdez ou outro motivo, não sofrem o efeito.
