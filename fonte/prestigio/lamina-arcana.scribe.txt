@@ -21,8 +21,8 @@ Mesmo sem um instrutor, é natural que algumas coisas venham naturalmente, você
 * Etc.
 )
 
-info (
-## Requisitos
+rules (
+# Requisitos
 * 20 em Magia e Destreza
 * Perícia com armas convencionais
 * Propriedade de uma arma branca com lâmina

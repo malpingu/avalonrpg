@@ -11,7 +11,7 @@ head (
 )
 INFO (
 #Positivos
-* Os anões foram obrigados a se adaptarem e inventarem soluções para tudo. Um Anão possui um **bonus de rolagem de +1 em todas as perícias**, podendo executar ações treinadas de perícia mesmo sem tê-la treinado antes.
+* Os anões foram obrigados a se adaptar e a inventar soluções para tudo. Um Anão possui um **bônus de rolagem de +1 em todas as perícias**, podendo executar ações treinadas de perícia mesmo sem tê-la treinado antes.
 * Viver no subterrâneo permitiu aos anões **IMUNIDADE ao calor e pressão extrema**. (Isso inclui pressão causada por apertos e similares.)
 * Um anão possui músculos estupidamente desenvolvidos, obtendo a seguinte habilidade:
 )

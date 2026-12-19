@@ -58,7 +58,7 @@ Angra forneceu a esta terra sua graça divina, o reconhecimento de suas raízes.
 A vida no Caule é BRUTAL, apenas muito resíduo tóxico e magia duvidosa criariam seres tão resilientes quanto seus habitantes. Habitantes do Caule podem segurar a respiração por até **1 hora** e recebem **+50%** ao receberem materiais de monstros ou feras.
 
 **Chapéu — Condição Financeira Estável** *(Passiva)*
-A Lux. S.A de algum modo firmou um acordo com todos os seres existentes para garantir que até o mais DEPLORÁVEL dos habitantes do Chapéu tenha condições de se manter na cidade. Você inicia com **um item a mais** e recebe **+10%** toda vez que receber dinheiro (As pessoas são obrigadas a pagar).
+A Lux. S.A de algum modo firmou um acordo com todos os seres existentes para garantir que até o mais DEPLORÁVEL dos habitantes do Chapéu tenha condições de se manter na cidade. Um cidadão do Chapéu inicia com **um item a mais** (que pode ser uma **arma de fogo ou tecnológica grátis**) e recebe **+10%** toda vez que receber dinheiro (As pessoas são obrigadas a pagar). Além disso, ele possui moradia fixa no Chapéu, mesmo que seja em um apartamento minúsculo.
 )
 
 /

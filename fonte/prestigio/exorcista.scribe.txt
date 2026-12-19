@@ -1,15 +1,19 @@
 title (
-    CLASSE DE PRESTIGIO
+    CLASSE DE PRESTÍGIO
 )
 
 head (
 
 ![Exorcista](https://i.imgur.com/Vo8fHlf.jpeg)
 
-# CLASSE DE PRESTIGIO: Exorcista
+# CLASSE DE PRESTÍGIO: Exorcista
 
 "Não podemos confiar que os deuses vão cuidar de tudo; se você quer um trabalho bem feito, faça você mesmo!"
-**LVL INICIAL MÍNIMO 5**
+)
+
+rules (
+# Requisitos
+* LVL inicial mínimo: 5
 )
 
 note (

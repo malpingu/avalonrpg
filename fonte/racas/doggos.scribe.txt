@@ -17,7 +17,7 @@ INFO (
 #Positivos
 * Doggos são uma raça social e emanam isso, de maneira literal na verdade. Se um Doggo está no seu grupo de missão e está sendo **VISTO** por seus aliados, eles recebem **+1 passivamente em todas as suas rolagens**;
 * Sendo uma raça que evoluiu a partir dos cães domésticos, Doggos absorveram o conceito por trás disso, sendo capazes de usar ações de **COMANDAR/INVOCAR** com uma ação livre[f] (sem consumir suas ações padrões);
-* Um doggo não é só o lider de sua matilha, ele também socorre seu bando:
+* Um doggo não é só o líder de sua matilha, ele também socorre seu bando:
 )
 item (
 # AO RESGATE!

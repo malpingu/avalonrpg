@@ -1,15 +1,15 @@
 title (
-    RAÇAS DE PRESTIGIO
+    RAÇAS DE PRESTÍGIO
 )
 
 head (
 
 ![Chimera](https://media1.tenor.com/m/a2akevQW2_AAAAAd/ragna-crimson-ragna-crimson-opening.gif)
 
-# RAÇA DE PRESTÍGIO: Chimera - Hp Base variável
+# RAÇA DE PRESTÍGIO: Chimera - HP Base variável
 ###+10% em MAG e CON
 
-"Batizei de Chimera os Homúnculos que fabriquei a minha imagem e semelhança, fragmentos de minha mente coletiva para rápida expansão pelo Nexus, se você comprou isso na loja do evento, eu pelo menos vou te dar a colher de chá de manter sua individualidade."
+"Batizei de Chimera os Homúnculos que fabriquei à minha imagem e semelhança, fragmentos de minha mente coletiva para rápida expansão pelo Nexus, se você comprou isso na loja do evento, eu pelo menos vou te dar a colher de chá de manter sua individualidade."
 *— Drawkill*
 )
 INFO (
@@ -17,7 +17,7 @@ INFO (
 * A parte mais legal de ser uma Chimera? Você pode alterar livremente sua aparência! (Desde que se mantenha no tamanho limite de sua raça)
 * Tantos genomas combinados te tornam **IMUNE** a doenças e te fornecem **ESCALA 3 em DEFESA CONTRA DANO [BIOLÓGICO]**, se utilizando da sua **MAGIA ou CONSTITUIÇÃO**, o que for maior;
 * Chimeras são um pouco de todas as raças, para efeitos de aprendizado, utilização de itens e habilidades (mas não ser afetado por elas), **ignore qualquer requisito racial (mas não de raças de prestigio)**;
-* Como Chimera sua estrutura fisica tem o potencial de se alterar enquanto preserva a capacidade de retornar a sua forma original, sendo assim você tem acesso a técnica do **CHIMERISMO**:
+* Como Chimera sua estrutura física tem o potencial de se alterar enquanto preserva a capacidade de retornar a sua forma original, sendo assim você tem acesso a técnica do **CHIMERISMO**:
 
 )
 

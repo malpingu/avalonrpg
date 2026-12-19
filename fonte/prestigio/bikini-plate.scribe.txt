@@ -12,14 +12,13 @@ Você modificou sua armadura para máxima proteção e o mínimo de área (o nec
 A princípio sua Armadura conta como um conjunto (COMUM), podendo avançar de categoria através da sua perícia em Mecânica ou consultando um Artífice.
 )
 
-info (
-## Requisitos
+rules (
+# Requisitos
 * Origem: [Tecnologia › Armadura](../origens/armadura.html)
 * +20 Ego
 * LVL 5
 )
 
-|
 
 info (
 ## Eletro-Magnetita (Único) - Variável

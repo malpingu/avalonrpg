@@ -14,7 +14,7 @@ head (
 )
 INFO (
 #Positivos
-* Talvez não sejam a mesma coisa, mas você se sente confortável entre os minimamente similares. Quando está a pelo menos 15m de um Demi-Humano ou Lobisomem, todas as suas rolagens possuírão **VANTAGEM**, isso também se aplica se você está atacando um vampiro.
+* Talvez não sejam a mesma coisa, mas você se sente confortável entre os minimamente similares. Quando está a pelo menos 15m de um Demi-Humano ou Lobisomem, todas as suas rolagens possuirão **VANTAGEM**, isso também se aplica se você está atacando um vampiro.
 * Você aprendeu a controlar uma parte da fera:
 
 )

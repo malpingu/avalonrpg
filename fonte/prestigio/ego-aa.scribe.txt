@@ -9,8 +9,8 @@ head (
 Seu `EGO!` se conectou ao lado da sua mente que te mantém "humano", não humano como a raça humano, humano no sentido de um ser mortal dotado de consciência, corpo e livre arbítrio. Ele se torna tão consciente quanto você, adquirindo uma progressão própria e as seguintes características:
 )
 
-info (
-## Requisitos
+rules (
+# Requisitos
 * Origem: [Sobrenatural › EGO!](../origens/sobrenatural.html)
 * LVL 5
 )

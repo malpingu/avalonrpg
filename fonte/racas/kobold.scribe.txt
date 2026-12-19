@@ -6,7 +6,7 @@ head (
 ###+15% Des e Sor
 #-15% For e Ego
 
-"Seres de no máximo 1.5m que se assemelham a salamandras ou lagartos, Kobolds no Nexus são uma raça introduzida pelo Deus Viajante Grigori, atuando como seus mensageiros e da raça draconica. Kobolds são os mais fiéis servos de um dragão."
+"Seres de no máximo 1.5m que se assemelham a salamandras ou lagartos, Kobolds no Nexus são uma raça introduzida pelo Deus Viajante Grigori, atuando como seus mensageiros e da raça dracônica. Kobolds são os mais fiéis servos de um dragão."
 
 |
 ![Noble](https://i.pinimg.com/736x/27/79/00/27790023fb5156c3aa832d94b0da8cd3.jpg)

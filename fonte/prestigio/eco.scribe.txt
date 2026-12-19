@@ -1,5 +1,5 @@
 title ( 
-    CLASSE DE PRESTIGIO
+    CLASSE DE PRESTÍGIO
 )
 
 head (
@@ -8,12 +8,16 @@ head (
 
 ![Pistola de Eco](https://i.pinimg.com/736x/d7/23/71/d723718b32fde06df24732ed2fbcc099.jpg "Pistola de Aplicação Uni-ecoante")
 
-# CLASSE DE PRESTIGIO: Usuário de Eco
+# CLASSE DE PRESTÍGIO: Usuário de Eco
 
 "Ecos são pequenos cristais formados das memórias de seres com **RELEVÂNCIA HISTÓRICA** e que são interessantes o suficiente para terem seus poderes e personalidade manifestados em outro ser."
 _Drawkill
-**LVL INICIAL MÍNIMO 5**
 )
+rules (
+# Requisitos
+* LVL inicial mínimo: 5
+)
+
 note (
 ##SOBRE O USUÁRIO DE ECO
 )
