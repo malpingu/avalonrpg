@@ -42,11 +42,11 @@ note (
 * Bruxa da Congregação do Dragão
 )
 
-## LINHAGEM DE BRUXA DO INFERNO
+info (
+# LINHAGEM DE BRUXA DO INFERNO
 
 *Uma bruxa envolvida diretamente em pactos com demônios, um deles inclusive pode ser seu pai.*
 
-info (
 **Traços Corporais:** Chifres Retorcidos, Pele Vermelha, Dentes pontudos, unhas escurecidas, olhos vermelhos e cauda.
 
 **Perícia Materna:** Legislação (Mag ou Ego)

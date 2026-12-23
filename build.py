@@ -254,7 +254,7 @@ def render_head(lines, first, idx):
     T=(lambda s:s) if tipo in ('eco','comum') else titulo
     portrait=''
     if imgs:
-        portrait=f'<div class="portrait"><img referrerpolicy="no-referrer" alt="Arte: {esc(T(nm))}" src="{esc(imgs[0])}"{(' style="object-position:'+foco+'"') if foco else ''} onerror="this.style.display=\'none\'"><span class="plate">{esc(T(nm).split(":")[0])}</span></div>'
+        portrait=f'<div class="portrait"><img referrerpolicy="no-referrer" alt="Arte: {esc(T(nm))}" src="{esc(imgs[0])}"{(' style="object-position:'+foco+'"') if foco else ''} onerror="this.style.display=\'none\'"></div>'
     extra=''
     if len(imgs)>1: extra='<div class="gallery">'+''.join((f'<figure class="gfig"><img referrerpolicy="no-referrer" loading="lazy" alt="{esc(legs[u])}" src="{esc(u)}" onerror="this.style.display=\'none\'"><figcaption>{esc(legs[u])}</figcaption></figure>' if u in legs else f'<img referrerpolicy="no-referrer" loading="lazy" alt="" src="{esc(u)}" onerror="this.style.display=\'none\'">') for u in imgs[1:])+'</div>'
     T=(lambda s:s) if tipo in ('eco','comum') else titulo
@@ -1017,11 +1017,10 @@ def main():
                     '<p>Toda classe ou raça de prestígio tem um <b>nível inicial mínimo</b>, que é a dificuldade da missão para obtê-la e o nível com que o personagem precisa começar para usá-la. Ela fica atrelada ao <b>player</b>, não ao personagem. '
                     'Os bônus de uma raça de prestígio <b>se acumulam</b> com os da raça original, e você tem <b>um slot de raça de prestígio a cada 10 níveis</b>.</p>'
                     '<p><a class="btn" href="../sistemas/multis.html">Ler as regras completas em Multis</a></p></div></div></div>')
-            vazio='<div class="cols c1"><div class="panel col x"><div class="md"><p>Nenhuma raça de prestígio publicada ainda.</p></div></div></div>'
             corpo=(f'<div class="ribbon first">{esc(nome)}</div>'+regras+
                    f'<div class="ribbon">Classes ({len(cc)})</div><div class="cards wide">'+''.join(unit(m,'../') for m in cc)+'</div>'
                    f'<div class="ribbon">Classes de prestígio ({len(cl)})</div><div class="cards wide">'+''.join(unit(m,'../') for m in cl)+'</div>'
-                   f'<div class="ribbon">Raças de prestígio ({len(rc)})</div>'+(('<div class="cards wide">'+''.join(unit(m,'../') for m in rc)+'</div>') if rc else vazio))
+                   f'<div class="ribbon">Raças de prestígio ({len(rc)})</div>'+(('<div class="cards wide">'+''.join(unit(m,'../') for m in rc)+'</div>') if rc else ''))
             open(os.path.join(ROOT,pasta,'index.html'),'w',encoding='utf-8').write(page('../',f'{nome} · Avalon',corpo,nome,desc,bg=cena(pasta)))
             continue
         corpo=f'<div class="ribbon first">{esc(nome)}</div><div class="cards wide">'+''.join(unit(m,'../') for m in ms)+'</div>'
@@ -1239,8 +1238,7 @@ def gerar_calculadora(page):
     atr=lambda *a: ''.join(f'<option value="{k}">{n}</option>' for k,n in a)
     racas=''.join(f'<option value="{k}">{esc(d["n"])} ({d["hp"]} HP)</option>' for k,d in enumerate(dados))
     corpo=('<div class="ribbon first">Calculadora de CA e HP</div>'
-      '<p class="lead2">Preencha os números da sua ficha e veja a conta passo a passo. As fórmulas vêm das páginas '
-      '<a href="sistemas/combate.html">Combate</a> e <a href="sistemas/atributos.html">Atributos</a>.</p>'
+      '<p class="lead2">Fórmulas em <a href="sistemas/combate.html">Combate</a> e <a href="sistemas/atributos.html">Atributos</a>.</p>'
       '<div class="calc"><div class="filtro" id="cin">'
       f'<label><span>Raça</span><select id="c-raca"><option value="">Outra / digitar à mão</option>{racas}</select></label>'
       +num('c-nivel','Nível',1,1,100)

@@ -1315,3 +1315,5 @@ a.chip.gl{text-decoration:none;cursor:help}
 html[data-theme=light] #tip{color:var(--ink)}
 html[data-theme=light] #tip b{color:var(--crimson)}
 html[data-theme=light] #tip a{color:var(--crimson);border-bottom-color:var(--crimson)}
+
+@media(min-width:901px){.banner>div:first-child{max-width:calc(100% - 340px)}}
