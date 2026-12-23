@@ -26,7 +26,7 @@ SECOES=[ # chave, pasta, nome, ícone, descrição, páginas (slug, nome, id do 
  ('sistemas','sistemas','Sistemas','swords','O básico, XP, atributos, combate, dano e elementos, armas, forja, loot, modificadores, condições, missões, invocações, pets, necromancia, multis, Guilda, sistema de fé, afinidade e party.',
   [('basico','O básico do básico','novo-basico'),('xp','XP e níveis','novo-xp'),('atributos','Atributos','novo-atributos'),('combate','Combate básico','7MBsYzq2'),('dano','Dano e elementos','novo-dano'),('armas','Armas','Fl10zm03'),('forja','Forja, materiais e sinergia','novo-forja'),('loot','Loot','novo-loot'),('modificadores','Modificadores','V8YCm5WJ'),('condicoes','Condições','LRxMvPTq'),('missoes','Missões, narrações e confusões','V3w5BbVO'),('invocacoes','Invocações, capturas e parafernalhas','novo-invocacoes'),('pets','Pets','novo-pets'),('necromancia','Necromancia','novo-necromancia'),('multis','Multis, raças e classes de prestígio','novo-multis'),('guilda','Guilda, Qphone e Loja','novo-guilda'),('preces','Sistema de Fé','novo-preces'),('afinidade','Afinidade e interações sociais','BBMXwSD1'),('party','Party','Q4Lwlv97')]),
  ('prestigio','prestigio','Prestígio','crown','Classes, classes de prestígio e raças de prestígio, com requisitos de nível, origem e atributos.',
-  [('bikini-plate','Bikini Plate','novo-bikini-plate'),('lamina-arcana','Lâmina Arcana','novo-lamina-arcana'),('chimera','Chimera','novo-chimera'),('ego-aa','EGO! — AA (Aspecto Antro)','novo-ego-aa'),('eco','Usuário de Eco','novo-eco'),('exorcista','Exorcista','novo-exorcista'),('eco-take-izuki','Take Izuki','novo-eco-take-izuki'),('eco-queens','Queens, A Chefe','novo-eco-queens')]),
+  [('bikini-plate','Bikini Plate','novo-bikini-plate'),('lamina-arcana','Lâmina Arcana','novo-lamina-arcana'),('chimera','Chimera','novo-chimera'),('ego-aa','EGO! — AA (Aspecto Antro)','novo-ego-aa'),('eco','Usuário de Eco','novo-eco'),('exorcista','Exorcista','novo-exorcista'),('crianca-maldita','Criança Maldita','novo-crianca-maldita'),('eco-take-izuki','Take Izuki','novo-eco-take-izuki'),('eco-queens','Queens, A Chefe','novo-eco-queens')]),
  ('mundo','mundo','O mundo','map-2','As regiões do Nexus, uma página para cada região.',
   [('avalon','Avalon','regiao-avalon'),('antory','Antory','regiao-antory'),('the-great-divide','The Great Divide','regiao-tgd'),('terrarium','Terrarium','regiao-terrarium')]),
 ]
@@ -330,7 +330,7 @@ def render_item(lines):
 
 def _portadores(ec):
     lin=''.join(f'<tr><td><a href="{esc(e["slug"])}.html">{esc(e["nome"])}</a></td><td>{esc(e["portador"]) if e.get("portador") else "<i>Sem portador</i>"}</td></tr>' for e in ec)
-    return ('<div class="ribbon" id="portadores">Portadores</div><p class="lead2">Quem está com cada Eco atualmente.</p>'
+    return ('<div class="ribbon" id="portadores">Portadores</div>'
             '<div class="panel col x"><table class="ptab"><thead><tr><th>Eco</th><th>Portador atual</th></tr></thead><tbody>'+lin+'</tbody></table></div>')
 
 def _tam(h): return len(re.sub(r'<[^>]+>','',h))
@@ -847,33 +847,33 @@ setInterval(checar,20*60*1000);
 
 NOVIDADES=[
  ('18/12/2026','Armas Tecnológicas',[
-  'Nova aba Armas Tecnológicas na página de Armas, com Saw-Blade, Sintetizador, Escudo Energético, Orbitorreta e C-Buster, a regra de dívida do Chapéu e o termo [Tecnológica] no glossário.']),
+  'Nova aba Armas Tecnológicas, com cinco armas, a regra de dívida do Chapéu e o termo [Tecnológica] no glossário.']),
  ('16/12/2026','Calculadora de CA e HP',[
-  'Nova página Calculadora, no menu logo abaixo de Criar ficha: calcula CA, HP máximo, Stamina e resistência física com o passo a passo da conta.',
-  'Escolhendo a raça, a vida base, a escala de HP e os ajustes de Força, Constituição e Destreza são preenchidos sozinhos; todos os campos podem ser editados.',
+  'Nova página Calculadora: CA, HP máximo, Stamina e resistência física, com a conta passo a passo.',
+  'Ao escolher a raça, vida base, escala de HP e ajustes de Força, Constituição e Destreza já vêm preenchidos.',
   'A CA mostra também o valor ao Defender, somando a perícia de Escudo ou Esquiva.']),
  ('16/12/2026','Aba Prestígio, abas em Armas e raças, ícones de habilidade',[
-  'Nova aba Prestígio, com regras gerais, classes, classes de prestígio, raças de prestígio e a lista de Ecos do Usuário de Eco, com o portador atual de cada um.',
-  'A página de Armas e as raças com variações (Humano, Demônios, Fada, Morto-Vivo e Construtos) agora têm abas, mostrando uma seção por vez. A impressão continua trazendo tudo.',
-  'Cada habilidade tem um ícone próprio, escolhido pelo nome e pelos traços, no lugar do arco que se repetia.',
+  'Nova aba Prestígio: regras gerais, classes, classes de prestígio, raças de prestígio e a lista de Ecos com o portador atual.',
+  'Armas e raças com variações (Humano, Demônios, Fada, Morto-Vivo e Construtos) agora têm abas. A impressão continua trazendo tudo.',
+  'Cada habilidade tem um ícone próprio.',
   'O estilo Retro é o padrão ao abrir o site, o menu cabe em telas de celular pequenas e as imagens ganharam legendas opcionais.']),
  ('16/12/2026','Estilos Glass, Desenho e Folha',[
-  'Estilo Folha: molduras de madeira com contorno de tinta, folhas nos cantos, placas de título, lateral em casca de árvore e verdes de floresta, nos modos claro e escuro.',
-  'Estilo Desenho: traço à mão, com cantos irregulares, contorno de tinta, papel creme, sombra de caderno e títulos de marca-texto, nos modos claro e escuro.',
-  'Estilo Glass: vidro fosco com painéis translúcidos, bordas finas, botões em pílula e fundo em degradê aurora, nos modos claro e escuro.']),
+  'Novo estilo Folha, nos modos claro e escuro.',
+  'Novo estilo Desenho, nos modos claro e escuro.',
+  'Novo estilo Glass, nos modos claro e escuro.']),
  ('15/12/2026','App, busca com filtros e impressão',[
-  'O site pode ser instalado como app, no celular e no computador, e abre mesmo sem internet depois da primeira visita.',
+  'O site pode ser instalado como app e abre sem internet depois da primeira visita.',
   'Quando uma versão nova do site é publicada, aparece um aviso para atualizar.',
-  'A busca (Ctrl K) tem filtros por área (Raças, Origens, Sistemas, O mundo e Glossário) e a opção "Só páginas". Escolhendo um filtro sem digitar nada, dá para navegar pela lista inteira da área.',
+  'A busca (Ctrl K) ganhou filtros por área e a opção "Só páginas".',
   'Botão Imprimir, com layout próprio para papel e PDF: fundo branco e sem menus.',
   'Esta página de Novidades.']),
  ('15/12/2026','Estilos Platinum e Astro',[
   'O botão Estilo agora alterna entre Retro, Grimório, Platinum e Astro, cada um nos modos claro, escuro e automático.',
-  'Lobisomem com o HP base embaixo do título, e os títulos de HP padronizados em Anões, Demônios, Doggos, Fadas, Gigantes e Metamorfo.']),
+  'Lobisomem com o HP base embaixo do título; títulos de HP padronizados em outras raças.']),
  ('14/12/2026','Criar ficha e novas páginas de Sistemas',[
-  'Criar ficha: modelo para copiar, campos explicados, formulário opcional que monta a ficha e a Pocket Att, a ficha de atualização.',
+  'Criar ficha: modelo para copiar, formulário opcional e Pocket Att.',
   'Origens em catálogo, com uma página para cada origem.',
-  'Novas páginas em Sistemas: O básico do básico, XP e níveis, Atributos, Forja, Loot, Invocações, Pets, Necromancia, Multis, Guilda (Qphone e Loja) e Sistema de Fé.',
+  'Novas páginas em Sistemas: O básico do básico, XP, Atributos, Forja, Loot, Invocações, Pets, Necromancia, Multis, Guilda e Fé.',
   'O estilo e o tema escolhidos continuam valendo ao trocar de página, e o tema pode seguir o sistema do aparelho.',
   'Correções de legibilidade em tabelas, cartões e no caminho no topo das páginas.']),
  ('Versões anteriores','Base do site',[
@@ -887,7 +887,7 @@ def pagina_novidades():
           '<li><b>iPhone (Safari):</b> toque em Compartilhar e depois em <i>Adicionar à Tela de Início</i>.</li>'
           '<li><b>Computador (Chrome ou Edge):</b> clique no ícone de instalar na barra de endereço ou use o botão <b>Instalar app</b> do site.</li></ul>'
           '<p>O app confere sozinho se há versão nova: ao abrir, ao voltar para a aba e a cada 20 minutos. Havendo, aparece um aviso com o botão <b>Atualizar agora</b>.</p></section>')
-    return ('<div class="ribbon first">Novidades</div><p class="lead2">O que mudou no site, da versão mais recente para a mais antiga.</p>'
+    return ('<div class="ribbon first">Novidades</div>'
             +sec+'<div class="ribbon" id="instalar-app">Instalar o app</div>'+inst+f'<p class="vsite">Versão do site: {VERSAO}</p>')
 
 def pwa(arquivos):
@@ -943,8 +943,7 @@ def pagina_glossario(paginas):
     cats=collections.OrderedDict()
     for k,g in GLOSS.items(): cats.setdefault(g['cat'],[]).append((k,g))
     ordem=[c for c in ORDEM_CAT if c in cats]+sorted(c for c in cats if c not in ORDEM_CAT and c not in('Específicos de raça',))+[c for c in cats if c=='Específicos de raça']
-    corpo=(f'<div class="ribbon first">Glossário</div><p class="lead2">{len(GLOSS)} termos de jogo explicados. '
-           'Nas páginas, passe o mouse (ou toque) sobre um termo dourado sublinhado para ver a explicação.</p>'
+    corpo=(f'<div class="ribbon first">Glossário</div>'
            '<div class="gbusca"><label for="gbusca">Buscar</label><input id="gbusca" type="search" placeholder="Digite um termo ou parte da explicação" autocomplete="off"></div>'
            '<p class="gvazio" hidden>Nenhum termo encontrado.</p>')
     for c in ordem:
@@ -971,7 +970,7 @@ def main():
     rd={m['slug']:{'nome':m['exib'],'href':f'racas/{m["slug"]}.html','img':m['img'],'chips':[[c,tone(c)] for c in m['chips']],'habs':[[n,i,p] for n,i,p in m.get('habs',[])]} for m in metas}
     open(os.path.join(ROOT,'assets','racas-dados.js'),'w',encoding='utf-8').write('window.AV_RACAS='+json.dumps(rd,ensure_ascii=False)+';')
     def sel(i,pre): return f'<label><span>Raça {i+1}{" (opcional)" if i==2 else ""}</span><select>'+('<option value="">—</option>' if i==2 else '')+''.join(f'<option value="{m["slug"]}"{" selected" if k==pre else ""}>{esc(m["exib"])}</option>' for k,m in enumerate(metas))+'</select></label>'
-    comp=('<div class="ribbon first">Comparar raças</div><p class="lead2">Escolha duas ou três raças para ver vida, bônus, penalidades e habilidade lado a lado.</p>'
+    comp=('<div class="ribbon first">Comparar raças</div>'
           '<div class="filtro" id="cmp">'+sel(0,0)+sel(1,3)+sel(2,-1)+'</div><div id="cmpout" aria-live="polite"></div><script src="assets/racas-dados.js"></script>')
     open(os.path.join(ROOT,'comparar.html'),'w',encoding='utf-8').write(page('','Comparar raças · Avalon',comp,'Raças','Compare raças de Avalon lado a lado'))
     gerar_calculadora(page)
@@ -980,7 +979,7 @@ def main():
            '<div class="fbtn" id="fb"><span>Bônus em</span>'+''.join(f'<button type="button" data-b="{a}" aria-pressed="false">{n}</button>' for a,n in atribs)+
            '<span class="sep"></span><button type="button" data-p="0" aria-pressed="false">Sem penalidade</button><button type="button" id="fz" hidden>Limpar</button></div>'
            '<p class="fcount" id="fn" aria-live="polite"></p></div>')
-    lista=(f'<div class="ribbon first">Raças de Avalon</div><p class="lead2">{len(metas)} povos para escolher. Cada página traz os bônus, as penalidades e, quando existe, a habilidade racial.</p>'+'<p class="more" style="text-align:left;margin:0 0 14px"><a class="btn" href="comparar.html">Comparar raças</a></p>'+barra+
+    lista=(f'<div class="ribbon first">Raças de Avalon</div>'+'<p class="more" style="text-align:left;margin:0 0 14px"><a class="btn" href="comparar.html">Comparar raças</a></p>'+barra+
            '<div class="cards" id="rl">'+''.join(unit(m,'',True) for m in metas)+'</div><p class="fvazio" id="fv" hidden>Nenhuma raça combina com esse filtro.</p>')
     open(os.path.join(ROOT,'racas.html'),'w',encoding='utf-8').write(page('','Raças · Avalon',lista,'Raças','Todas as raças de Avalon'))
     totais={}
@@ -995,7 +994,7 @@ def main():
                 else: corpo=f'<div class="ribbon first">{esc(cn)}</div>'
                 corpo+=f'<div class="ribbon">{len(mm)} origens {esc(cn)}</div><div class="cards">'+''.join(unit(m,'../') for m in mm)+'</div>'
                 open(os.path.join(ROOT,'origens',cs+'.html'),'w',encoding='utf-8').write(page('../',f'{cn} · Avalon',f'<div class="crumbs"><a href="index.html">Origens</a> / {esc(cn)}</div>'+corpo,'Origens',f'Origens de poder: {cn}',bg=cena('origens',cs)))
-            corpo=f'<div class="ribbon first">{esc(nome)}</div><p class="lead2">{len(ms)} origens de poder em quatro grupos. Escolha uma para ver as habilidades e os requisitos.</p>'
+            corpo=f'<div class="ribbon first">{esc(nome)}</div>'
             for cs,cn,intro,mm in origens_res:
                 corpo+=f'<h2 class="catn"><a href="{cs}.html">{esc(cn)}</a> <small>{len(mm)} origens</small></h2><div class="cards">'+''.join(unit(m,'../') for m in mm)+'</div>'
             open(os.path.join(ROOT,pasta,'index.html'),'w',encoding='utf-8').write(page('../',f'{nome} · Avalon',corpo,nome,desc,bg=cena(pasta)))
@@ -1012,20 +1011,20 @@ def main():
                 if m.get('tipo')=='eco':
                     t=t.replace(f'<a href="../prestigio/index.html">Prestígio</a> / {esc(m["exib"])}',f'<a href="../prestigio/index.html">Prestígio</a> / <a href="eco.html">Usuário de Eco</a> / {esc(m["exib"])}',1)
                 if m['slug']=='eco' and ec:
-                    t=t.replace('</main>',f'<div class="ribbon" id="ecos">Ecos disponíveis ({len(ec)})</div><p class="lead2">Cada Eco tem uma página com personalidade, características físicas e as habilidades que ele concede.</p><div class="cards wide">'+''.join(unit(e,'../') for e in ec)+'</div>'+_portadores(ec)+'</main>',1)
+                    t=t.replace('</main>',f'<div class="ribbon" id="ecos">Ecos disponíveis ({len(ec)})</div><div class="cards wide">'+''.join(unit(e,'../') for e in ec)+'</div>'+_portadores(ec)+'</main>',1)
                 open(fp,'w',encoding='utf-8').write(t)
             regras=('<div class="cols c1"><div class="panel col x"><h2>'+svg('book')+'Regras gerais</h2><div class="md">'
                     '<p>Toda classe ou raça de prestígio tem um <b>nível inicial mínimo</b>, que é a dificuldade da missão para obtê-la e o nível com que o personagem precisa começar para usá-la. Ela fica atrelada ao <b>player</b>, não ao personagem. '
                     'Os bônus de uma raça de prestígio <b>se acumulam</b> com os da raça original, e você tem <b>um slot de raça de prestígio a cada 10 níveis</b>.</p>'
                     '<p><a class="btn" href="../sistemas/multis.html">Ler as regras completas em Multis</a></p></div></div></div>')
             vazio='<div class="cols c1"><div class="panel col x"><div class="md"><p>Nenhuma raça de prestígio publicada ainda.</p></div></div></div>'
-            corpo=(f'<div class="ribbon first">{esc(nome)}</div><p class="lead2">{esc(desc)}</p>'+regras+
+            corpo=(f'<div class="ribbon first">{esc(nome)}</div>'+regras+
                    f'<div class="ribbon">Classes ({len(cc)})</div><div class="cards wide">'+''.join(unit(m,'../') for m in cc)+'</div>'
                    f'<div class="ribbon">Classes de prestígio ({len(cl)})</div><div class="cards wide">'+''.join(unit(m,'../') for m in cl)+'</div>'
                    f'<div class="ribbon">Raças de prestígio ({len(rc)})</div>'+(('<div class="cards wide">'+''.join(unit(m,'../') for m in rc)+'</div>') if rc else vazio))
             open(os.path.join(ROOT,pasta,'index.html'),'w',encoding='utf-8').write(page('../',f'{nome} · Avalon',corpo,nome,desc,bg=cena(pasta)))
             continue
-        corpo=f'<div class="ribbon first">{esc(nome)}</div><p class="lead2">{esc(desc)}</p><div class="cards wide">'+''.join(unit(m,'../') for m in ms)+'</div>'
+        corpo=f'<div class="ribbon first">{esc(nome)}</div><div class="cards wide">'+''.join(unit(m,'../') for m in ms)+'</div>'
         open(os.path.join(ROOT,pasta,'index.html'),'w',encoding='utf-8').write(page('../',f'{nome} · Avalon',corpo,nome,desc,bg=cena(pasta)))
     os.makedirs(os.path.join(ROOT,'ficha'),exist_ok=True)
     open(os.path.join(ROOT,'ficha','index.html'),'w',encoding='utf-8').write(page('../','Criar ficha · Avalon',pagina_ficha(),'Criar ficha','Modelo da ficha de personagem de Avalon, com campos explicados e formulário opcional.',bg=cena('ficha')))
@@ -1318,16 +1317,16 @@ def pagina_ficha():
         dicas+=f'<div class="fxd"><dt>{esc(t)}</dt><dd>{esc(d)}{link}</dd></div>'
     cats=''.join(f'<div class="fxo"><h3><a href="{u}">{esc(c)}</a></h3><ul>'+''.join(f'<li><a href="{h}">{esc(n)}</a></li>' for n,h in it)+'</ul></div>' for c,u,it in orig)
     return (f'<div class="ribbon first">Criar ficha</div>'
-      f'<p class="lead2">Copie o modelo e preencha no WhatsApp, ou preencha aqui e copie a ficha pronta. Os campos abaixo explicam o que cada parte pede.</p>'
+      ''
       '<div class="fx"><section class="panel fxm" aria-labelledby="fx-h"><h2 id="fx-h">Modelo da ficha</h2>'
       '<div class="bar"><button class="btn" type="button" id="fx-copiar">Copiar ficha</button><button class="btn sec" type="button" id="fx-limpar">Limpar</button><span class="st" id="fx-st" role="status" aria-live="polite"></span></div>'
       '<pre id="fx-texto" tabindex="0" aria-label="Texto da ficha"></pre></section>'
       '<section class="panel fxf" aria-labelledby="fx-h2"><h2 id="fx-h2">Preencher aqui</h2><p class="st">Opcional. O modelo ao lado acompanha o que você digita.</p>'
       '<details id="fx-form"><summary>Abrir formulário</summary><div id="fx-campos"></div></details></section></div>'
-      '<div class="ribbon">Ficha de atualização (Pocket Att)</div><p class="lead2">Modelo curto para manter o controle do personagem: créditos, XP, atributos, equipamento e habilidades. Copie e preencha no WhatsApp.</p>'
+      '<div class="ribbon">Ficha de atualização (Pocket Att)</div>'
       '<section class="panel fxm2" aria-labelledby="pa-h"><h2 id="pa-h">Pocket Att</h2><div class="bar"><button class="btn" type="button" id="pa-copiar">Copiar Pocket Att</button><span class="st" id="pa-st" role="status" aria-live="polite"></span></div><pre id="pa-texto" tabindex="0" aria-label="Texto da Pocket Att">'+esc(POCKET_ATT)+'</pre></section>'
       '<div class="ribbon">O que cada campo pede</div><div class="panel"><dl class="fxdl">'+dicas+'</dl></div>'
-      '<div class="ribbon">Origens de poder</div><p class="lead2">Escolha uma. Cada título leva direto para a origem na página dela.</p><div class="fxog">'+cats+'</div>'
+      '<div class="ribbon">Origens de poder</div><div class="fxog">'+cats+'</div>'
       '<script type="application/json" id="fx-data">'+json.dumps(dados,ensure_ascii=False)+'</script><script src="../assets/ficha.js"></script>')
 
 

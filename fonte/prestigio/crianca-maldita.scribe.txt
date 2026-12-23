@@ -1,0 +1,70 @@
+title (
+    CLASSE DE PRESTÍGIO
+)
+
+head (
+
+![Criança Maldita](https://64.media.tumblr.com/4499c91427ba165bbf73a7e198fb4bab/49ffc7f4f889a4c3-27/s640x960/28f586042e38966fdf766ff5c8ee0fcae4b14bda.pnj)
+
+# CLASSE DE PRESTÍGIO: Criança Maldita
+
+*Uma Bruxa de uma congregação sequestrou uma criança e colocou você no lugar, os pais dela nunca souberam do ocorrido até o suposto "filho" deles começar a despertar características monstruosas.*
+)
+
+rules (
+# Requisitos
+* LVL inicial mínimo: 5
+* Raça: [Tiefling](../racas/demonios.html), [Makaiano](../racas/makaianos.html), [Goblin](../racas/goblin.html), [Demi-Humano](../racas/demi-humano.html), [Lobisomem](../racas/lobisomem.html), [Rakshasa](../racas/rakshasa.html) ou [Humano](../racas/humano.html) Médio com uma das linhagens acima
+* Órfão ou seus pais não são seus pais biológicos
+)
+
+Crianças malditas têm um crescimento absurdamente acelerado em relação a sua raça original, atingindo a maturidade em pelo menos 50% do tempo total padrão de um indivíduo comum, embora muitas vezes a mente delas não acompanhe, minando um comportamento muitas vezes imprevisível e instável. Elas costumam desenvolver traços corporais anormais remetendo a sua verdadeira mãe bruxa, muitas delas escondem seus bebês em raças propensas a anomalias genéticas ou que relembrem sua aparência, não se sabe exatamente qual o objetivo delas com isso.
+
+info (
+# Toda criança maldita possui
+
+* Uma verdadeira mãe bruxa, que concede a maioria dos seus traços corporais;
+* Nível **EXPERT** em uma perícia fornecida pela sua mãe;
+* Uma **[ARMA NATURAL]** referente a um dos traços corporais da sua mãe (isso não implica em ser treinado);
+* Um Familiar que age como pet de Nível Incomum, seu "irmão" e servo direto da sua mãe que age em prol dos interesses dela, não tende a te abandonar como outras pessoas da sua vida;
+* Uma Técnica de sua Mãe;
+)
+
+note (
+# Linhagens de Bruxas
+* Bruxa do Inferno
+* Bruxa do Inverno
+* Bruxa do Mar
+* Bruxa da Lápide
+* Bruxa do Fogo
+* Bruxa da Congregação de Morrigan
+* Bruxa da Congregação da Drawkill
+* Bruxa da Congregação do Dragão
+)
+
+## LINHAGEM DE BRUXA DO INFERNO
+
+*Uma bruxa envolvida diretamente em pactos com demônios, um deles inclusive pode ser seu pai.*
+
+info (
+**Traços Corporais:** Chifres Retorcidos, Pele Vermelha, Dentes pontudos, unhas escurecidas, olhos vermelhos e cauda.
+
+**Perícia Materna:** Legislação (Mag ou Ego)
+
+**Arma Natural:** Chifres
+
+**Familiar:** Diabrete
+
+**Técnica de Linhagem:** Contratinho
+)
+
+item (
+# Contratinho
+## TÉCNICA 1
+-
+;SOBRENATURAL
+-
+Ao estabelecer cláusulas entre você e um outro ser, apertarem as mãos e verbalmente afirmarem concordância, é possível firmar um acordo expresso com esse ser, ele pode ser tão aberto ou tão restrito quanto vocês acordarem, mas uma quebra desse acordo por qualquer um dos lados é **DIRETAMENTE** cobrada pelo deus da Magia e Contratos, Abraxas, que foi obrigado a mediar esse tipo de transação após perder uma aposta contra um dos lordes demônios.
+
+Abraxas se certifica que o ser que quebrou o acordo compense a parte lesada, embora o infrator possa tentar apresentar recurso.
+)

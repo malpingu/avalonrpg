@@ -85,6 +85,18 @@ Um sinalizador que pode ser atirado para o alto com uma reação, abrindo um por
 **❤️💙💚 Poção de Vida/Mana/Estamina ultra básica (Comum) – Consumível – 50 CRÉDITOS**
 
 Ao ser bebida com uma ação, recupera 20 ou 20% (o que for maior) da respectiva energia.
+
+**🏷️ Selo do Viajante (Comum) – Consumível – 100 CRÉDITOS**
+
+Um adesivo de Axolote que, ao ser fixado no corpo, concede imunidade a efeitos ambientais térmicos que não ultrapassem 100 graus Celsius negativos ou positivos. Dura 12 horas em repouso ou 12 turnos de combate (a cola não aguenta muito suor).
+
+**🦎 Tatuagem do Viajante (Incomum) – Equipamento – 3000 CRÉDITOS**
+
+Uma tatuagem discreta de Axolote que concede imunidade permanente a efeitos ambientais térmicos, nas condições citadas no **Selo do Viajante**.
+
+**😷 Máscara de Oxigênio Básica (Comum) – Equipamento – 750 CRÉDITOS**
+
+Uma máscara que filtra o oxigênio do ar ou da água, fornecendo 12 horas de ar fresco ou 12 turnos de combate. Também concede imunidade a efeitos que dependam diretamente da respiração para serem aplicados. Os sistemas dela podem ser recarregados com o equivalente a 50% de qualquer fonte de energia do usuário.
 )
 
 =
