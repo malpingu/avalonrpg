@@ -291,7 +291,12 @@ ICO_NOME=[('saw-blade','axe'),('sintetizador','speakerphone'),('escudo energetic
   ('rifle','crosshair'),('espingarda','crosshair'),('uzi','crosshair'),('martelo','hammer'),('forja','hammer'),('machado','axe'),
   ('adaga','sword'),('espada','sword'),('katana','sword'),('lanca','sword'),('area de defesa','shield-half'),('escudo','shield'),
   ('chifre','paw'),('cauda','paw'),('mordida','paw'),('garra','paw'),('tentaculo','paw'),('veneno','skull'),('tinta','droplet'),
-  ('cura','heart'),('regenera','heart'),('santific','sun'),('chimerismo','dna-2'),('antro','eye')]
+  ('cura','heart'),('regenera','heart'),('santific','sun'),('chimerismo','dna-2'),('antro','eye'),
+  ('ataque','sword'),('defender','shield'),('analis','eye'),('disparo','crosshair'),('protecao','shield'),('muralha','shield'),('mortalha','sword'),('efigie','users'),
+  ('execucao','skull'),('conjuracao','wand'),('magia','wand'),('elfenpfeil','bow'),('hex-mania','wand'),('hex mania','wand'),('mana bomb','bomb'),('festival de balas','crosshair'),
+  ('sobrecarga','bolt'),('dispersao','crosshair'),('telecinese','wind'),('qinggong','wind'),('rebobinar','hourglass'),('ecos do passado','compass'),('hora extra','hourglass'),
+  ('maos leves','feather'),('olhar maligno','eye'),('musculos','shield'),('devil trigger','flame'),('monster','paw'),
+  ('cachorro','paw'),('ao resgate','paw'),('charme','heart'),('bacharelado','book'),('tese de','book')]
 ICO_TRACO=[('vocal','speakerphone'),('tempo','hourglass'),('destino','dice'),('mental','brain'),('eletric','bolt'),('fogo','flame'),
   ('gelo','snowflake'),('biolog','dna-2'),('divino','sun'),('profano','flame'),('marcial','sword'),('arcano','wand'),
   ('cura','heart'),('defesa','shield'),('veneno','skull'),('vento','wind'),('sobrenatural','sparkles'),('ilogico','sparkles')]
@@ -429,7 +434,7 @@ def nav(base,on):
     items=[('Criar ficha','check',base+'ficha/index.html'),('Raças','helmet',base+'racas.html')]+sorted([(n,ic,base+k+'/index.html') for k,_,n,ic,_,_ in SECOES if k!='prestigio'],key=lambda x:(x[0]=='Sistemas'))+[('Glossário','book',base+'glossario.html')]+[(n,ic,base+k+'/index.html') for k,_,n,ic,_,_ in SECOES if k=='prestigio']+[('Calculadora','calculator',base+'calculadora.html'),('Novidades','bell',base+'novidades.html')]
     a=''.join(f'<a class="nv{" on" if n==on else ""}" href="{h}"><span class="m" data-i="{i}">{svg(i)}</span>{n}</a>' for n,i,h in items)
     home=f'<a class="nv nvh" href="{base}index.html"><span class="m" data-i="home">{svg("home")}</span>Início</a>'
-    return f'<aside class="rail"><a href="{base}index.html" aria-label="Início"><img class="crest" src="{base}assets/avalon-icone.webp" alt="Avalon"></a>{a}</aside>'
+    return f'<aside class="rail"><a href="{base}index.html" aria-label="Início"><img class="crest" src="{base}assets/avalon-icone.webp" alt="Avalon"></a>{home}{a}</aside>'
 
 # Cenários de fundo: a = céu (dia/noite), b = céu poente/crepúsculo, c = cyberpunk
 BG_TECH={'analogo','construtos','cog-heads'}
@@ -450,11 +455,11 @@ def cena(pasta,sl=None):
 VERSAO=datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=-3))).strftime('%Y%m%d.%H%M')
 def page(base,title,body,on=None,desc='',bg='a'):
     h=f'''<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex, nofollow"><link rel="manifest" href="{base}manifest.webmanifest"><meta name="theme-color" content="#0f1a1f"><link rel="icon" href="{base}assets/icons/icon-192.png"><link rel="apple-touch-icon" href="{base}assets/icons/apple-touch-icon.png"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="Avalon">
-<title>{esc(title)}</title><meta name="description" content="{esc(desc)}">
+<title>{esc(title)}</title><meta name="description" content="{esc(desc)}"><meta property="og:type" content="website"><meta property="og:site_name" content="Avalon RPG"><meta property="og:title" content="{esc(title)}"><meta property="og:description" content="{esc(desc)}"><meta property="og:image" content="https://malpingu.github.io/avalonrpg/assets/icons/icon-512.png"><meta name="twitter:card" content="summary">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Kalam:wght@700&family=Patrick+Hand&family=Lora:wght@400;500;600&family=Inter:wght@450;500;600&family=Montserrat:wght@600;700&family=Marcellus&family=Figtree:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap">
 <link rel="stylesheet" href="{base}assets/theme.css">
 <script>(function(){{var D=document.documentElement;function rn(){{try{{var n=window.name||'';return n.indexOf('AV:')===0?JSON.parse(n.slice(3)):{{}}}}catch(e){{return {{}}}}}}window.avGet=function(k){{var v=null;try{{v=localStorage.getItem(k)}}catch(e){{}}return v||rn()[k]||null}};window.avSet=function(k,v){{try{{localStorage.setItem(k,v)}}catch(e){{}}var o=rn();o[k]=v;try{{window.name='AV:'+JSON.stringify(o)}}catch(e){{}}}};var P=function(k){{var m=location.search.match(new RegExp('[?&]'+k+'=([a-z]+)'));return m?m[1]:null}};var m=P('tema')||avGet('tema');m=(m==='light'||m==='dark')?m:'auto';var t=m==='auto'?(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'):m,u=P('ui')||avGet('ui')||'retro';if(['retro','grimorio','platinum','astro','glass','draw','leaf'].indexOf(u)<0)u='retro';D.dataset.theme=t;D.dataset.mode=m;D.dataset.ui=u;avSet('tema',m);avSet('ui',u)}})()</script></head>
-<body data-bg="{bg}">{nav(base,on)}<div class="toolbar"><a class="tbhome" href="{base}index.html" aria-label="Início"><img src="{base}assets/avalon-icone.webp" alt="Avalon"></a><button class="theme busca-btn" id="abrir-busca" type="button" aria-label="Buscar no site"><svg class="ic"><use href="{base}assets/sprite.svg#i-search"/></svg><span>Buscar</span><kbd>Ctrl K</kbd></button><button class="theme" id="tema" type="button" aria-label="Alternar tema"><svg class="ic"><use href="{base}assets/sprite.svg#i-moon"/></svg><span>Tema escuro</span></button><button class="theme" id="estilo" type="button" aria-label="Alternar estilo visual"><svg class="ic"><use href="{base}assets/sprite.svg#i-swords"/></svg><span>Estilo</span></button><button class="theme" id="imprimir" type="button" aria-label="Imprimir esta página"><svg class="ic"><use href="{base}assets/sprite.svg#i-printer"/></svg><span>Imprimir</span></button><button class="theme" id="instalar" type="button" hidden aria-label="Instalar o app"><svg class="ic"><use href="{base}assets/sprite.svg#i-download"/></svg><span>Instalar app</span></button></div>
+<body data-bg="{bg}">{nav(base,on)}<div class="toolbar"><a class="tbhome" href="{base}index.html" aria-label="Início"><img src="{base}assets/avalon-icone.webp" alt="Avalon"></a><button class="theme busca-btn" id="abrir-busca" type="button" aria-label="Buscar no site"><svg class="ic"><use href="{base}assets/sprite.svg#i-search"/></svg><span>Buscar</span><kbd>Ctrl K</kbd></button><button class="theme" id="tema" type="button" aria-label="Alternar tema"><svg class="ic"><use href="{base}assets/sprite.svg#i-moon"/></svg><span>Tema escuro</span></button><button class="theme" id="estilo" type="button" aria-label="Alternar estilo visual"><svg class="ic"><use href="{base}assets/sprite.svg#i-swords"/></svg><span>Estilo</span></button><button class="theme" id="tamanho" type="button" aria-label="Tamanho da letra: normal"><svg class="ic" viewBox="0 0 24 24" style="stroke:none"><text x="12" y="17.5" font-size="15" font-weight="700" text-anchor="middle" fill="currentColor" font-family="sans-serif">Aa</text></svg><span>Letra</span></button><button class="theme" id="imprimir" type="button" aria-label="Imprimir esta página"><svg class="ic"><use href="{base}assets/sprite.svg#i-printer"/></svg><span>Imprimir</span></button><button class="theme" id="instalar" type="button" hidden aria-label="Instalar o app"><svg class="ic"><use href="{base}assets/sprite.svg#i-download"/></svg><span>Instalar app</span></button></div>
 <main>{body}</main><script>window.AV_BASE="{base}";window.AV_VERSAO="{VERSAO}"</script><script src="{base}assets/busca-index.js"></script><script src="{base}assets/site.js"></script></body></html>'''
     h=h.replace('@@BASE@@',base)
     h=h.replace('href="'+base+'assets/sprite.svg#','href="#')
@@ -483,7 +488,7 @@ addEventListener('scroll',function(){if(tk)return;tk=true;requestAnimationFrame(
 var b=document.getElementById('tema');
 if(b){var u=b.querySelector('use');var base=u.getAttribute('href').split('#')[0];
 function sys(){return matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'}
-function ax(){var D=document.documentElement,m=D.dataset.mode||'auto';u.setAttribute('href',base+'#i-'+(m==='auto'?'palette':m==='dark'?'moon':'sun'));var t='Tema: '+(m==='auto'?'automático':m==='dark'?'escuro':'claro');b.querySelector('span').textContent=t;b.setAttribute('title',m==='auto'?'Segue o tema do seu sistema ('+(sys()==='dark'?'escuro':'claro')+')':'Clique para trocar o tema')}
+function ax(){var D=document.documentElement,m=D.dataset.mode||'auto';u.setAttribute('href',base+'#i-'+(m==='auto'?'palette':m==='dark'?'moon':'sun'));var t='Tema: '+(m==='auto'?'automático':m==='dark'?'escuro':'claro');b.querySelector('span').textContent=t;b.setAttribute('aria-label',t);b.setAttribute('title',t+(m==='auto'?' ('+(sys()==='dark'?'escuro':'claro')+' no seu sistema)':'')+'. Clique para trocar')}
 function aplica(m){var D=document.documentElement;D.dataset.mode=m;D.dataset.theme=m==='auto'?sys():m;avSet('tema',m);ax()}
 ax();b.addEventListener('click',function(){var m=document.documentElement.dataset.mode||'auto';aplica(m==='auto'?'light':m==='light'?'dark':'auto')});
 try{matchMedia('(prefers-color-scheme: dark)').addEventListener('change',function(){if((document.documentElement.dataset.mode||'auto')==='auto'){document.documentElement.dataset.theme=sys();ax()}})}catch(e){}}
@@ -846,6 +851,11 @@ setInterval(checar,20*60*1000);
 
 
 NOVIDADES=[
+ ('23/12/2026','Menu embaixo e copiar para o WhatsApp',[
+  'No celular, o menu fica embaixo da tela, some ao rolar para baixo e pode ser recolhido. Tema, estilo, tamanho da letra e imprimir ficam no botão de ajustes.',
+  'Novo botão para copiar habilidades, raças, origens e prestígios já formatados para o WhatsApp. Nas raças com variações, copia só a variação aberta.',
+  'Tamanho da letra ajustável, botão de voltar ao topo, atalho para continuar de onde você parou e botões Anterior e Próxima também no Prestígio.',
+  'Acessibilidade: títulos em ordem para leitores de tela, botões maiores para toque e prévia do link no WhatsApp.']),
  ('18/12/2026','Armas Tecnológicas',[
   'Nova aba Armas Tecnológicas, com cinco armas, a regra de dívida do Chapéu e o termo [Tecnológica] no glossário.']),
  ('16/12/2026','Calculadora de CA e HP',[
@@ -887,7 +897,7 @@ def pagina_novidades():
           '<li><b>iPhone (Safari):</b> toque em Compartilhar e depois em <i>Adicionar à Tela de Início</i>.</li>'
           '<li><b>Computador (Chrome ou Edge):</b> clique no ícone de instalar na barra de endereço ou use o botão <b>Instalar app</b> do site.</li></ul>'
           '<p>O app confere sozinho se há versão nova: ao abrir, ao voltar para a aba e a cada 20 minutos. Havendo, aparece um aviso com o botão <b>Atualizar agora</b>.</p></section>')
-    return ('<div class="ribbon first">Novidades</div>'
+    return ('<div class="ribbon first" role="heading" aria-level="1">Novidades</div>'
             +sec+'<div class="ribbon" id="instalar-app">Instalar o app</div>'+inst+f'<p class="vsite">Versão do site: {VERSAO}</p>')
 
 def pwa(arquivos):
@@ -943,8 +953,8 @@ def pagina_glossario(paginas):
     cats=collections.OrderedDict()
     for k,g in GLOSS.items(): cats.setdefault(g['cat'],[]).append((k,g))
     ordem=[c for c in ORDEM_CAT if c in cats]+sorted(c for c in cats if c not in ORDEM_CAT and c not in('Específicos de raça',))+[c for c in cats if c=='Específicos de raça']
-    corpo=(f'<div class="ribbon first">Glossário</div>'
-           '<div class="gbusca"><label for="gbusca">Buscar</label><input id="gbusca" type="search" placeholder="Digite um termo ou parte da explicação" autocomplete="off"></div>'
+    corpo=(f'<div class="ribbon first" role="heading" aria-level="1">Glossário</div>'
+           '<div class="gbusca"><label for="gbusca">Buscar</label><input id="gbusca" type="search" placeholder="Buscar termo" autocomplete="off"></div>'
            '<p class="gvazio" hidden>Nenhum termo encontrado.</p>')
     for c in ordem:
         its=sorted(cats[c],key=lambda x:x[1]['nome'].lower())
@@ -961,6 +971,119 @@ def pagina_glossario(paginas):
         corpo+='</div></section>'
     return corpo
 
+
+SITEJS+=r'''
+(function(){var r=document.querySelector('.rail'),tb=document.querySelector('.toolbar'),s=r&&r.querySelector('.rs');if(!r||!tb||!s||!window.matchMedia)return;
+var mq=window.matchMedia('(max-width:900px)'),busca=tb.querySelector('#abrir-busca'),fim=['tema','estilo','tamanho','imprimir','instalar'].map(function(i){return tb.querySelector('#'+i)}).filter(Boolean);
+var g=document.createElement('button');g.type='button';g.className='theme ajb';g.id='ajustes-btn';g.setAttribute('aria-label','Ajustes: tema, estilo, tamanho da letra e imprimir');g.setAttribute('aria-expanded','false');g.setAttribute('aria-controls','ajustes');
+g.innerHTML='<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h10"/><path d="M18 6h2"/><circle cx="16" cy="6" r="2"/><path d="M4 12h2"/><path d="M10 12h10"/><circle cx="8" cy="12" r="2"/><path d="M4 18h12"/><path d="M20 18h0"/><circle cx="18" cy="18" r="2"/></svg>';
+var p=document.createElement('div');p.className='ajustes';p.id='ajustes';p.hidden=true;p.setAttribute('role','group');p.setAttribute('aria-label','Ajustes');
+function abre(v){p.hidden=!v;g.setAttribute('aria-expanded',v?'true':'false')}
+g.addEventListener('click',function(e){e.stopPropagation();abre(p.hidden)});
+document.addEventListener('click',function(e){if(!p.hidden&&!p.contains(e.target))abre(false)});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!p.hidden){abre(false);g.focus()}});
+p.addEventListener('click',function(e){var b=e.target.closest('button');if(b&&b.id==='imprimir')abre(false)});
+function por(){var m=mq.matches,L=r.querySelector('.rl');
+ if(m){document.body.appendChild(p);r.insertBefore(g,L);if(busca)r.insertBefore(busca,g);fim.forEach(function(b){p.appendChild(b)});tb.hidden=true}
+ else{abre(false);g.remove();p.remove();tb.hidden=false;if(busca)tb.insertBefore(busca,tb.querySelector('.tbhome').nextSibling);fim.forEach(function(b){tb.appendChild(b)})}
+ window.dispatchEvent(new Event('resize'))}
+por();if(mq.addEventListener)mq.addEventListener('change',por);else if(mq.addListener)mq.addListener(por);
+/* esconde a barra ao descer, mostra ao subir */
+var y0=window.scrollY,tk=0,D=document.documentElement;
+function sc(){tk=0;if(!mq.matches){D.classList.remove('rail-off');return}var y=window.scrollY,d=y-y0;
+ if(Math.abs(d)<8)return;
+ var fimPg=window.innerHeight+y>=document.documentElement.scrollHeight-40;
+ if(d>0&&y>140&&!fimPg){D.classList.add('rail-off');abre(false)}else if(d<0||fimPg||y<=140)D.classList.remove('rail-off');y0=y}
+window.addEventListener('scroll',function(){if(!tk)tk=requestAnimationFrame(sc)},{passive:true});
+r.addEventListener('focusin',function(){D.classList.remove('rail-off')});
+/* recolher a barra por botão */
+var ch=function(d){return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="'+d+'"/></svg>'};
+var x=document.createElement('button');x.type='button';x.className='railx';x.setAttribute('aria-label','Recolher a barra de navegação');x.innerHTML=ch('M6 9l6 6l6-6');
+var t=document.createElement('button');t.type='button';t.className='railtab';t.hidden=true;t.setAttribute('aria-label','Mostrar a barra de navegação');t.innerHTML=ch('M6 15l6-6l6 6')+'<span>Menu</span>';
+r.appendChild(x);document.body.appendChild(t);
+function min(v,salva){D.classList.toggle('rail-min',v);t.hidden=!v;if(v)abre(false);if(salva){try{avSet('barra',v?'min':'')}catch(e){}}}
+x.addEventListener('click',function(){min(true,true)});t.addEventListener('click',function(){min(false,true);D.classList.remove('rail-off')});
+try{if(avGet('barra')==='min')min(true,false)}catch(e){}
+})();
+'''
+
+SITEJS+=r'''
+(function(){document.addEventListener('click',function(e){var r=e.target.closest&&e.target.closest('.ribbon');if(!r||document.documentElement.getAttribute('data-ui')!=='retro')return;
+var u=location.href.split('#')[0];var h=r.id||(r.closest('[id]')||{}).id;if(h)u+='#'+h;
+function ok(){var t=document.createElement('div');t.className='ribtoast';t.textContent='Link copiado';t.setAttribute('role','status');r.appendChild(t);setTimeout(function(){t.remove()},1400)}
+try{navigator.clipboard.writeText(u).then(ok,function(){})}catch(x){}});
+document.querySelectorAll('.ribbon').forEach(function(r){r.setAttribute('title','Copiar link desta seção')})})();
+'''
+
+SITEJS+=r'''
+(function(){var D=document.documentElement,B=document.body;
+/* tamanho da letra */
+var FS=[['normal','Normal',0],['grande','Grande',1],['maior','Muito grande',2]];
+function fs(){var v=parseInt((window.avGet&&avGet('fs'))||'0',10);return v>=0&&v<3?v:0}
+function setfs(v){D.setAttribute('data-fs',v);var b=document.getElementById('tamanho');if(b){var t='Tamanho da letra: '+FS[v][0];b.setAttribute('aria-label',t);b.setAttribute('title',t+'. Clique para trocar');var sp=b.querySelector('span');if(sp)sp.textContent='Letra: '+FS[v][0]}}
+setfs(fs());var tb=document.getElementById('tamanho');if(tb)tb.addEventListener('click',function(){var v=(fs()+1)%3;try{avSet('fs',String(v))}catch(e){}setfs(v)});
+/* voltar ao topo */
+var up=document.createElement('button');up.type='button';up.className='totop';up.hidden=true;up.setAttribute('aria-label','Voltar ao topo');up.innerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6 15l6-6l6 6"/></svg>';B.appendChild(up);
+var rm=window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches;
+up.addEventListener('click',function(){window.scrollTo({top:0,behavior:rm?'auto':'smooth'})});
+var tk=0;window.addEventListener('scroll',function(){if(tk)return;tk=setTimeout(function(){tk=0;up.hidden=window.scrollY<700},100)},{passive:true});
+/* copiar texto da habilidade (formatado para WhatsApp) */
+function limpa(t){return t.replace(/\s+/g,' ').trim()}
+function fx(t){return t.replace(/([*_]) ([,.;:!?)\]])/g,'$1$2').replace(/([(\[]) ([*_])/g,'$1$2')}
+function wa(n){if(n.nodeType===3)return n.nodeValue.replace(/\s+/g,' ');if(n.nodeType!==1)return '';var t=n.tagName,x='';n.childNodes.forEach(function(c){x+=wa(c)});
+if(t==='STRONG'||t==='B'){var q=x.trim();return q?' *'+q+'* ':''}if(t==='EM'||t==='I'){var r=x.trim();return r?' _'+r+'_ ':''}
+if(/^H[1-6]$/.test(t)){var hq=x.trim();return hq?'\n\n*'+hq+'*\n':''}if(t==='BR')return '\n';if(t==='LI')return '\n• '+x.trim();if(t==='P'||t==='DIV'||t==='UL'||t==='OL')return '\n\n'+x.trim()+'\n\n';return x}
+function textoHab(s){var o=[],h3=s.querySelector('.hd h3'),lv=s.querySelector('.hd .lv'),nm=h3?limpa(h3.firstChild?h3.firstChild.textContent:''):'',ac=h3&&h3.querySelector('.act')?' '+limpa(h3.querySelector('.act').textContent):'';
+o.push('*'+nm+'*'+ac);if(lv)o.push('_'+limpa(lv.textContent)+'_');
+var tr=[].map.call(s.querySelectorAll('.traits .chip'),function(c){return limpa(c.textContent)}).filter(Boolean);if(tr.length)o.push(tr.join(', '));
+var st=[].map.call(s.querySelectorAll('.stats .stat'),function(e){var l=e.querySelector('small'),v=e.querySelector('small')?e.querySelector('small').parentNode.cloneNode(true):null;if(!v)return '';v.querySelector('small').remove();return '*'+limpa(l.textContent)+':* '+limpa(v.textContent)}).filter(Boolean);if(st.length)o.push('\n'+st.join('\n'));
+var md=s.querySelectorAll('.md');var corpo='';md.forEach(function(m){corpo+=wa(m)});corpo=corpo.replace(/ *\n */g,'\n').replace(/\n{3,}/g,'\n\n').replace(/ {2,}/g,' ').replace(/\*\s+\*/g,' ').trim();if(corpo)o.push('\n'+corpo);
+return fx(o.join('\n').replace(/\n{3,}/g,'\n\n').trim())}
+function textoPagina(sc){sc=sc||document.querySelector('main');var h=sc.querySelector('.hero');if(!h)return '';var o=[],nm=h.querySelector('.hname');o.push('*'+limpa(nm?nm.textContent:document.title)+'*');
+var ch=[].map.call(h.querySelectorAll('.chips .chip:not([data-hp])'),function(c){return limpa(c.textContent)}).filter(Boolean);if(ch.length)o.push(ch.join(' · '));
+var ld=h.querySelector('.lead');if(ld){var l=wa(ld).replace(/ *\n */g,'\n').replace(/\n{3,}/g,'\n\n').trim();if(l)o.push('\n'+l)}
+var vis={};sc.querySelectorAll('.col, .prose, .skill[id]').forEach(function(e){
+ if(e.classList.contains('skill')){if(vis[e.id])return;vis[e.id]=1;o.push('\n──────────\n'+textoHab(e));return}
+ var t=e.querySelector('h2,h3'),b=e.querySelector('.md')||e,c=wa(b).replace(/ *\n */g,'\n').replace(/\n{3,}/g,'\n\n').replace(/ {2,}/g,' ').replace(/\*\s+\*/g,' ').trim();
+ var tt=t?limpa(t.textContent):'';if(!c||limpa(c.replace(/[*_]/g,''))===tt)return;if(t)c='*'+tt+'*\n'+c;o.push('\n'+c)});
+return fx(o.join('\n').replace(/\n{3,}/g,'\n\n').trim())}
+function copia(t,el){function ok(){var k=document.createElement('span');k.className='lktoast';k.textContent='Texto copiado';k.setAttribute('role','status');el.appendChild(k);setTimeout(function(){k.remove()},1400)}
+function velho(){var a=document.createElement('textarea');a.value=t;a.style.position='fixed';a.style.opacity='0';document.body.appendChild(a);a.select();try{document.execCommand('copy')&&ok()}catch(e){}a.remove()}
+try{navigator.clipboard.writeText(t).then(ok,velho)}catch(x){velho()}}
+document.querySelectorAll('.skill[id]').forEach(function(s){var h=s.querySelector('.hd h3');if(!h)return;var b=document.createElement('button');b.type='button';b.className='lk';b.setAttribute('aria-label','Copiar o texto desta habilidade para colar no WhatsApp');b.setAttribute('title','Copiar texto para o WhatsApp');
+b.innerHTML='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg>';
+b.addEventListener('click',function(e){e.preventDefault();e.stopPropagation();copia(textoHab(s),b)});h.appendChild(b)});
+var tocv=document.querySelector('main nav.toc.tabs'),lbv=tocv&&tocv.querySelector('span')?tocv.querySelector('span').textContent:'';
+document.querySelectorAll('main .hero').forEach(function(hero,ix){var hh=hero.querySelector('.ht');if(!hh)return;var pn=hero.closest('.vpane'),sc=pn||document.querySelector('main'),rot='Copiar para o WhatsApp';
+ if(pn){var intro=pn===document.querySelector('main .vpane')&&lbv==='Variações';rot=intro?'Copiar introdução':(lbv==='Categorias'?'Copiar esta categoria':'Copiar esta variação')}
+ var cb=document.createElement('button');cb.type='button';cb.className='btn cptodo';cb.innerHTML='<svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></svg>'+rot;cb.setAttribute('title',rot+', formatado para o WhatsApp');
+ cb.addEventListener('click',function(){copia(textoPagina(sc),cb)});var wr=document.createElement('div');wr.className='cpwrap';wr.appendChild(cb);hh.appendChild(wr)});
+/* lembrar onde parei */
+try{if(document.querySelector('.tiles')&&document.querySelector('.banner')){var u=avGet&&avGet('ultima');if(u){var p=u.split('|');if(p[0]&&p[1]&&!/^(https?:|\/\/)/.test(p[0])){var a=document.createElement('a');a.className='retomar';a.href=p[0];a.textContent='Continuar em '+p[1];var tl=document.querySelector('.tiles');tl.parentNode.insertBefore(a,tl)}}}
+else if(!/404/.test(location.pathname)){var tt=(document.title||'').replace(/\s·\sAvalon$/,'');var root=new URL(window.AV_BASE||'./',location.href).pathname;var path=location.pathname.slice(root.length);
+if(tt&&path)avSet('ultima',path+'|'+tt)}}catch(e){}
+})();
+'''
+
+
+def niveis_titulo():
+    """Evita saltos de nível (h1 -> h3) só na árvore de acessibilidade, sem mexer no visual."""
+    import glob
+    rx=re.compile(r'<h([1-6])\b([^>]*)>|<div class="ribbon first" role="heading" aria-level="1">')
+    for fp in glob.glob(os.path.join(ROOT,'**','*.html'),recursive=True):
+        h=open(fp,encoding='utf-8').read(); prev=[0]; mud=[0]
+        def f(m):
+            if m.group(1) is None:
+                prev[0]=1; return m.group(0)
+            n=int(m.group(1)); eff=n
+            if prev[0] and n-prev[0]>1: eff=prev[0]+1
+            prev[0]=eff
+            if eff!=n and 'aria-level' not in m.group(2):
+                mud[0]+=1; return f'<h{n}{m.group(2)} aria-level="{eff}">'
+            return m.group(0)
+        h2=rx.sub(f,h)
+        if mud[0]: open(fp,'w',encoding='utf-8').write(h2)
+
 def main():
     carregar_glossario()
     build_sprite(); open(os.path.join(ROOT,'assets','site.js'),'w').write(SITEJS)
@@ -970,7 +1093,7 @@ def main():
     rd={m['slug']:{'nome':m['exib'],'href':f'racas/{m["slug"]}.html','img':m['img'],'chips':[[c,tone(c)] for c in m['chips']],'habs':[[n,i,p] for n,i,p in m.get('habs',[])]} for m in metas}
     open(os.path.join(ROOT,'assets','racas-dados.js'),'w',encoding='utf-8').write('window.AV_RACAS='+json.dumps(rd,ensure_ascii=False)+';')
     def sel(i,pre): return f'<label><span>Raça {i+1}{" (opcional)" if i==2 else ""}</span><select>'+('<option value="">—</option>' if i==2 else '')+''.join(f'<option value="{m["slug"]}"{" selected" if k==pre else ""}>{esc(m["exib"])}</option>' for k,m in enumerate(metas))+'</select></label>'
-    comp=('<div class="ribbon first">Comparar raças</div>'
+    comp=('<div class="ribbon first" role="heading" aria-level="1">Comparar raças</div>'
           '<div class="filtro" id="cmp">'+sel(0,0)+sel(1,3)+sel(2,-1)+'</div><div id="cmpout" aria-live="polite"></div><script src="assets/racas-dados.js"></script>')
     open(os.path.join(ROOT,'comparar.html'),'w',encoding='utf-8').write(page('','Comparar raças · Avalon',comp,'Raças','Compare raças de Avalon lado a lado'))
     gerar_calculadora(page)
@@ -979,7 +1102,7 @@ def main():
            '<div class="fbtn" id="fb"><span>Bônus em</span>'+''.join(f'<button type="button" data-b="{a}" aria-pressed="false">{n}</button>' for a,n in atribs)+
            '<span class="sep"></span><button type="button" data-p="0" aria-pressed="false">Sem penalidade</button><button type="button" id="fz" hidden>Limpar</button></div>'
            '<p class="fcount" id="fn" aria-live="polite"></p></div>')
-    lista=(f'<div class="ribbon first">Raças de Avalon</div>'+'<p class="more" style="text-align:left;margin:0 0 14px"><a class="btn" href="comparar.html">Comparar raças</a></p>'+barra+
+    lista=(f'<div class="ribbon first" role="heading" aria-level="1">Raças de Avalon</div>'+'<p class="more" style="text-align:left;margin:0 0 14px"><a class="btn" href="comparar.html">Comparar raças</a></p>'+barra+
            '<div class="cards" id="rl">'+''.join(unit(m,'',True) for m in metas)+'</div><p class="fvazio" id="fv" hidden>Nenhuma raça combina com esse filtro.</p>')
     open(os.path.join(ROOT,'racas.html'),'w',encoding='utf-8').write(page('','Raças · Avalon',lista,'Raças','Todas as raças de Avalon'))
     totais={}
@@ -991,10 +1114,10 @@ def main():
             for cs,cn,intro,mm in origens_res:
                 if intro:
                     corpo,_=render_page(cs,cn,intro,None,None); corpo=corpo.replace('<div class="pager"><span></span><span></span></div>','')
-                else: corpo=f'<div class="ribbon first">{esc(cn)}</div>'
+                else: corpo=f'<div class="ribbon first" role="heading" aria-level="1">{esc(cn)}</div>'
                 corpo+=f'<div class="ribbon">{len(mm)} origens {esc(cn)}</div><div class="cards">'+''.join(unit(m,'../') for m in mm)+'</div>'
                 open(os.path.join(ROOT,'origens',cs+'.html'),'w',encoding='utf-8').write(page('../',f'{cn} · Avalon',f'<div class="crumbs"><a href="index.html">Origens</a> / {esc(cn)}</div>'+corpo,'Origens',f'Origens de poder: {cn}',bg=cena('origens',cs)))
-            corpo=f'<div class="ribbon first">{esc(nome)}</div>'
+            corpo=f'<div class="ribbon first" role="heading" aria-level="1">{esc(nome)}</div>'
             for cs,cn,intro,mm in origens_res:
                 corpo+=f'<h2 class="catn"><a href="{cs}.html">{esc(cn)}</a> <small>{len(mm)} origens</small></h2><div class="cards">'+''.join(unit(m,'../') for m in mm)+'</div>'
             open(os.path.join(ROOT,pasta,'index.html'),'w',encoding='utf-8').write(page('../',f'{nome} · Avalon',corpo,nome,desc,bg=cena(pasta)))
@@ -1012,18 +1135,25 @@ def main():
                     t=t.replace(f'<a href="../prestigio/index.html">Prestígio</a> / {esc(m["exib"])}',f'<a href="../prestigio/index.html">Prestígio</a> / <a href="eco.html">Usuário de Eco</a> / {esc(m["exib"])}',1)
                 if m['slug']=='eco' and ec:
                     t=t.replace('</main>',f'<div class="ribbon" id="ecos">Ecos disponíveis ({len(ec)})</div><div class="cards wide">'+''.join(unit(e,'../') for e in ec)+'</div>'+_portadores(ec)+'</main>',1)
+                _gr=cl+cc if m in cl+cc else (rc if m in rc else ec)
+                if len(_gr)>1 and m['slug']!='eco':
+                    _i=_gr.index(m); _p=_gr[_i-1] if _i>0 else None; _n=_gr[_i+1] if _i<len(_gr)-1 else None
+                    _pgr='<div class="pager">'
+                    _pgr+=(f'<a class="panel" href="{_p["slug"]}.html"><svg class="ic"><use href="#i-arrow-left"/></svg><span><small>Anterior</small>{esc(_p["exib"])}</span></a>' if _p else '<span></span>')
+                    _pgr+=(f'<a class="panel nx" href="{_n["slug"]}.html"><span><small>Próxima</small>{esc(_n["exib"])}</span><svg class="ic"><use href="#i-arrow-right"/></svg></a>' if _n else '<span></span>')
+                    t=t.replace('</main>',_pgr+'</main>',1)
                 open(fp,'w',encoding='utf-8').write(t)
             regras=('<div class="cols c1"><div class="panel col x"><h2>'+svg('book')+'Regras gerais</h2><div class="md">'
                     '<p>Toda classe ou raça de prestígio tem um <b>nível inicial mínimo</b>, que é a dificuldade da missão para obtê-la e o nível com que o personagem precisa começar para usá-la. Ela fica atrelada ao <b>player</b>, não ao personagem. '
                     'Os bônus de uma raça de prestígio <b>se acumulam</b> com os da raça original, e você tem <b>um slot de raça de prestígio a cada 10 níveis</b>.</p>'
                     '<p><a class="btn" href="../sistemas/multis.html">Ler as regras completas em Multis</a></p></div></div></div>')
-            corpo=(f'<div class="ribbon first">{esc(nome)}</div>'+regras+
+            corpo=(f'<div class="ribbon first" role="heading" aria-level="1">{esc(nome)}</div>'+regras+
                    f'<div class="ribbon">Classes ({len(cc)})</div><div class="cards wide">'+''.join(unit(m,'../') for m in cc)+'</div>'
                    f'<div class="ribbon">Classes de prestígio ({len(cl)})</div><div class="cards wide">'+''.join(unit(m,'../') for m in cl)+'</div>'
                    f'<div class="ribbon">Raças de prestígio ({len(rc)})</div>'+(('<div class="cards wide">'+''.join(unit(m,'../') for m in rc)+'</div>') if rc else ''))
             open(os.path.join(ROOT,pasta,'index.html'),'w',encoding='utf-8').write(page('../',f'{nome} · Avalon',corpo,nome,desc,bg=cena(pasta)))
             continue
-        corpo=f'<div class="ribbon first">{esc(nome)}</div><div class="cards wide">'+''.join(unit(m,'../') for m in ms)+'</div>'
+        corpo=f'<div class="ribbon first" role="heading" aria-level="1">{esc(nome)}</div><div class="cards wide">'+''.join(unit(m,'../') for m in ms)+'</div>'
         open(os.path.join(ROOT,pasta,'index.html'),'w',encoding='utf-8').write(page('../',f'{nome} · Avalon',corpo,nome,desc,bg=cena(pasta)))
     os.makedirs(os.path.join(ROOT,'ficha'),exist_ok=True)
     open(os.path.join(ROOT,'ficha','index.html'),'w',encoding='utf-8').write(page('../','Criar ficha · Avalon',pagina_ficha(),'Criar ficha','Modelo da ficha de personagem de Avalon, com campos explicados e formulário opcional.',bg=cena('ficha')))
@@ -1038,7 +1168,7 @@ def main():
         t=re.sub(r'\s+',' ',t).strip()
         return t if len(t)<=n else t[:n].rsplit(' ',1)[0].rstrip(',;:')+'…'
     regs=[n for k,pasta,nome,ic,desc,pags in SECOES if k=='mundo' for _,n,_ in pags if n!='Party']
-    leque=''.join(f'<img referrerpolicy="no-referrer" alt="" src="{esc(m["img"])}" onerror="this.remove()">' for m in [x for x in metas if x['img']][:5])
+    leque=''.join(f'<img referrerpolicy="no-referrer" decoding="async" alt="" src="{esc(m["img"])}" onerror="this.remove()">' for m in sorted([x for x in metas if x['img']],key=lambda x:x['img'].lower().split('?')[0].endswith('.gif'))[:5])
     sg=GLOSS.get('SANGRAMENTO')
     decos={
      'Raças':f'<div class="fan">{leque}</div>',
@@ -1074,6 +1204,7 @@ def main():
         ph.append((f'{pasta}/index.html',nome)); ph+=[(f'{pasta}/{sl}.html',nome) for sl,_,_ in pags]
         if k=='origens': ph+=[(m['href'],nome) for _,_,_,mm in origens_res for m in mm]
     gerar_busca(ph)
+    niveis_titulo()
     pwa([])
     verificar_links()
     pwa(arquivos_do_site())
@@ -1237,7 +1368,7 @@ def gerar_calculadora(page):
     def sel(i,rot,ops,extra=''): return f'<label><span>{rot}</span><select id="{i}">{ops}</select>{extra}</label>'
     atr=lambda *a: ''.join(f'<option value="{k}">{n}</option>' for k,n in a)
     racas=''.join(f'<option value="{k}">{esc(d["n"])} ({d["hp"]} HP)</option>' for k,d in enumerate(dados))
-    corpo=('<div class="ribbon first">Calculadora de CA e HP</div>'
+    corpo=('<div class="ribbon first" role="heading" aria-level="1">Calculadora de CA e HP</div>'
       '<p class="lead2">Fórmulas em <a href="sistemas/combate.html">Combate</a> e <a href="sistemas/atributos.html">Atributos</a>.</p>'
       '<div class="calc"><div class="filtro" id="cin">'
       f'<label><span>Raça</span><select id="c-raca"><option value="">Outra / digitar à mão</option>{racas}</select></label>'
@@ -1314,7 +1445,7 @@ def pagina_ficha():
         link=f' <a href="{h}">Ver página</a>' if h else ''
         dicas+=f'<div class="fxd"><dt>{esc(t)}</dt><dd>{esc(d)}{link}</dd></div>'
     cats=''.join(f'<div class="fxo"><h3><a href="{u}">{esc(c)}</a></h3><ul>'+''.join(f'<li><a href="{h}">{esc(n)}</a></li>' for n,h in it)+'</ul></div>' for c,u,it in orig)
-    return (f'<div class="ribbon first">Criar ficha</div>'
+    return (f'<div class="ribbon first" role="heading" aria-level="1">Criar ficha</div>'
       ''
       '<div class="fx"><section class="panel fxm" aria-labelledby="fx-h"><h2 id="fx-h">Modelo da ficha</h2>'
       '<div class="bar"><button class="btn" type="button" id="fx-copiar">Copiar ficha</button><button class="btn sec" type="button" id="fx-limpar">Limpar</button><span class="st" id="fx-st" role="status" aria-live="polite"></span></div>'

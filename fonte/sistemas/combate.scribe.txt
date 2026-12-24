@@ -32,7 +32,6 @@ item (
 # Ataque Básico :a:
 ## AÇÃO BÁSICA
 -
-;COMBATE,BÁSICO
 -
 **Custo** *UMA AÇÃO [A]*
 Executa um ataque básico **[CORPO-A-CORPO]**, seguindo a ESCALA padrão do atributo da arma.
@@ -43,7 +42,6 @@ item (
 # Defender :a:
 ## AÇÃO BÁSICA
 -
-;COMBATE,BÁSICO
 -
 **Custo** *UMA AÇÃO*
 **Requisitos** Você possui um escudo, capa, faixas ou defesa equivalente.
@@ -55,7 +53,6 @@ item (
 # Analisar :a:
 ## AÇÃO BÁSICA
 -
-;COMBATE,BÁSICO
 -
 **Custo** *1 a ??? AÇÕES*
 Para por um momento e analisa um alvo a qual esteja vendo, obtendo **+1 na próxima rolagem de ataque** direcionada àquele alvo, aumente esse bônus em +1 para cada ação que você usou para analisar o alvo.
