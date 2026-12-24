@@ -1086,6 +1086,47 @@ def niveis_titulo():
         h2=rx.sub(f,h)
         if mud[0]: open(fp,'w',encoding='utf-8').write(h2)
 
+
+def cartoes_og():
+    """Gera a imagem de prévia de cada página e aponta o og:image para ela; usa o texto de abertura como descrição."""
+    import glob,cartoes,html as _html
+    SITE='https://malpingu.github.io'+BASE_PATH
+    def tx(x): return re.sub(r'\s+',' ',_html.unescape(re.sub(r'<[^>]+>','',x))).strip()
+    for fp in sorted(glob.glob(os.path.join(ROOT,'**','*.html'),recursive=True)):
+        rel=os.path.relpath(fp,ROOT).replace(os.sep,'/')
+        if rel=='404.html': continue
+        h=open(fp,encoding='utf-8').read()
+        mt=re.search(r'<title>(.*?)</title>',h); 
+        if not mt: continue
+        tit=tx(mt.group(1)); tit=re.sub(r'\s·\sAvalon$','',tit)
+        m=re.search(r'<h1 class="hname">(.*?)</h1>',h,re.S); nome=tx(m.group(1)) if m else tit
+        if rel.startswith('racas/') or rel.startswith('origens/') or rel.startswith('prestigio/') or rel.startswith('mundo/') or rel.startswith('sistemas/'):
+            if m and rel.startswith('racas/') and ':' in nome: pass
+        pasta=rel.split('/')[0] if '/' in rel else ''
+        sec=cartoes.ROT.get(pasta) or ('Raças' if rel in('racas.html','comparar.html') else 'Avalon RPG')
+        ch=[tx(c) for c in re.findall(r'<(?:span|a)\s+class="chip(?![^"]*\bgl\b)[^"]*"(?![^>]*data-hp)[^>]*>(.*?)</(?:span|a)>',(re.search(r'<section class="hero".*?</section>',h,re.S) or [''])[0] if re.search(r'<section class="hero".*?</section>',h,re.S) else '',re.S)]
+        linha=' · '.join([c for c in ch if c][:4])
+        ml=re.search(r'<div class="lead">(.*?)</div>',h,re.S); desc=''
+        if ml:
+            t=tx(ml.group(1)).strip('"“” ')
+            if len(t)>150:
+                t=t[:150].rsplit(' ',1)[0].rstrip('.,;: ')+'…'
+            t=re.sub(r'^(\[[^\]]+\]\s*)+','',t).strip()
+            desc=t
+        md=re.search(r'<meta name="description" content="([^"]*)"',h); atual=_html.unescape(md.group(1)) if md else ''
+        if not desc and atual and tx(atual)!=tit and not atual.endswith('· Avalon'): desc=atual
+        bg=(re.search(r'<body data-bg="(\w)"',h) or [None,'a'])[1]
+        slug_='-'.join(rel[:-5].split('/')); jpg=os.path.join(ROOT,'assets','cards',slug_+'.jpg')
+        cartoes.gerar(jpg,sec,nome,linha,desc,bg)
+        url=SITE+'assets/cards/'+slug_+'.jpg'
+        h=re.sub(r'<meta property="og:image" content="[^"]*">','<meta property="og:image" content="'+url+'"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">',h)
+        h=h.replace('<meta name="twitter:card" content="summary">','<meta name="twitter:card" content="summary_large_image">')
+        if desc and (not atual or atual.endswith('· Avalon') or tx(atual)==tit or atual.startswith('[') or atual.startswith('Origem ') or atual.startswith('Raça ')):
+            d_=esc(desc)
+            h=re.sub(r'(<meta name="description" content=")[^"]*"',lambda x:x.group(1)+d_+'"',h,count=1)
+            h=re.sub(r'(<meta property="og:description" content=")[^"]*"',lambda x:x.group(1)+d_+'"',h,count=1)
+        open(fp,'w',encoding='utf-8').write(h)
+
 def main():
     carregar_glossario()
     build_sprite(); open(os.path.join(ROOT,'assets','site.js'),'w').write(SITEJS)
@@ -1207,6 +1248,7 @@ def main():
         if k=='origens': ph+=[(m['href'],nome) for _,_,_,mm in origens_res for m in mm]
     gerar_busca(ph)
     niveis_titulo()
+    cartoes_og()
     pwa([])
     verificar_links()
     pwa(arquivos_do_site())
