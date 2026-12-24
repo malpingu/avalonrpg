@@ -1433,3 +1433,11 @@ html[data-ui=glass][data-theme=dark] .totop,html[data-ui=glass][data-theme=dark]
  html[data-ui] .rail .rs{scroll-snap-type:x mandatory}
  html[data-ui] .rail .nv{scroll-snap-align:start}
 }
+/* aba de recolher no centro da barra, longe do botão de voltar ao topo (direita) */
+@media(max-width:900px){
+ html[data-ui] .rail .railx{right:auto;left:50%;transform:translateX(-50%);width:64px;height:24px;top:-24px}
+ html[data-ui] .totop{bottom:calc(118px + env(safe-area-inset-bottom))}
+}
+@media(max-width:900px){
+ html[data-ui] .rail .railx{left:14px;transform:none}
+}
