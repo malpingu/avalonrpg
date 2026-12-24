@@ -1427,3 +1427,9 @@ html[data-ui=glass][data-theme=dark] .totop,html[data-ui=glass][data-theme=dark]
 .cptodo .ic{width:20px;height:20px;fill:none}
 .cpwrap .lktoast{left:0;right:auto;top:100%}
 @media print{.cpwrap{display:none!important}}
+/* menu do celular: sempre um número inteiro de itens por vez, nada cortado pela metade */
+@media(max-width:900px){
+ html[data-ui] .rail .nv,html[data-ui] .rail .rs .nv{flex:0 0 var(--nvw,66px);min-width:0;box-sizing:border-box;padding-left:2px;padding-right:2px}
+ html[data-ui] .rail .rs{scroll-snap-type:x mandatory}
+ html[data-ui] .rail .nv{scroll-snap-align:start}
+}
